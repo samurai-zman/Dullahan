@@ -20,15 +20,15 @@
     },
     "prototype_zone_fills": false,
     "selection_filter": {
-      "dimensions": false,
-      "footprints": false,
-      "graphics": false,
-      "gridItems": false,
-      "keepouts": false,
-      "lockedItems": false,
-      "otherItems": false,
+      "dimensions": true,
+      "footprints": true,
+      "graphics": true,
+      "gridItems": true,
+      "keepouts": true,
+      "lockedItems": true,
+      "otherItems": true,
       "pads": true,
-      "text": false,
+      "text": true,
       "tracks": true,
       "vias": true,
       "zones": true
@@ -59,7 +59,7 @@
       "constraint_shadows",
       "via_stitching"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
+    "visible_layers": "ffffffff_ffffffff_fffffff5_ffffffff",
     "zone_display_mode": 0
   },
   "git": {

@@ -22013,7 +22013,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:CLG484_XIL-L"
+		(property "Footprint" "CLG484_XIL"
 			(at 109.22 64.77 0)
 			(hide yes)
 			(show_name no)

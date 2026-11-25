@@ -5,6 +5,379 @@
 	(uuid "d5ac47ad-7cd7-497e-ab1e-ea5666f3661b")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:Conn_ARM_JTAG_SWD_10"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -2.54 16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "Conn_ARM_JTAG_SWD_10"
+				(at -2.54 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf"
+				(at -8.89 -31.75 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Cortex Debug Connector ARM SWD JTAG"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "PinHeader?2x05?P1.27mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_ARM_JTAG_SWD_10_0_1"
+				(rectangle
+					(start -10.16 12.7)
+					(end 10.16 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -2.794 -12.7)
+					(end -2.286 -11.684)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.254 12.7)
+					(end 0.254 11.684)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.254 -12.7)
+					(end 0.254 -11.684)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 9.144 2.286)
+					(end 10.16 2.794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 7.874)
+					(end 9.144 7.366)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -0.254)
+					(end 9.144 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -2.794)
+					(end 9.144 -2.286)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_ARM_JTAG_SWD_10_1_1"
+				(rectangle
+					(start 9.144 -5.334)
+					(end 10.16 -4.826)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 15.24 270)
+					(length 2.54)
+					(name "VTref"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 0 180)
+					(length 2.54)
+					(name "SWDIO/TMS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -15.24 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "SWCLK/TCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -15.24 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "SWO/TDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -10.16 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "KEY"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 -5.08 180)
+					(length 2.54)
+					(name "NC/TDI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -15.24 90)
+					(length 2.54)
+					(name "GNDDetect"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 12.7 7.62 180)
+					(length 2.54)
+					(name "~{RESET}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Oscillator:ASDMB-xxxMHz"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5588,326 +5961,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "PCM_fab:PinHeader_01x08_P2.54mm_Vertical_THT_D1.4mm"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "PinHeader_01x08_P2.54mm_Vertical_THT_D1.4mm"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "PCM_fab:PinHeader_01x08_P2.54mm_Vertical_THT_D1.4mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Connector Header Through Hole 8 positions 0.100\" (2.54mm)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*PinHeader*1x08*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PinHeader_01x08_P2.54mm_Vertical_THT_D1.4mm_1_1"
-				(rectangle
-					(start -1.27 8.255)
-					(end 1.27 6.985)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -1.27 5.715)
-					(end 1.27 4.445)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -1.27 3.175)
-					(end 1.27 1.905)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -1.27 0.635)
-					(end 1.27 -0.635)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -1.27 -1.905)
-					(end 1.27 -3.175)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.445)
-					(end 1.27 -5.715)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -1.27 -6.985)
-					(end 1.27 -8.255)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -1.27 -9.525)
-					(end 1.27 -10.795)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin passive line
-					(at 5.08 7.62 180)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 5.08 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 180)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -7.62 180)
-					(length 3.81)
-					(name "Pin_7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -10.16 180)
-					(length 3.81)
-					(name "Pin_8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -16283,12 +16336,6 @@
 		(uuid "372597ce-b97a-4c2c-bac3-bdd2d8f63dd4")
 	)
 	(junction
-		(at 212.09 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3e1d66dc-9970-4e8c-b209-d98b4615b687")
-	)
-	(junction
 		(at 93.98 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -16427,7 +16474,7 @@
 		(uuid "78a1c760-1055-4b82-af18-e94bae149cce")
 	)
 	(junction
-		(at 257.81 106.68)
+		(at 267.97 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7952488f-94f7-4caa-8278-4a318f5f4301")
@@ -16499,10 +16546,16 @@
 		(uuid "933f2c9a-ba7f-42fe-824a-89fcfa5af311")
 	)
 	(junction
-		(at 257.81 109.22)
+		(at 267.97 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "93925913-ba1c-414f-8d44-d1a03f0262aa")
+	)
+	(junction
+		(at 240.03 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b22e4b4-8c1a-4475-ab0b-56d14a31e931")
 	)
 	(junction
 		(at 93.98 55.88)
@@ -16523,6 +16576,12 @@
 		(uuid "a01646a9-f508-4691-b361-e048879ab227")
 	)
 	(junction
+		(at 196.85 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a4199b90-b244-4e73-8320-66bdd5de5ffe")
+	)
+	(junction
 		(at 93.98 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -16541,6 +16600,12 @@
 		(uuid "b5dd4a71-5139-46e9-afad-f49d57284793")
 	)
 	(junction
+		(at 212.09 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b78c7f6e-99fd-4204-b6c6-c9974d43b650")
+	)
+	(junction
 		(at 45.72 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -16553,7 +16618,7 @@
 		(uuid "b9709f91-998b-4efa-92b4-d7f2d3176bad")
 	)
 	(junction
-		(at 212.09 157.48)
+		(at 212.09 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b9eb865e-f525-4273-807d-fa10017c1a51")
@@ -16732,16 +16797,6 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 149.86) (xy 261.62 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "02a7ae40-bc91-43c3-926f-0c18d60f9363")
-	)
-	(wire
-		(pts
 			(xy 63.5 132.08) (xy 54.61 132.08)
 		)
 		(stroke
@@ -16769,6 +16824,16 @@
 			(type default)
 		)
 		(uuid "03fed68d-aa5e-4664-a7e9-6d0893a556b5")
+	)
+	(wire
+		(pts
+			(xy 227.33 120.65) (xy 212.09 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "051522af-4659-40cd-a00f-ef3231505715")
 	)
 	(wire
 		(pts
@@ -16889,16 +16954,6 @@
 			(type default)
 		)
 		(uuid "1a6dafe2-edbf-49ac-94b8-1b10aaabe6a4")
-	)
-	(wire
-		(pts
-			(xy 222.25 147.32) (xy 261.62 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b10ce02-23f4-42ff-bb23-754e8ef697c8")
 	)
 	(wire
 		(pts
@@ -17092,6 +17147,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 151.13) (xy 242.57 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b674596-71c0-43d9-bf5f-98adb041b312")
+	)
+	(wire
+		(pts
 			(xy 54.61 33.02) (xy 54.61 35.56)
 		)
 		(stroke
@@ -17132,6 +17197,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 140.97) (xy 196.85 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46389ff2-8c92-40f3-8bbb-961c3eaaa33c")
+	)
+	(wire
+		(pts
 			(xy 72.39 157.48) (xy 63.5 157.48)
 		)
 		(stroke
@@ -17152,7 +17227,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 109.22) (xy 257.81 111.76)
+			(xy 267.97 102.87) (xy 267.97 105.41)
 		)
 		(stroke
 			(width 0)
@@ -17172,7 +17247,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 109.22) (xy 242.57 109.22)
+			(xy 247.65 102.87) (xy 252.73 102.87)
 		)
 		(stroke
 			(width 0)
@@ -17182,7 +17257,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 111.76) (xy 242.57 111.76)
+			(xy 247.65 105.41) (xy 252.73 105.41)
 		)
 		(stroke
 			(width 0)
@@ -17222,6 +17297,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 120.65) (xy 227.33 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cc2d976-ab96-48ff-8d06-3ec774450d3c")
+	)
+	(wire
+		(pts
 			(xy 147.32 82.55) (xy 148.59 82.55)
 		)
 		(stroke
@@ -17229,6 +17314,16 @@
 			(type default)
 		)
 		(uuid "520b965b-0019-45e5-a613-a45e65a238a8")
+	)
+	(wire
+		(pts
+			(xy 212.09 120.65) (xy 210.82 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57bfee9f-9f3e-4de6-9cd8-e848ff654ca9")
 	)
 	(wire
 		(pts
@@ -17342,7 +17437,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 157.48) (xy 210.82 157.48)
+			(xy 212.09 128.27) (xy 210.82 128.27)
 		)
 		(stroke
 			(width 0)
@@ -17369,6 +17464,16 @@
 			(type default)
 		)
 		(uuid "749fc52f-ab2d-48a3-9948-674928d5b113")
+	)
+	(wire
+		(pts
+			(xy 215.9 138.43) (xy 227.33 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74f040c5-70c5-4081-a2f9-c85a849b8821")
 	)
 	(wire
 		(pts
@@ -17492,16 +17597,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 142.24) (xy 261.62 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ae3f816-9ad4-45a3-92ac-118646c62487")
-	)
-	(wire
-		(pts
 			(xy 147.32 77.47) (xy 148.59 77.47)
 		)
 		(stroke
@@ -17582,7 +17677,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 144.78) (xy 261.62 144.78)
+			(xy 215.9 133.35) (xy 227.33 133.35)
 		)
 		(stroke
 			(width 0)
@@ -17692,16 +17787,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 152.4) (xy 261.62 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba817ae5-bfb0-4d00-8ef2-ac156eb6ea3b")
-	)
-	(wire
-		(pts
 			(xy 72.39 144.78) (xy 63.5 144.78)
 		)
 		(stroke
@@ -17792,16 +17877,6 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 157.48) (xy 257.81 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6feed28-0cae-41aa-bb4a-880b99c27f8b")
-	)
-	(wire
-		(pts
 			(xy 45.72 182.88) (xy 36.83 182.88)
 		)
 		(stroke
@@ -17812,13 +17887,13 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 139.7) (xy 261.62 139.7)
+			(xy 207.01 140.97) (xy 196.85 140.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ce4a0cfd-798e-4a8d-b18d-a2cc9b779d6a")
+		(uuid "cdc64514-e8f9-4fa1-bed9-031d214a197f")
 	)
 	(wire
 		(pts
@@ -17829,6 +17904,16 @@
 			(type default)
 		)
 		(uuid "cec40e46-da71-4fe0-a8e2-528561eff609")
+	)
+	(wire
+		(pts
+			(xy 214.63 135.89) (xy 227.33 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cee5c728-5639-4d7f-a5f6-ae36a5246957")
 	)
 	(wire
 		(pts
@@ -17879,16 +17964,6 @@
 			(type default)
 		)
 		(uuid "d4ef0b74-4949-4ee9-86d0-edf3d14b61b0")
-	)
-	(wire
-		(pts
-			(xy 257.81 135.89) (xy 257.81 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d616ed39-1924-4be2-b479-47c320467eff")
 	)
 	(wire
 		(pts
@@ -17962,7 +18037,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 106.68) (xy 242.57 106.68)
+			(xy 247.65 100.33) (xy 252.73 100.33)
 		)
 		(stroke
 			(width 0)
@@ -18002,6 +18077,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 135.89) (xy 207.01 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eae64218-83cf-4008-a2b4-431cf2238992")
+	)
+	(wire
+		(pts
 			(xy 72.39 106.68) (xy 63.5 106.68)
 		)
 		(stroke
@@ -18022,7 +18107,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 106.68) (xy 257.81 109.22)
+			(xy 267.97 100.33) (xy 267.97 102.87)
 		)
 		(stroke
 			(width 0)
@@ -18049,16 +18134,6 @@
 			(type default)
 		)
 		(uuid "f7cc2b27-2171-42c8-9c03-8c492b6e8cff")
-	)
-	(wire
-		(pts
-			(xy 251.46 154.94) (xy 261.62 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f80d24b9-e45c-4348-9b2b-ab76f6a6fc5e")
 	)
 	(wire
 		(pts
@@ -18092,6 +18167,16 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 140.97) (xy 227.33 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc9b14a0-27da-41c7-882b-93574b921aab")
+	)
+	(wire
+		(pts
 			(xy 147.32 72.39) (xy 147.32 73.66)
 		)
 		(stroke
@@ -18111,7 +18196,7 @@
 		(uuid "ff010285-7add-4113-9f32-b8f7687c7ea0")
 	)
 	(label "nTRST"
-		(at 245.11 152.4 0)
+		(at 245.11 173.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18151,7 +18236,7 @@
 		(uuid "35a18806-2329-4825-8d8c-51514d959b18")
 	)
 	(label "BOOT1"
-		(at 237.49 106.68 0)
+		(at 247.65 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18221,7 +18306,7 @@
 		(uuid "66b2721b-6b47-44d0-9918-a808544dfe0e")
 	)
 	(label "BOOT2"
-		(at 237.49 109.22 0)
+		(at 247.65 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18241,7 +18326,7 @@
 		(uuid "6fb6ad3a-4445-4563-9d63-47277877fdc0")
 	)
 	(label "BOOT0"
-		(at 237.49 111.76 0)
+		(at 247.65 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18281,7 +18366,7 @@
 		(uuid "7b9ef59b-db75-4b48-87ae-6b498af6038a")
 	)
 	(label "FPGA_TDI"
-		(at 245.11 139.7 0)
+		(at 215.9 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18301,7 +18386,7 @@
 		(uuid "868cd1db-a975-4f41-bc8c-aecd412257f9")
 	)
 	(label "FPGA_TDO"
-		(at 245.11 142.24 0)
+		(at 215.9 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18331,17 +18416,17 @@
 		(uuid "9b267f43-6979-4b7d-9ab0-a1c92b4acfc3")
 	)
 	(label "nSRST"
-		(at 245.11 149.86 0)
+		(at 227.33 120.65 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "9b8bcc22-8299-418d-87b1-019d5c9b0249")
 	)
 	(label "FPGA_TCK"
-		(at 245.11 144.78 0)
+		(at 215.9 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18351,7 +18436,7 @@
 		(uuid "ab664bc0-e21c-421a-846c-e377047412d8")
 	)
 	(label "FPGA_TMS"
-		(at 245.11 147.32 0)
+		(at 215.9 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21431,7 +21516,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 222.25 139.7 0)
+		(at 196.85 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21441,7 +21526,7 @@
 		(dnp no)
 		(uuid "1b571867-14fd-48ac-af86-457ba3e3c721")
 		(property "Reference" "#PWR0398"
-			(at 222.25 143.51 0)
+			(at 196.85 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21452,7 +21537,7 @@
 			)
 		)
 		(property "Value" "+3V3FPGA"
-			(at 217.424 135.382 0)
+			(at 192.024 131.572 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21463,7 +21548,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 222.25 139.7 0)
+			(at 196.85 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21474,7 +21559,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 139.7 0)
+			(at 196.85 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21485,7 +21570,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 222.25 139.7 0)
+			(at 196.85 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21745,7 +21830,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Capacitors:0402,100nF")
-		(at 212.09 153.67 0)
+		(at 212.09 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21756,7 +21841,7 @@
 		(fields_autoplaced yes)
 		(uuid "1e721985-53c8-4c02-add2-a82667c9b5c0")
 		(property "Reference" "C43"
-			(at 214.63 151.1299 0)
+			(at 214.63 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21767,7 +21852,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 214.63 153.67 0)
+			(at 214.63 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21778,7 +21863,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:C_0402"
-			(at 210.312 153.67 90)
+			(at 210.312 124.46 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21789,7 +21874,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf"
-			(at 212.09 153.67 0)
+			(at 212.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21800,7 +21885,7 @@
 			)
 		)
 		(property "Description" "16V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 212.09 153.67 0)
+			(at 212.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21811,7 +21896,7 @@
 			)
 		)
 		(property "LCSC" "C1525"
-			(at 212.09 153.67 0)
+			(at 212.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21822,7 +21907,7 @@
 			)
 		)
 		(property "Stock" "20208285"
-			(at 212.09 153.67 0)
+			(at 212.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21833,7 +21918,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 212.09 153.67 0)
+			(at 212.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21844,7 +21929,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 212.09 153.67 0)
+			(at 212.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21855,7 +21940,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 212.09 153.67 0)
+			(at 212.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21866,7 +21951,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 212.09 153.67 0)
+			(at 212.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21877,7 +21962,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 212.09 153.67 0)
+			(at 212.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21888,7 +21973,7 @@
 			)
 		)
 		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 212.09 153.67 0)
+			(at 212.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21899,7 +21984,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 212.09 153.67 0)
+			(at 212.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21910,7 +21995,7 @@
 			)
 		)
 		(property "Part" "CL05B104KO5NNNC"
-			(at 212.09 153.67 0)
+			(at 212.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21921,7 +22006,7 @@
 			)
 		)
 		(property "Voltage Rated" "16V"
-			(at 214.63 156.21 0)
+			(at 214.63 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21932,7 +22017,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 212.09 153.67 0)
+			(at 212.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21943,7 +22028,7 @@
 			)
 		)
 		(property "Capacitance" "100nF"
-			(at 212.09 153.67 0)
+			(at 212.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21954,7 +22039,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
-			(at 212.09 153.67 0)
+			(at 212.09 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25571,7 +25656,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0402,4.7kΩ")
-		(at 238.76 135.89 0)
+		(at 210.82 140.97 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -25582,7 +25667,7 @@
 		(dnp no)
 		(uuid "32695351-bb22-4df2-a5cb-55fe56c8369f")
 		(property "Reference" "R103"
-			(at 243.078 135.89 0)
+			(at 204.724 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25592,7 +25677,7 @@
 			)
 		)
 		(property "Value" "4.7kΩ"
-			(at 238.76 135.89 90)
+			(at 210.82 140.97 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -25602,7 +25687,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0402"
-			(at 236.982 135.89 90)
+			(at 210.82 139.192 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25613,7 +25698,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF4701TCE_C25900.pdf"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25624,7 +25709,7 @@
 			)
 		)
 		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/°C ±1% 4.7kΩ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25635,7 +25720,7 @@
 			)
 		)
 		(property "LCSC" "C25900"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25646,7 +25731,7 @@
 			)
 		)
 		(property "Stock" "7644059"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25657,7 +25742,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25668,7 +25753,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25679,7 +25764,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25690,7 +25775,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25701,7 +25786,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25712,7 +25797,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25723,7 +25808,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25734,7 +25819,7 @@
 			)
 		)
 		(property "Part" "0402WGF4701TCE"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25745,7 +25830,7 @@
 			)
 		)
 		(property "Resistance" "4.7kΩ"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25756,7 +25841,7 @@
 			)
 		)
 		(property "Power(Watts)" "62.5mW"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25767,7 +25852,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25778,7 +25863,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "50V"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25789,7 +25874,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25800,7 +25885,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25811,7 +25896,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 238.76 135.89 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27836,7 +27921,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SamacSys_Parts:VARC1005X41N"
+		(property "Footprint" "PCM_JLCPCB:R_0402"
 			(at 52.07 -75.87 0)
 			(hide yes)
 			(show_name no)
@@ -31809,7 +31894,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SamacSys_Parts:VARC1005X41N"
+		(property "Footprint" "PCM_JLCPCB:R_0402"
 			(at 52.07 -70.79 0)
 			(hide yes)
 			(show_name no)
@@ -32921,7 +33006,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0402,12kΩ")
-		(at 212.09 146.05 0)
+		(at 212.09 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32932,7 +33017,7 @@
 		(fields_autoplaced yes)
 		(uuid "5d205fa0-20c7-43b8-b5f8-f6c71e1c0327")
 		(property "Reference" "R17"
-			(at 214.63 146.0499 0)
+			(at 214.63 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32943,7 +33028,7 @@
 			)
 		)
 		(property "Value" "12kΩ"
-			(at 212.09 146.05 90)
+			(at 212.09 116.84 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -32953,7 +33038,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0402"
-			(at 210.312 146.05 90)
+			(at 210.312 116.84 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32964,7 +33049,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1202TCE_C25752.pdf"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32975,7 +33060,7 @@
 			)
 		)
 		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/°C ±1% 12kΩ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32986,7 +33071,7 @@
 			)
 		)
 		(property "LCSC" "C25752"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32997,7 +33082,7 @@
 			)
 		)
 		(property "Stock" "342039"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33008,7 +33093,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33019,7 +33104,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33030,7 +33115,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33041,7 +33126,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33052,7 +33137,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33063,7 +33148,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33074,7 +33159,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33085,7 +33170,7 @@
 			)
 		)
 		(property "Part" "0402WGF1202TCE"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33096,7 +33181,7 @@
 			)
 		)
 		(property "Resistance" "12kΩ"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33107,7 +33192,7 @@
 			)
 		)
 		(property "Power(Watts)" "62.5mW"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33118,7 +33203,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33129,7 +33214,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "50V"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33140,7 +33225,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33151,7 +33236,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33162,7 +33247,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33189,7 +33274,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 212.09 157.48 0)
+		(at 212.09 128.27 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -33200,7 +33285,7 @@
 		(dnp no)
 		(uuid "5e9f4b7a-4924-48e6-87ba-f16c328926e7")
 		(property "Reference" "#PWR0124"
-			(at 212.09 163.83 0)
+			(at 212.09 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33211,7 +33296,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 212.09 160.782 0)
+			(at 212.09 131.572 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33221,7 +33306,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 212.09 157.48 0)
+			(at 212.09 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33232,7 +33317,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 157.48 0)
+			(at 212.09 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33243,7 +33328,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 212.09 157.48 0)
+			(at 212.09 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34855,7 +34940,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SamacSys_Parts:VARC1005X41N"
+		(property "Footprint" "PCM_JLCPCB:R_0402"
 			(at 52.07 -78.41 0)
 			(hide yes)
 			(show_name no)
@@ -35070,7 +35155,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Connectors_Buttons:Tactile Button, 160gf, 12V, 50mA, 4.0mm")
-		(at 205.74 154.94 180)
+		(at 205.74 125.73 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -35081,7 +35166,7 @@
 		(fields_autoplaced yes)
 		(uuid "6b71e94e-9c57-47b2-9247-2ed773afb4c7")
 		(property "Reference" "S3"
-			(at 205.74 142.24 0)
+			(at 205.74 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35091,7 +35176,7 @@
 			)
 		)
 		(property "Value" "Tactile Button, 160gf"
-			(at 205.74 144.78 0)
+			(at 205.74 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35102,7 +35187,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:SW_TS-1088-AR02016"
-			(at 205.74 144.78 0)
+			(at 205.74 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35114,7 +35199,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XUNPU-TS-1088-AR02016_C720477.pdf"
-			(at 208.026 155.067 0)
+			(at 208.026 125.857 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35126,7 +35211,7 @@
 			)
 		)
 		(property "Description" "Without 50mA 4mm 100MΩ 100000 Times 12V 160gf 3mm 2mm Round Button Standing paste SPST SMD Tactile Switches ROHS"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35137,7 +35222,7 @@
 			)
 		)
 		(property "LCSC" "C720477"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35148,7 +35233,7 @@
 			)
 		)
 		(property "Stock" "346801"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35159,7 +35244,7 @@
 			)
 		)
 		(property "Price" "0.044USD"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35170,7 +35255,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35181,7 +35266,7 @@
 			)
 		)
 		(property "Minimum Qty" "5"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35192,7 +35277,7 @@
 			)
 		)
 		(property "Attrition Qty" "4"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35203,7 +35288,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35214,7 +35299,7 @@
 			)
 		)
 		(property "Category" "Switches,Tactile Switches"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35225,7 +35310,7 @@
 			)
 		)
 		(property "Manufacturer" "XUNPU"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35236,7 +35321,7 @@
 			)
 		)
 		(property "Part" "TS-1088-AR02016"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35247,7 +35332,7 @@
 			)
 		)
 		(property "Switch Length" "4mm"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35258,7 +35343,7 @@
 			)
 		)
 		(property "Voltage Rating (Dc)" "12V"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35269,7 +35354,7 @@
 			)
 		)
 		(property "With Lamp" "No"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35280,7 +35365,7 @@
 			)
 		)
 		(property "Operating Force" "160gf@±50gf"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35291,7 +35376,7 @@
 			)
 		)
 		(property "Actuator/Cap Color" "Black"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35302,7 +35387,7 @@
 			)
 		)
 		(property "Mechanical Life" "100000 Times"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35313,7 +35398,7 @@
 			)
 		)
 		(property "Strike Gundam" "NO"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35324,7 +35409,7 @@
 			)
 		)
 		(property "Circuit" "SPST"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35335,7 +35420,7 @@
 			)
 		)
 		(property "Switch Height" "2mm"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35346,7 +35431,7 @@
 			)
 		)
 		(property "Actuator Style" "Round Button"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35357,7 +35442,7 @@
 			)
 		)
 		(property "Switch Width" "3mm"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35368,7 +35453,7 @@
 			)
 		)
 		(property "Contact Current" "50mA"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35379,7 +35464,7 @@
 			)
 		)
 		(property "Operating Temperature" "-30°C~+80°C"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35390,7 +35475,7 @@
 			)
 		)
 		(property "Mounting Style" "Brick nogging"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35401,7 +35486,7 @@
 			)
 		)
 		(property "Insulation Resistance" "100MΩ"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35412,7 +35497,7 @@
 			)
 		)
 		(property "Pin Style" "SMDSplicing"
-			(at 205.74 154.94 0)
+			(at 205.74 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37929,7 +38014,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 257.81 135.89 0)
+		(at 240.03 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37939,7 +38024,7 @@
 		(dnp no)
 		(uuid "82f92a8e-d79d-4522-ab9d-84b817a471fc")
 		(property "Reference" "#PWR0391"
-			(at 257.81 139.7 0)
+			(at 240.03 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37950,7 +38035,7 @@
 			)
 		)
 		(property "Value" "+3V3FPGA"
-			(at 252.476 132.08 0)
+			(at 234.696 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37961,7 +38046,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 257.81 135.89 0)
+			(at 240.03 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37972,7 +38057,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 257.81 135.89 0)
+			(at 240.03 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37983,7 +38068,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 257.81 135.89 0)
+			(at 240.03 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40829,7 +40914,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 212.09 142.24 0)
+		(at 212.09 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40840,7 +40925,7 @@
 		(fields_autoplaced yes)
 		(uuid "9cfa5c24-7a6a-4932-b4b0-f127096bcf77")
 		(property "Reference" "#PWR0399"
-			(at 212.09 146.05 0)
+			(at 212.09 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40851,7 +40936,7 @@
 			)
 		)
 		(property "Value" "+1V8FPGA"
-			(at 212.09 137.16 0)
+			(at 212.09 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40861,7 +40946,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 212.09 142.24 0)
+			(at 212.09 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40872,7 +40957,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 142.24 0)
+			(at 212.09 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40883,7 +40968,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 212.09 142.24 0)
+			(at 212.09 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41222,7 +41307,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 257.81 106.68 0)
+		(at 267.97 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -41232,7 +41317,7 @@
 		(dnp no)
 		(uuid "9d2a6595-f5e5-49b0-978b-93f7c3fdaf65")
 		(property "Reference" "#PWR0263"
-			(at 257.81 110.49 0)
+			(at 267.97 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41243,7 +41328,7 @@
 			)
 		)
 		(property "Value" "+3V3FPGA"
-			(at 252.984 102.362 0)
+			(at 263.144 96.012 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41254,7 +41339,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 257.81 106.68 0)
+			(at 267.97 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41265,7 +41350,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 257.81 106.68 0)
+			(at 267.97 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41276,7 +41361,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 257.81 106.68 0)
+			(at 267.97 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41293,84 +41378,6 @@
 			(project "Headless"
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
 					(reference "#PWR0263")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 231.14 137.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9ea7306e-d93d-4399-a477-8887cbc481b6")
-		(property "Reference" "#PWR0397"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3FPGA"
-			(at 226.314 132.842 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 231.14 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.14 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 231.14 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f53e4bc9-90a8-4378-8720-b311a88e1416")
-		)
-		(instances
-			(project "Headless"
-				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
-					(reference "#PWR0397")
 					(unit 1)
 				)
 			)
@@ -42040,7 +42047,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SamacSys_Parts:VARC1005X41N"
+		(property "Footprint" "PCM_JLCPCB:R_0402"
 			(at 52.07 -73.33 0)
 			(hide yes)
 			(show_name no)
@@ -43998,107 +44005,6 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_fab:PinHeader_01x08_P2.54mm_Vertical_THT_D1.4mm")
-		(at 266.7 147.32 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ad55916c-d5de-4e0c-a289-db5be365fa4e")
-		(property "Reference" "J6"
-			(at 269.24 147.3199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "JTAGHDR_FPGA"
-			(at 269.24 149.8599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "PCM_fab:PinHeader_01x08_P2.54mm_Vertical_THT_D1.4mm"
-			(at 266.7 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Connector Header Through Hole 8 positions 0.100\" (2.54mm)"
-			(at 266.7 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "fdeec3d5-868e-4d61-8160-a6d00bbf39f1")
-		)
-		(pin "6"
-			(uuid "6073dd8a-330d-4bec-96a2-4a3b130158e9")
-		)
-		(pin "7"
-			(uuid "f6c80c6f-9b16-44fc-ab77-b25db4612aa5")
-		)
-		(pin "1"
-			(uuid "bc5701a3-a43b-46f6-b883-614a662a3dd3")
-		)
-		(pin "5"
-			(uuid "7f47e567-3d18-48ac-8c80-ca84893ed916")
-		)
-		(pin "4"
-			(uuid "61bd7a66-8abc-4d28-afb3-c2e9c8de7271")
-		)
-		(pin "8"
-			(uuid "1d147f51-08a7-433c-af16-b223e548effa")
-		)
-		(pin "2"
-			(uuid "82a3c55d-bf26-4454-ae68-5ce190e2cf7e")
-		)
-		(instances
-			(project "Headless"
-				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
-					(reference "J6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Transistor_FET:T2N7002AK")
 		(at 154.94 128.27 0)
 		(unit 1)
@@ -45163,7 +45069,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:CLG484_XIL-L"
+		(property "Footprint" "CLG484_XIL"
 			(at 95.25 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -46736,6 +46642,113 @@
 			(project "Headless"
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
 					(reference "#PWR0182")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_ARM_JTAG_SWD_10")
+		(at 240.03 135.89 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b6c58c81-3a3d-4a9a-9d05-0b9d7072b053")
+		(property "Reference" "J17"
+			(at 251.46 134.6199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Conn_ARM_JTAG_SWD_10"
+			(at 251.46 137.1599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical"
+			(at 240.03 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf"
+			(at 248.92 167.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface"
+			(at 240.03 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f8ca9559-bc28-424b-ba54-e4628ee9479c")
+		)
+		(pin "2"
+			(uuid "39681fb9-74e9-4c30-8c52-3f9f4a374933")
+		)
+		(pin "3"
+			(uuid "a1d46cc2-fb3b-4144-9052-f53875afb789")
+		)
+		(pin "4"
+			(uuid "23453161-9020-48fa-931b-793d9aa21c1e")
+		)
+		(pin "5"
+			(uuid "0a6d3d00-b656-43c8-bc93-c8bc3910d658")
+		)
+		(pin "6"
+			(uuid "57d642ad-fa75-4851-ac5b-72909563eba4")
+		)
+		(pin "7"
+			(uuid "d1ae3753-3c27-485d-9e2b-cef411de8e82")
+		)
+		(pin "8"
+			(uuid "23c1a727-c08b-41e9-96ea-1dd0b856c047")
+		)
+		(pin "9"
+			(uuid "cd7ddc07-639d-4283-9138-1cab0c415ed6")
+		)
+		(pin "10"
+			(uuid "b83c5ce0-f6ff-401f-9e0b-e23622917493")
+		)
+		(instances
+			(project "Headless"
+				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
+					(reference "J17")
 					(unit 1)
 				)
 			)
@@ -48513,7 +48526,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0402,4.7kΩ")
-		(at 222.25 143.51 0)
+		(at 210.82 135.89 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -48524,7 +48537,7 @@
 		(dnp no)
 		(uuid "c6cc46b9-c9e3-43b3-91bf-3981732861b8")
 		(property "Reference" "R105"
-			(at 226.568 143.51 0)
+			(at 204.724 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -48534,7 +48547,7 @@
 			)
 		)
 		(property "Value" "4.7kΩ"
-			(at 222.25 143.51 90)
+			(at 210.82 135.89 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -48544,7 +48557,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0402"
-			(at 220.472 143.51 90)
+			(at 210.82 137.668 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48555,7 +48568,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF4701TCE_C25900.pdf"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48566,7 +48579,7 @@
 			)
 		)
 		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/°C ±1% 4.7kΩ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48577,7 +48590,7 @@
 			)
 		)
 		(property "LCSC" "C25900"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48588,7 +48601,7 @@
 			)
 		)
 		(property "Stock" "7644059"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48599,7 +48612,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48610,7 +48623,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48621,7 +48634,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48632,7 +48645,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48643,7 +48656,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48654,7 +48667,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48665,7 +48678,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48676,7 +48689,7 @@
 			)
 		)
 		(property "Part" "0402WGF4701TCE"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48687,7 +48700,7 @@
 			)
 		)
 		(property "Resistance" "4.7kΩ"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48698,7 +48711,7 @@
 			)
 		)
 		(property "Power(Watts)" "62.5mW"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48709,7 +48722,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48720,7 +48733,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "50V"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48731,7 +48744,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48742,7 +48755,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48753,7 +48766,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 222.25 143.51 0)
+			(at 210.82 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49956,84 +49969,6 @@
 			(project "Headless"
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
 					(reference "#PWR0197")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 238.76 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d4735d60-0017-4c76-bc88-8234e05f8caa")
-		(property "Reference" "#PWR0396"
-			(at 238.76 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3FPGA"
-			(at 233.934 127.762 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 238.76 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 238.76 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "20c93e85-9dd4-4534-b0c2-d3203cc2fa86")
-		)
-		(instances
-			(project "Headless"
-				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
-					(reference "#PWR0396")
 					(unit 1)
 				)
 			)
@@ -52303,7 +52238,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_DIP_x03")
-		(at 250.19 109.22 0)
+		(at 260.35 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -52313,7 +52248,7 @@
 		(dnp no)
 		(uuid "e526f417-a482-4c27-a647-7d635e0e7217")
 		(property "Reference" "SW1"
-			(at 249.936 102.616 0)
+			(at 260.096 96.266 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52323,7 +52258,7 @@
 			)
 		)
 		(property "Value" "SW_DIP_x03"
-			(at 250.19 101.6 0)
+			(at 260.35 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52334,7 +52269,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_DIP_SPSTx03_Slide_9.78x9.8mm_W7.62mm_P2.54mm"
-			(at 250.19 111.76 0)
+			(at 260.35 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52345,7 +52280,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 111.76 0)
+			(at 260.35 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52356,7 +52291,7 @@
 			)
 		)
 		(property "Description" "3x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol"
-			(at 250.19 109.22 0)
+			(at 260.35 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53829,7 +53764,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 251.46 154.94 0)
+		(at 240.03 151.13 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -53840,7 +53775,7 @@
 		(dnp no)
 		(uuid "ee40fec4-e67e-4001-9914-7bd5159703b5")
 		(property "Reference" "#PWR0123"
-			(at 251.46 161.29 0)
+			(at 240.03 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53851,7 +53786,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 251.46 158.242 0)
+			(at 240.03 154.432 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -53861,7 +53796,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 251.46 154.94 0)
+			(at 240.03 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53872,7 +53807,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 154.94 0)
+			(at 240.03 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53883,7 +53818,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 251.46 154.94 0)
+			(at 240.03 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57305,273 +57240,6 @@
 			(project "Headless"
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
 					(reference "C86")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,4.7kΩ")
-		(at 231.14 140.97 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fda397f5-3f36-4ece-ab1c-fe3ff1aac384")
-		(property "Reference" "R104"
-			(at 235.458 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7kΩ"
-			(at 231.14 140.97 90)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
-			(at 229.362 140.97 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF4701TCE_C25900.pdf"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/°C ±1% 4.7kΩ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25900"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "7644059"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" "0.004USD"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Process" "SMT"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Minimum Qty" "20"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Attrition Qty" "10"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Class" "Basic Component"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "0402WGF4701TCE"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Resistance" "4.7kΩ"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power(Watts)" "62.5mW"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Type" "Thick Film Resistors"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Overload Voltage (Max)" "50V"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±1%"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 231.14 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1e56caf0-0a1e-4f2f-9b1c-05b044139286")
-		)
-		(pin "1"
-			(uuid "74d36c6a-c472-42aa-979e-88f301a186f5")
-		)
-		(instances
-			(project "Headless"
-				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
-					(reference "R104")
 					(unit 1)
 				)
 			)
