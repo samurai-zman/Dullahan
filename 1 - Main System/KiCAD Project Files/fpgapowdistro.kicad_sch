@@ -9311,7 +9311,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Coil:0805"
+		(property "Footprint" "Inductor_SMD:L_Neosid_SMS-ME3015"
 			(at 191.77 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -10423,7 +10423,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Coil:0805"
+		(property "Footprint" "Inductor_SMD:L_Neosid_SMS-ME3015"
 			(at 191.77 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10524,7 +10524,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Coil:0805"
+		(property "Footprint" "Inductor_SMD:L_Neosid_SMS-ME3015"
 			(at 191.77 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10702,7 +10702,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Coil:0805"
+		(property "Footprint" "Inductor_SMD:L_Neosid_SMS-ME3015"
 			(at 191.77 72.39 0)
 			(hide yes)
 			(show_name no)

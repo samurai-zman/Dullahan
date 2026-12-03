@@ -902,10 +902,12 @@
       "track_widths": [
         0.0,
         0.127,
+        0.165,
         0.194,
         0.2,
         0.224,
         0.25,
+        0.4,
         0.5,
         0.75,
         1.0
@@ -1351,7 +1353,7 @@
       {
         "clearance": 0.1016,
         "diff_pair_gap": 0.127,
-        "diff_pair_width": 0.3556,
+        "diff_pair_width": 0.245,
         "microvia_diameter": 0.45,
         "microvia_drill": 0.3,
         "name": "USB",
@@ -1538,35 +1540,59 @@
       "/FPGA/FPGA USB/HSDP": [
         "USB"
       ],
-      "/JTAG&Monitor/USB_DN": [
+      "/JTAG/JTAG_D+": [
         "USB"
       ],
-      "/JTAG&Monitor/USB_DP": [
+      "/JTAG/JTAG_D-": [
         "USB"
       ],
-      "/Module Monitoring/I3_M1": [
+      "/JTAG/USB_DN": [
+        "USB"
+      ],
+      "/JTAG/USB_DP": [
+        "USB"
+      ],
+      "/Module Supplies/Module Monitoring/I3_M1": [
         "ADC_LN"
       ],
-      "/Module Monitoring/I3_M2": [
+      "/Module Supplies/Module Monitoring/I3_M2": [
         "ADC_LN"
       ],
-      "/Module Monitoring/I3_M3": [
+      "/Module Supplies/Module Monitoring/I3_M3": [
         "ADC_LN"
       ],
-      "/Module Monitoring/I3_M4": [
+      "/Module Supplies/Module Monitoring/I3_M4": [
         "ADC_LN"
       ],
-      "/Module Monitoring/I5_M1": [
+      "/Module Supplies/Module Monitoring/I5_M1": [
         "ADC_LN"
       ],
-      "/Module Monitoring/I5_M2": [
+      "/Module Supplies/Module Monitoring/I5_M2": [
         "ADC_LN"
       ],
-      "/Module Monitoring/I5_M3": [
+      "/Module Supplies/Module Monitoring/I5_M3": [
         "ADC_LN"
       ],
-      "/Module Monitoring/I5_M4": [
+      "/Module Supplies/Module Monitoring/I5_M4": [
         "ADC_LN"
+      ],
+      "HDMI_CLK_N": [
+        "DFRAM"
+      ],
+      "HDMI_CLK_P": [
+        "DFRAM"
+      ],
+      "HDMI_D0_N": [
+        "DFRAM"
+      ],
+      "HDMI_D0_P": [
+        "DFRAM"
+      ],
+      "HDMI_D1_N": [
+        "DFRAM"
+      ],
+      "HDMI_D1_P": [
+        "DFRAM"
       ]
     },
     "netclass_patterns": [
@@ -1764,7 +1790,7 @@
         "uuid": "dda7fa2c-5331-4d8a-8b2b-3a472ca3df91"
       }
     ],
-    "used_designators": "#PWR1-426,#PWR429,#PWR431-463,#PWR482-483,#PWR485-487,#PWR490,#PWR523-529,#PWR533,#PWR535,#PWR565-566,BT1,C1-236,C239-259,C270-271,C285-286,D1-44,D48-67,FB1,IC1-9,IC13,J1-18,JP1-5,L1-21,Q1-12,R1-114,R116-120,R127-135,R141,R145-151,RV1-4,S1-3,S5-30,S36-55,SW1-2,TH1-2,TP1-7,U1-39,U42,Y1-2",
+    "used_designators": "#PWR1-426,#PWR429,#PWR431-463,#PWR482-483,#PWR485-487,#PWR490-500,#PWR518,#PWR523-531,#PWR533-535,#PWR537-538,#PWR555-561,#PWR565-664,BT1,C1-236,C239-263,C270-271,C285-322,D1-44,D48-74,FB1-3,IC1-10,IC13-16,J1-18,JP1-5,L1-21,Q1-12,R1-120,R127-135,R141,R143,R145-173,RV1-4,S1-3,S5-30,S36-55,SW1-2,TH1-2,TP1-7,U1-40,U42-57,X1,Y1-4",
     "variants": []
   },
   "sheets": [
@@ -1781,16 +1807,16 @@
       "FPGA Power Distro"
     ],
     [
-      "0f001858-e390-45bc-96c2-e37eed9f37b0",
-      "3V3 Regulator Supplies"
+      "d35a2bc1-f958-4ed8-8455-fde0b8a7c1c1",
+      "Module 1 Power1"
     ],
     [
-      "cdc63706-80bd-4a13-919f-4952782c6b50",
+      "8f528341-3831-409f-bf8d-eeee5fb86eea",
       "Module Monitoring"
     ],
     [
-      "c36a798d-07ec-42fd-8228-6ebe2ad63332",
-      "Current Monitor_5V0"
+      "3c405695-3e8c-434e-8824-4217e337c7f7",
+      "Current Monitor_3V3"
     ],
     [
       "02a67ef7-3730-4860-88de-b913baf889a8",
@@ -1802,15 +1828,15 @@
     ],
     [
       "a22c829e-671d-469e-a8b6-9184e14f8343",
-      "5V Boost Supplies"
+      "Module Supplies"
     ],
     [
-      "3c405695-3e8c-434e-8824-4217e337c7f7",
-      "Current Monitor_3V3"
+      "c36a798d-07ec-42fd-8228-6ebe2ad63332",
+      "Current Monitor_5V0"
     ],
     [
       "8183a937-10bc-466c-85e9-6f74e5d0c89c",
-      "JTAG&Monitor"
+      "JTAG"
     ],
     [
       "ac04c22f-7716-4fa3-a384-a301d63d8934",
@@ -1859,6 +1885,26 @@
     [
       "89378dae-ed42-4872-8158-e756cc8253bd",
       "FPGA ETHER"
+    ],
+    [
+      "c569d5d2-bf32-4f83-ae8c-9c9b0f7733b0",
+      "FPGA Display"
+    ],
+    [
+      "38ccf9d9-b62d-4f18-8f91-f00a2abf310a",
+      "Module 1 Power"
+    ],
+    [
+      "f4436540-64cd-42ce-b6ed-788c7c4690bf",
+      "Module 2 Power"
+    ],
+    [
+      "7de96281-6a3b-4058-bf68-4116d0f4459f",
+      "Module 3 Power"
+    ],
+    [
+      "7ea32dca-d70a-4e8b-98f4-849e6621a1ee",
+      "Module 4 Power"
     ]
   ],
   "text_variables": {},

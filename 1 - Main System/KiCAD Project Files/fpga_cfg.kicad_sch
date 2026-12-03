@@ -6825,8 +6825,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 20.828 8.636 0)
+			(property "Reference" "U17"
+				(at 60.198 -6.096 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -6836,7 +6836,7 @@
 				)
 			)
 			(property "Value" "XC7Z020-1CLG484C"
-				(at 20.828 6.096 0)
+				(at 44.45 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -6846,7 +6846,7 @@
 				)
 			)
 			(property "Footprint" "CLG484_XIL"
-				(at 21.336 2.54 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -6858,7 +6858,7 @@
 				)
 			)
 			(property "Datasheet" "XC7Z020-1CLG484C"
-				(at 21.336 2.54 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -8277,8 +8277,8 @@
 			)
 			(symbol "XC7Z020-1CLG484C_2_0"
 				(rectangle
-					(start 17.78 2.54)
-					(end 58.42 -104.14)
+					(start 12.7 0.635)
+					(end 39.37 -116.205)
 					(stroke
 						(width 0)
 						(type default)
@@ -8290,7 +8290,7 @@
 			)
 			(symbol "XC7Z020-1CLG484C_2_1"
 				(pin bidirectional line
-					(at 10.16 -35.56 0)
+					(at 46.99 -109.22 180)
 					(length 7.62)
 					(name "PS_MIO13_500"
 						(effects
@@ -8308,7 +8308,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -60.96 180)
+					(at 46.99 -55.88 180)
 					(length 7.62)
 					(name "PS_MIO18_501"
 						(effects
@@ -8326,7 +8326,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -63.5 180)
+					(at 46.99 -58.42 180)
 					(length 7.62)
 					(name "PS_MIO20_501"
 						(effects
@@ -8344,7 +8344,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -66.04 180)
+					(at 46.99 -60.96 180)
 					(length 7.62)
 					(name "PS_MIO36_501"
 						(effects
@@ -8362,7 +8362,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -101.6 180)
+					(at 46.99 -96.52 180)
 					(length 7.62)
 					(name "PS_MIO30_501"
 						(effects
@@ -8380,7 +8380,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -99.06 180)
+					(at 46.99 -93.98 180)
 					(length 7.62)
 					(name "PS_MIO28_501"
 						(effects
@@ -8398,7 +8398,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -96.52 180)
+					(at 46.99 -91.44 180)
 					(length 7.62)
 					(name "PS_MIO26_501"
 						(effects
@@ -8416,7 +8416,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -93.98 180)
+					(at 46.99 -88.9 180)
 					(length 7.62)
 					(name "PS_MIO22_501"
 						(effects
@@ -8434,7 +8434,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -30.48 0)
+					(at 46.99 -104.14 180)
 					(length 7.62)
 					(name "PS_MIO11_500"
 						(effects
@@ -8452,7 +8452,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -38.1 0)
+					(at 46.99 -111.76 180)
 					(length 7.62)
 					(name "PS_MIO14_500"
 						(effects
@@ -8470,7 +8470,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -68.58 180)
+					(at 46.99 -63.5 180)
 					(length 7.62)
 					(name "PS_MIO24_501"
 						(effects
@@ -8488,7 +8488,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -71.12 180)
+					(at 46.99 -66.04 180)
 					(length 7.62)
 					(name "PS_MIO45_501"
 						(effects
@@ -8506,7 +8506,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -7.62 180)
+					(at 46.99 -2.54 180)
 					(length 7.62)
 					(name "PS_MIO47_501"
 						(effects
@@ -8524,7 +8524,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -10.16 180)
+					(at 46.99 -5.08 180)
 					(length 7.62)
 					(name "PS_MIO43_501"
 						(effects
@@ -8542,7 +8542,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -12.7 180)
+					(at 46.99 -7.62 180)
 					(length 7.62)
 					(name "PS_MIO34_501"
 						(effects
@@ -8560,7 +8560,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -15.24 180)
+					(at 46.99 -10.16 180)
 					(length 7.62)
 					(name "PS_MIO37_501"
 						(effects
@@ -8578,7 +8578,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -25.4 0)
+					(at 46.99 -99.06 180)
 					(length 7.62)
 					(name "PS_MIO9_500"
 						(effects
@@ -8596,7 +8596,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -33.02 0)
+					(at 46.99 -106.68 180)
 					(length 7.62)
 					(name "PS_MIO12_500"
 						(effects
@@ -8614,7 +8614,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -73.66 180)
+					(at 46.99 -68.58 180)
 					(length 7.62)
 					(name "PS_MIO32_501"
 						(effects
@@ -8632,7 +8632,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -76.2 180)
+					(at 46.99 -71.12 180)
 					(length 7.62)
 					(name "PS_MIO41_501"
 						(effects
@@ -8650,7 +8650,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -58.42 180)
+					(at 46.99 -53.34 180)
 					(length 7.62)
 					(name "PS_MIO51_501"
 						(effects
@@ -8668,7 +8668,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -17.78 180)
+					(at 46.99 -12.7 180)
 					(length 7.62)
 					(name "PS_MIO53_501"
 						(effects
@@ -8686,7 +8686,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -20.32 180)
+					(at 46.99 -15.24 180)
 					(length 7.62)
 					(name "PS_MIO39_501"
 						(effects
@@ -8704,7 +8704,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -22.86 180)
+					(at 46.99 -17.78 180)
 					(length 7.62)
 					(name "PS_MIO49_501"
 						(effects
@@ -8722,7 +8722,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -78.74 180)
+					(at 46.99 -73.66 180)
 					(length 7.62)
 					(name "PS_MIO16_501"
 						(effects
@@ -8740,7 +8740,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -81.28 180)
+					(at 46.99 -76.2 180)
 					(length 7.62)
 					(name "PS_MIO27_501"
 						(effects
@@ -8758,7 +8758,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -83.82 180)
+					(at 46.99 -78.74 180)
 					(length 7.62)
 					(name "PS_MIO42_501"
 						(effects
@@ -8776,7 +8776,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -25.4 180)
+					(at 46.99 -20.32 180)
 					(length 7.62)
 					(name "PS_MIO52_501"
 						(effects
@@ -8794,7 +8794,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -27.94 180)
+					(at 46.99 -22.86 180)
 					(length 7.62)
 					(name "PS_MIO48_501"
 						(effects
@@ -8812,7 +8812,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -30.48 180)
+					(at 46.99 -25.4 180)
 					(length 7.62)
 					(name "PS_MIO46_501"
 						(effects
@@ -8830,7 +8830,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -33.02 180)
+					(at 46.99 -27.94 180)
 					(length 7.62)
 					(name "PS_MIO50_501"
 						(effects
@@ -8848,7 +8848,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -40.64 0)
+					(at 46.99 -114.3 180)
 					(length 7.62)
 					(name "PS_MIO15_500"
 						(effects
@@ -8866,7 +8866,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -86.36 180)
+					(at 46.99 -81.28 180)
 					(length 7.62)
 					(name "PS_MIO29_501"
 						(effects
@@ -8884,7 +8884,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -88.9 180)
+					(at 46.99 -83.82 180)
 					(length 7.62)
 					(name "PS_MIO17_501"
 						(effects
@@ -8902,7 +8902,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -53.34 180)
+					(at 46.99 -48.26 180)
 					(length 7.62)
 					(name "PS_MIO19_501"
 						(effects
@@ -8920,7 +8920,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -50.8 180)
+					(at 46.99 -45.72 180)
 					(length 7.62)
 					(name "PS_MIO23_501"
 						(effects
@@ -8938,7 +8938,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -48.26 180)
+					(at 46.99 -43.18 180)
 					(length 7.62)
 					(name "PS_MIO44_501"
 						(effects
@@ -8956,7 +8956,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -45.72 180)
+					(at 46.99 -40.64 180)
 					(length 7.62)
 					(name "PS_MIO40_501"
 						(effects
@@ -8974,7 +8974,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -91.44 180)
+					(at 46.99 -86.36 180)
 					(length 7.62)
 					(name "PS_MIO31_501"
 						(effects
@@ -8992,7 +8992,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -43.18 180)
+					(at 46.99 -38.1 180)
 					(length 7.62)
 					(name "PS_MIO21_501"
 						(effects
@@ -9010,7 +9010,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -40.64 180)
+					(at 46.99 -35.56 180)
 					(length 7.62)
 					(name "PS_MIO25_501"
 						(effects
@@ -9028,7 +9028,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -38.1 180)
+					(at 46.99 -33.02 180)
 					(length 7.62)
 					(name "PS_MIO38_501"
 						(effects
@@ -9046,7 +9046,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -35.56 180)
+					(at 46.99 -30.48 180)
 					(length 7.62)
 					(name "PS_MIO35_501"
 						(effects
@@ -9064,7 +9064,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -27.94 0)
+					(at 46.99 -101.6 180)
 					(length 7.62)
 					(name "PS_MIO10_500"
 						(effects
@@ -9082,7 +9082,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 66.04 -55.88 180)
+					(at 46.99 -50.8 180)
 					(length 7.62)
 					(name "PS_MIO33_501"
 						(effects
@@ -9102,7 +9102,7 @@
 			)
 			(symbol "XC7Z020-1CLG484C_3_0"
 				(rectangle
-					(start 17.78 0)
+					(start 17.78 -1.27)
 					(end 73.66 -132.08)
 					(stroke
 						(width 0)
@@ -9151,7 +9151,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -26.67 0)
+					(at 10.16 -13.97 0)
 					(length 7.62)
 					(name "IO_L10P_T1_AD11P_35"
 						(effects
@@ -9169,7 +9169,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -29.21 0)
+					(at 10.16 -16.51 0)
 					(length 7.62)
 					(name "IO_L10N_T1_AD11N_35"
 						(effects
@@ -9277,7 +9277,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -2.54 0)
+					(at 10.16 -26.67 0)
 					(length 7.62)
 					(name "IO_L13P_T2_MRCC_35"
 						(effects
@@ -9295,7 +9295,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -5.08 0)
+					(at 10.16 -29.21 0)
 					(length 7.62)
 					(name "IO_L13N_T2_MRCC_35"
 						(effects
@@ -9367,7 +9367,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -12.7 0)
+					(at 10.16 -8.89 0)
 					(length 7.62)
 					(name "IO_L11P_T1_SRCC_35"
 						(effects
@@ -9385,7 +9385,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -15.24 0)
+					(at 10.16 -11.43 0)
 					(length 7.62)
 					(name "IO_L11N_T1_SRCC_35"
 						(effects
@@ -9403,7 +9403,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -7.62 0)
+					(at 10.16 -6.35 0)
 					(length 7.62)
 					(name "IO_L12N_T1_MRCC_35"
 						(effects
@@ -9511,7 +9511,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -10.16 0)
+					(at 10.16 -3.81 0)
 					(length 7.62)
 					(name "IO_L12P_T1_MRCC_35"
 						(effects
@@ -9529,7 +9529,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -17.78 0)
+					(at 10.16 -19.05 0)
 					(length 7.62)
 					(name "IO_L14P_T2_AD4P_SRCC_35"
 						(effects
@@ -9925,7 +9925,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -50.8 180)
+					(at 81.28 -49.53 180)
 					(length 7.62)
 					(name "IO_0_34"
 						(effects
@@ -10033,7 +10033,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -53.34 180)
+					(at 81.28 -52.07 180)
 					(length 7.62)
 					(name "IO_L1P_T0_34"
 						(effects
@@ -10051,7 +10051,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -55.88 180)
+					(at 81.28 -54.61 180)
 					(length 7.62)
 					(name "IO_L2P_T0_34"
 						(effects
@@ -10069,7 +10069,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -58.42 180)
+					(at 81.28 -57.15 180)
 					(length 7.62)
 					(name "IO_L2N_T0_34"
 						(effects
@@ -10087,7 +10087,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -60.96 180)
+					(at 81.28 -59.69 180)
 					(length 7.62)
 					(name "IO_L7P_T1_34"
 						(effects
@@ -10105,7 +10105,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -63.5 180)
+					(at 81.28 -62.23 180)
 					(length 7.62)
 					(name "IO_L9P_T1_DQS_34"
 						(effects
@@ -10123,7 +10123,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -66.04 180)
+					(at 81.28 -64.77 180)
 					(length 7.62)
 					(name "IO_L8P_T1_34"
 						(effects
@@ -10141,7 +10141,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -68.58 180)
+					(at 81.28 -67.31 180)
 					(length 7.62)
 					(name "IO_L8N_T1_34"
 						(effects
@@ -10159,7 +10159,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -71.12 180)
+					(at 81.28 -69.85 180)
 					(length 7.62)
 					(name "IO_L1N_T0_34"
 						(effects
@@ -10177,7 +10177,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -73.66 180)
+					(at 81.28 -72.39 180)
 					(length 7.62)
 					(name "IO_L3P_T0_DQS_PUDC_B_34"
 						(effects
@@ -10195,7 +10195,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -76.2 180)
+					(at 81.28 -74.93 180)
 					(length 7.62)
 					(name "IO_L7N_T1_34"
 						(effects
@@ -10213,7 +10213,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -2.54 180)
+					(at 81.28 -3.81 180)
 					(length 7.62)
 					(name "IO_L11P_T1_SRCC_34"
 						(effects
@@ -10231,7 +10231,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -5.08 180)
+					(at 81.28 -6.35 180)
 					(length 7.62)
 					(name "IO_L11N_T1_SRCC_34"
 						(effects
@@ -10249,7 +10249,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -78.74 180)
+					(at 81.28 -77.47 180)
 					(length 7.62)
 					(name "IO_L9N_T1_DQS_34"
 						(effects
@@ -10267,7 +10267,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -81.28 180)
+					(at 81.28 -80.01 180)
 					(length 7.62)
 					(name "IO_L3N_T0_DQS_34"
 						(effects
@@ -10285,7 +10285,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -83.82 180)
+					(at 81.28 -82.55 180)
 					(length 7.62)
 					(name "IO_L4P_T0_34"
 						(effects
@@ -10303,7 +10303,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -12.7 180)
+					(at 81.28 -13.97 180)
 					(length 7.62)
 					(name "IO_L12P_T1_MRCC_34"
 						(effects
@@ -10321,7 +10321,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -15.24 180)
+					(at 81.28 -16.51 180)
 					(length 7.62)
 					(name "IO_L12N_T1_MRCC_34"
 						(effects
@@ -10339,7 +10339,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -129.54 180)
+					(at 81.28 -128.27 180)
 					(length 7.62)
 					(name "IO_L10P_T1_34"
 						(effects
@@ -10357,7 +10357,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -127 180)
+					(at 81.28 -125.73 180)
 					(length 7.62)
 					(name "IO_L10N_T1_34"
 						(effects
@@ -10375,7 +10375,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -124.46 180)
+					(at 81.28 -123.19 180)
 					(length 7.62)
 					(name "IO_L6P_T0_34"
 						(effects
@@ -10393,7 +10393,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -45.72 180)
+					(at 81.28 -44.45 180)
 					(length 7.62)
 					(name "IO_L6N_T0_VREF_34"
 						(effects
@@ -10411,7 +10411,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -121.92 180)
+					(at 81.28 -120.65 180)
 					(length 7.62)
 					(name "IO_L4N_T0_34"
 						(effects
@@ -10429,7 +10429,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -20.32 180)
+					(at 81.28 -21.59 180)
 					(length 7.62)
 					(name "IO_L13P_T2_MRCC_34"
 						(effects
@@ -10447,7 +10447,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -17.78 180)
+					(at 81.28 -19.05 180)
 					(length 7.62)
 					(name "IO_L13N_T2_MRCC_34"
 						(effects
@@ -10465,7 +10465,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -119.38 180)
+					(at 81.28 -118.11 180)
 					(length 7.62)
 					(name "IO_L15P_T2_DQS_34"
 						(effects
@@ -10483,7 +10483,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -116.84 180)
+					(at 81.28 -115.57 180)
 					(length 7.62)
 					(name "IO_L15N_T2_DQS_34"
 						(effects
@@ -10501,7 +10501,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -114.3 180)
+					(at 81.28 -113.03 180)
 					(length 7.62)
 					(name "IO_L19P_T3_34"
 						(effects
@@ -10519,7 +10519,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -111.76 180)
+					(at 81.28 -110.49 180)
 					(length 7.62)
 					(name "IO_L5P_T0_34"
 						(effects
@@ -10537,7 +10537,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -109.22 180)
+					(at 81.28 -107.95 180)
 					(length 7.62)
 					(name "IO_L5N_T0_34"
 						(effects
@@ -10555,7 +10555,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -10.16 180)
+					(at 81.28 -11.43 180)
 					(length 7.62)
 					(name "IO_L14P_T2_SRCC_34"
 						(effects
@@ -10573,7 +10573,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -7.62 180)
+					(at 81.28 -8.89 180)
 					(length 7.62)
 					(name "IO_L14N_T2_SRCC_34"
 						(effects
@@ -10591,7 +10591,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -106.68 180)
+					(at 81.28 -105.41 180)
 					(length 7.62)
 					(name "IO_L16P_T2_34"
 						(effects
@@ -10609,7 +10609,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -48.26 180)
+					(at 81.28 -46.99 180)
 					(length 7.62)
 					(name "IO_L19N_T3_VREF_34"
 						(effects
@@ -10627,7 +10627,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -104.14 180)
+					(at 81.28 -102.87 180)
 					(length 7.62)
 					(name "IO_L24P_T3_34"
 						(effects
@@ -10645,7 +10645,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -101.6 180)
+					(at 81.28 -100.33 180)
 					(length 7.62)
 					(name "IO_L20P_T3_34"
 						(effects
@@ -10663,7 +10663,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -99.06 180)
+					(at 81.28 -97.79 180)
 					(length 7.62)
 					(name "IO_L20N_T3_34"
 						(effects
@@ -10681,7 +10681,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -96.52 180)
+					(at 81.28 -95.25 180)
 					(length 7.62)
 					(name "IO_L18P_T2_34"
 						(effects
@@ -10699,7 +10699,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -93.98 180)
+					(at 81.28 -92.71 180)
 					(length 7.62)
 					(name "IO_L18N_T2_34"
 						(effects
@@ -10717,7 +10717,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -91.44 180)
+					(at 81.28 -90.17 180)
 					(length 7.62)
 					(name "IO_L16N_T2_34"
 						(effects
@@ -10735,7 +10735,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -88.9 180)
+					(at 81.28 -87.63 180)
 					(length 7.62)
 					(name "IO_25_34"
 						(effects
@@ -10753,7 +10753,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -86.36 180)
+					(at 81.28 -85.09 180)
 					(length 7.62)
 					(name "IO_L24N_T3_34"
 						(effects
@@ -10771,7 +10771,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -25.4 180)
+					(at 81.28 -24.13 180)
 					(length 7.62)
 					(name "IO_L23P_T3_34"
 						(effects
@@ -10789,7 +10789,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -27.94 180)
+					(at 81.28 -26.67 180)
 					(length 7.62)
 					(name "IO_L22P_T3_34"
 						(effects
@@ -10807,7 +10807,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -30.48 180)
+					(at 81.28 -29.21 180)
 					(length 7.62)
 					(name "IO_L17P_T2_34"
 						(effects
@@ -10825,7 +10825,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -33.02 180)
+					(at 81.28 -31.75 180)
 					(length 7.62)
 					(name "IO_L17N_T2_34"
 						(effects
@@ -10843,7 +10843,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -35.56 180)
+					(at 81.28 -34.29 180)
 					(length 7.62)
 					(name "IO_L21P_T3_DQS_34"
 						(effects
@@ -10861,7 +10861,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -38.1 180)
+					(at 81.28 -36.83 180)
 					(length 7.62)
 					(name "IO_L21N_T3_DQS_34"
 						(effects
@@ -10879,7 +10879,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -40.64 180)
+					(at 81.28 -39.37 180)
 					(length 7.62)
 					(name "IO_L23N_T3_34"
 						(effects
@@ -10897,7 +10897,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 81.28 -43.18 180)
+					(at 81.28 -41.91 180)
 					(length 7.62)
 					(name "IO_L22N_T3_34"
 						(effects
@@ -10917,7 +10917,7 @@
 			)
 			(symbol "XC7Z020-1CLG484C_4_0"
 				(rectangle
-					(start 17.78 0)
+					(start 17.78 -3.2143)
 					(end 62.23 -134.62)
 					(stroke
 						(width 0)
@@ -10948,7 +10948,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 69.85 -2.54 180)
+					(at 69.85 -6.35 180)
 					(length 7.62)
 					(name "IO_L14N_T2_SRCC_13"
 						(effects
@@ -10966,7 +10966,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 69.85 -5.08 180)
+					(at 69.85 -8.89 180)
 					(length 7.62)
 					(name "IO_L14P_T2_SRCC_13"
 						(effects
@@ -10984,7 +10984,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 69.85 -7.62 180)
+					(at 69.85 -11.43 180)
 					(length 7.62)
 					(name "IO_L11N_T1_SRCC_13"
 						(effects
@@ -11002,7 +11002,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 69.85 -10.16 180)
+					(at 69.85 -13.97 180)
 					(length 7.62)
 					(name "IO_L11P_T1_SRCC_13"
 						(effects
@@ -11128,7 +11128,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -13.97 0)
+					(at 10.16 -16.51 0)
 					(length 7.62)
 					(name "IO_L12N_T1_MRCC_33"
 						(effects
@@ -11146,7 +11146,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -2.54 0)
+					(at 10.16 -6.35 0)
 					(length 7.62)
 					(name "IO_L11N_T1_SRCC_33"
 						(effects
@@ -12352,7 +12352,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -10.16 0)
+					(at 10.16 -13.97 0)
 					(length 7.62)
 					(name "IO_L14P_T2_SRCC_33"
 						(effects
@@ -12370,7 +12370,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -21.59 0)
+					(at 10.16 -24.13 0)
 					(length 7.62)
 					(name "IO_L13P_T2_MRCC_33"
 						(effects
@@ -12388,7 +12388,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -19.05 0)
+					(at 10.16 -21.59 0)
 					(length 7.62)
 					(name "IO_L13N_T2_MRCC_33"
 						(effects
@@ -12478,7 +12478,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 69.85 -21.59 180)
+					(at 69.85 -24.13 180)
 					(length 7.62)
 					(name "IO_L13N_T2_MRCC_13"
 						(effects
@@ -12496,7 +12496,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 69.85 -19.05 180)
+					(at 69.85 -21.59 180)
 					(length 7.62)
 					(name "IO_L13P_T2_MRCC_13"
 						(effects
@@ -12514,7 +12514,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 69.85 -16.51 180)
+					(at 69.85 -19.05 180)
 					(length 7.62)
 					(name "IO_L12N_T1_MRCC_13"
 						(effects
@@ -12532,7 +12532,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 69.85 -13.97 180)
+					(at 69.85 -16.51 180)
 					(length 7.62)
 					(name "IO_L12P_T1_MRCC_13"
 						(effects
@@ -12640,7 +12640,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -7.62 0)
+					(at 10.16 -11.43 0)
 					(length 7.62)
 					(name "IO_L14N_T2_SRCC_33"
 						(effects
@@ -12658,7 +12658,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -16.51 0)
+					(at 10.16 -19.05 0)
 					(length 7.62)
 					(name "IO_L12P_T1_MRCC_33"
 						(effects
@@ -12676,7 +12676,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -5.08 0)
+					(at 10.16 -8.89 0)
 					(length 7.62)
 					(name "IO_L11P_T1_SRCC_33"
 						(effects
@@ -16222,22 +16222,16 @@
 		(uuid "01078b54-368a-4639-81b2-a42da2865005")
 	)
 	(junction
-		(at 55.88 22.86)
+		(at 43.18 20.32)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "023eecac-0d0d-44b1-90ee-b327c2e012df")
+		(uuid "09a77787-bc85-4646-b7f0-dafae940227a")
 	)
 	(junction
 		(at 72.39 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0a0bec3c-c6c6-4fb3-b46a-f7a09d9fb5b6")
-	)
-	(junction
-		(at 55.88 21.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0ea20848-1760-4848-9bff-c61dded05571")
 	)
 	(junction
 		(at 72.39 55.88)
@@ -16268,6 +16262,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "148ae686-4025-4002-9bfe-38ab20a39278")
+	)
+	(junction
+		(at 76.2 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "15d417d1-a427-4787-984d-98cad9a68a24")
 	)
 	(junction
 		(at 36.83 55.88)
@@ -16316,6 +16316,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2cb7e88c-004c-4879-b023-1e50edb17240")
+	)
+	(junction
+		(at 59.69 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2cc9c54e-3568-4c61-afd1-648b0c79c790")
 	)
 	(junction
 		(at 81.28 93.98)
@@ -16510,12 +16516,6 @@
 		(uuid "869a7a65-5269-4784-8bb7-ecd34290b493")
 	)
 	(junction
-		(at 55.88 20.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "893caa5d-0470-4df8-807f-d35f79501d48")
-	)
-	(junction
 		(at 72.39 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -16556,6 +16556,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9b22e4b4-8c1a-4475-ab0b-56d14a31e931")
+	)
+	(junction
+		(at 82.55 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b41327f-d6d8-46f2-8a22-d67c64e7b9b9")
 	)
 	(junction
 		(at 93.98 55.88)
@@ -16648,6 +16654,12 @@
 		(uuid "c605f82d-b099-4d2d-ab1b-c64ba75e6703")
 	)
 	(junction
+		(at 26.67 17.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c6ffd4de-2287-479e-8f1d-55080ac27f39")
+	)
+	(junction
 		(at 72.39 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -16738,12 +16750,6 @@
 		(uuid "e95db7ee-7421-4b9f-bb41-eb3735d26fda")
 	)
 	(junction
-		(at 54.61 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ee71261b-8501-4fde-b08d-86c3ae0a905d")
-	)
-	(junction
 		(at 63.5 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -16784,6 +16790,16 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fdbc9116-d5dc-4e58-ace4-752ec783f5d4")
+	)
+	(wire
+		(pts
+			(xy 90.17 40.64) (xy 93.98 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00a8ffec-bd70-46bd-9bcd-3b3f99ac6dd3")
 	)
 	(wire
 		(pts
@@ -16844,6 +16860,16 @@
 			(type default)
 		)
 		(uuid "0997c27f-6763-4038-a40c-13b63c3ff7fc")
+	)
+	(wire
+		(pts
+			(xy 76.2 25.4) (xy 83.82 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ab86361-4696-4bf7-95c8-dbb0a9e7c53b")
 	)
 	(wire
 		(pts
@@ -16957,6 +16983,16 @@
 	)
 	(wire
 		(pts
+			(xy 26.67 17.78) (xy 83.82 17.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b1fed8c-18b6-457e-ac4c-8d4efeea2f7c")
+	)
+	(wire
+		(pts
 			(xy 36.83 132.08) (xy 27.94 132.08)
 		)
 		(stroke
@@ -16964,16 +17000,6 @@
 			(type default)
 		)
 		(uuid "1c6bb3b0-82d3-4997-9b72-0f31e0384ad8")
-	)
-	(wire
-		(pts
-			(xy 63.5 17.78) (xy 83.82 17.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1cc94363-470d-4345-8247-22dd68405f78")
 	)
 	(wire
 		(pts
@@ -17027,6 +17053,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 20.32) (xy 43.18 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28036119-d866-42a2-aeb9-2d338f184701")
+	)
+	(wire
+		(pts
 			(xy 168.91 60.96) (xy 175.26 60.96)
 		)
 		(stroke
@@ -17057,6 +17093,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 38.1) (xy 82.55 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ef82822-e750-40ca-9294-3938932600ab")
+	)
+	(wire
+		(pts
 			(xy 144.78 180.34) (xy 151.13 180.34)
 		)
 		(stroke
@@ -17074,16 +17120,6 @@
 			(type default)
 		)
 		(uuid "303025d8-c0b3-4939-b8d0-9f6a5997a1dc")
-	)
-	(wire
-		(pts
-			(xy 63.5 22.86) (xy 83.82 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30450a55-bbed-4054-9354-3b4e8e31480d")
 	)
 	(wire
 		(pts
@@ -17157,16 +17193,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 33.02) (xy 54.61 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3cd8055f-1229-4ab5-8697-d4cadcd65f21")
-	)
-	(wire
-		(pts
 			(xy 147.32 80.01) (xy 148.59 80.01)
 		)
 		(stroke
@@ -17174,6 +17200,26 @@
 			(type default)
 		)
 		(uuid "3d1547a4-eefe-49a4-9f3a-852db9745294")
+	)
+	(wire
+		(pts
+			(xy 57.15 22.86) (xy 59.69 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d363912-7de2-46ae-89b6-ccd9e465c694")
+	)
+	(wire
+		(pts
+			(xy 43.18 20.32) (xy 83.82 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3efcbc9e-de9f-4c91-9c84-9de4862f3f73")
 	)
 	(wire
 		(pts
@@ -17234,16 +17280,6 @@
 			(type default)
 		)
 		(uuid "471b4f3f-5d99-4794-bbd2-7c247d5178fd")
-	)
-	(wire
-		(pts
-			(xy 55.88 20.32) (xy 55.88 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "488542a1-8a5b-4612-aded-e89cfe5704e1")
 	)
 	(wire
 		(pts
@@ -17347,26 +17383,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 17.78) (xy 55.88 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "597b2de7-cf54-42d8-98a6-830a0f531fcc")
-	)
-	(wire
-		(pts
-			(xy 63.5 25.4) (xy 83.82 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5995a318-7ab4-4569-b854-39d32aa5c1f1")
-	)
-	(wire
-		(pts
 			(xy 240.03 76.2) (xy 234.95 76.2)
 		)
 		(stroke
@@ -17407,6 +17423,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 22.86) (xy 83.82 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ffa0eda-6a22-4db9-b8c4-7238d7894d13")
+	)
+	(wire
+		(pts
 			(xy 81.28 119.38) (xy 93.98 119.38)
 		)
 		(stroke
@@ -17437,6 +17463,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 25.4) (xy 76.2 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "664119fc-9947-48d4-ad70-71fdc7f4c519")
+	)
+	(wire
+		(pts
 			(xy 212.09 128.27) (xy 210.82 128.27)
 		)
 		(stroke
@@ -17444,16 +17480,6 @@
 			(type default)
 		)
 		(uuid "6e086800-c801-48a4-82ca-711a3b86558a")
-	)
-	(wire
-		(pts
-			(xy 55.88 22.86) (xy 55.88 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "726e4db0-355e-4044-b292-307020763902")
 	)
 	(wire
 		(pts
@@ -17507,6 +17533,16 @@
 	)
 	(wire
 		(pts
+			(xy 27.94 45.72) (xy 27.94 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e741526-f39b-4351-8535-b7b511935f1d")
+	)
+	(wire
+		(pts
 			(xy 54.61 182.88) (xy 45.72 182.88)
 		)
 		(stroke
@@ -17514,16 +17550,6 @@
 			(type default)
 		)
 		(uuid "7e95a80b-1ec5-4e36-ada5-e21b0b06afa7")
-	)
-	(wire
-		(pts
-			(xy 53.34 33.02) (xy 54.61 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f979826-8bf9-4e26-bee8-231803d3a059")
 	)
 	(wire
 		(pts
@@ -17557,6 +17583,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 38.1) (xy 46.99 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "848f4f94-c066-48e6-8ffb-8deb0a8170a0")
+	)
+	(wire
+		(pts
 			(xy 63.5 170.18) (xy 54.61 170.18)
 		)
 		(stroke
@@ -17574,16 +17610,6 @@
 			(type default)
 		)
 		(uuid "86e9d376-a7a6-4534-8814-6e211fdd0039")
-	)
-	(wire
-		(pts
-			(xy 53.34 40.64) (xy 93.98 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a0087af-0beb-4d50-b60b-535604e2e61b")
 	)
 	(wire
 		(pts
@@ -17614,16 +17640,6 @@
 			(type default)
 		)
 		(uuid "9613e006-4953-4d2e-b665-1f47efe2150c")
-	)
-	(wire
-		(pts
-			(xy 71.12 35.56) (xy 93.98 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "979d1508-4b35-4f74-a0f5-3157420d090e")
 	)
 	(wire
 		(pts
@@ -17717,16 +17733,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 21.59) (xy 55.88 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "acd28f02-4ec6-4844-8f37-03fa70e19cf4")
-	)
-	(wire
-		(pts
 			(xy 191.77 20.32) (xy 180.34 20.32)
 		)
 		(stroke
@@ -17764,6 +17770,16 @@
 			(type default)
 		)
 		(uuid "b6bfc020-f32a-44dd-a53a-393d4ab3f592")
+	)
+	(wire
+		(pts
+			(xy 24.13 17.78) (xy 26.67 17.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b80deca1-c6be-4cb2-b48d-bcd50630aef9")
 	)
 	(wire
 		(pts
@@ -17807,6 +17823,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 33.02) (xy 93.98 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bce7bfb8-176e-43d9-a473-9235f055463b")
+	)
+	(wire
+		(pts
 			(xy 227.33 35.56) (xy 233.68 35.56)
 		)
 		(stroke
@@ -17834,26 +17860,6 @@
 			(type default)
 		)
 		(uuid "c1ca3f6c-8f08-49ec-b33b-7c077b02cfba")
-	)
-	(wire
-		(pts
-			(xy 25.4 35.56) (xy 54.61 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1e3927c-c8b8-4f77-8d71-68f57e0e60db")
-	)
-	(wire
-		(pts
-			(xy 54.61 33.02) (xy 93.98 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2863968-9dde-43f6-8a94-bf30b2b17942")
 	)
 	(wire
 		(pts
@@ -17914,16 +17920,6 @@
 			(type default)
 		)
 		(uuid "cee5c728-5639-4d7f-a5f6-ae36a5246957")
-	)
-	(wire
-		(pts
-			(xy 71.12 38.1) (xy 93.98 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfac4b7c-f9ed-4a6c-b223-0ea2c43e56e2")
 	)
 	(wire
 		(pts
@@ -17994,16 +17990,6 @@
 			(type default)
 		)
 		(uuid "da9b8aa3-6fcc-45f2-a380-243837cf825f")
-	)
-	(wire
-		(pts
-			(xy 63.5 20.32) (xy 83.82 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dcdd0c3d-e086-40aa-ad6b-bca9234e4a35")
 	)
 	(wire
 		(pts
@@ -18157,6 +18143,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 38.1) (xy 93.98 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb5b7245-2c54-43c4-b6a1-883cff889ef9")
+	)
+	(wire
+		(pts
 			(xy 81.28 157.48) (xy 93.98 157.48)
 		)
 		(stroke
@@ -18164,6 +18160,16 @@
 			(type default)
 		)
 		(uuid "fb7429dd-0efe-4580-8851-410a661ad7e5")
+	)
+	(wire
+		(pts
+			(xy 83.82 35.56) (xy 93.98 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb75d9c5-0109-470f-b8ad-bc214a2333ee")
 	)
 	(wire
 		(pts
@@ -18205,16 +18211,6 @@
 		)
 		(uuid "0c8c91ed-8aff-47e2-8f92-55520b7b1622")
 	)
-	(label "FPGA_TMS"
-		(at 71.12 22.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2bd27934-6f28-4b20-9aa9-f9832227b545")
-	)
 	(label "PS_nPOR"
 		(at 160.02 58.42 180)
 		(effects
@@ -18245,16 +18241,6 @@
 		)
 		(uuid "3c80de82-8e6b-438f-a6ca-f0c2d0197984")
 	)
-	(label "FPGA_TDI"
-		(at 71.12 17.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "40b325d5-03c8-4a12-9013-803b415be1b4")
-	)
 	(label "QBOO_VM0"
 		(at 148.59 86.36 180)
 		(effects
@@ -18265,18 +18251,8 @@
 		)
 		(uuid "437b184a-a5eb-4f2e-8e0f-00241b147c58")
 	)
-	(label "FPGA_TCK"
-		(at 71.12 25.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "47055b33-282d-42af-93d2-3f2ce0aed7b1")
-	)
 	(label "nINIT"
-		(at 71.12 40.64 0)
+		(at 90.17 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18286,7 +18262,7 @@
 		(uuid "4c23f8a2-3727-4ff6-94b4-410b7c8ccf84")
 	)
 	(label "DONE"
-		(at 71.12 35.56 0)
+		(at 83.82 35.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18346,7 +18322,7 @@
 		(uuid "7609b40e-4067-4cb9-8ac3-a17333170df6")
 	)
 	(label "nPROGRAM"
-		(at 71.12 33.02 0)
+		(at 83.82 33.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18354,16 +18330,6 @@
 			(justify left bottom)
 		)
 		(uuid "7728c562-c46f-48a8-b6bc-afafb4603bc0")
-	)
-	(label "FPGA_TDO"
-		(at 71.12 20.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7b9ef59b-db75-4b48-87ae-6b498af6038a")
 	)
 	(label "FPGA_TDI"
 		(at 215.9 140.97 0)
@@ -18455,6 +18421,16 @@
 		)
 		(uuid "bd91b12b-accd-4e11-a3d3-18e564ea2571")
 	)
+	(label "nPROGRAM"
+		(at 45.72 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dfc8eca4-d4fb-4e27-9ad7-7a963db09f2e")
+	)
 	(label "PS_LED"
 		(at 132.08 128.27 0)
 		(effects
@@ -18474,6 +18450,102 @@
 			(justify left bottom)
 		)
 		(uuid "f365047d-0154-4015-af96-881655968016")
+	)
+	(global_label "FPGA_TMS"
+		(shape input)
+		(at 57.15 22.86 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "112aa26a-5478-45c0-b631-0542e67a3727")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.8515 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "FPGA_TDO"
+		(shape input)
+		(at 40.64 20.32 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "29c12930-c935-41bb-8eef-5d08842cfa73")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 28.4019 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "FPGA_TCK"
+		(shape input)
+		(at 73.66 25.4 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "64f06694-46ff-47c4-b989-f06dd2f4e809")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 61.4824 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "FPGA_TDI"
+		(shape input)
+		(at 24.13 17.78 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6e038143-6298-4206-ae74-c08f5ea029f4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 12.6176 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(hierarchical_label "UART0_RX"
 		(shape input)
@@ -21667,6 +21739,84 @@
 			(project "Headless"
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
 					(reference "#PWR0191")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 76.2 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1bbc187b-7aa8-489a-8492-4c2dbb8c485b")
+		(property "Reference" "#PWR042"
+			(at 76.2 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 76.2 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 76.2 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b4f9ae42-253a-4179-be26-96d3421d5834")
+		)
+		(instances
+			(project "Headless"
+				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -27810,252 +27960,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDD")
-		(at 55.88 21.59 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3fb6cd92-3d43-4161-a7e4-21b47bb62a52")
-		(property "Reference" "#PWR0241"
-			(at 49.53 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDD"
-			(at 52.07 21.5899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Aesthetic:GNSS_Flex_Template"
-			(at 55.88 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 55.88 21.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dc375a8b-97db-4d85-adb4-0dc1e03ac5ff")
-		)
-		(instances
-			(project "Headless"
-				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
-					(reference "#PWR0241")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SamacSys_Parts:CG0402MLU-3.3G")
-		(at 66.04 20.32 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "409582e4-926f-4fe1-9f0e-f4558969bb06")
-		(property "Reference" "RV3"
-			(at 66.294 21.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CG0402MLU-3.3G"
-			(at 59.436 23.368 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
-			(at 52.07 -75.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/MLU.pdf"
-			(at 52.07 -175.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "ESD Suppressors / TVS Diodes CHIP GUARD 3.3VOLT"
-			(at 66.04 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "0.41"
-			(at 52.07 -375.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Bourns"
-			(at 52.07 -475.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CG0402MLU-3.3G"
-			(at 52.07 -575.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "652-CG0402MLU-3.3G"
-			(at 52.07 -675.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bourns/CG0402MLU-3.3G?qs=m8myXnDJXpWVM8EQWErxtQ%3D%3D"
-			(at 52.07 -775.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "CG0402MLU-3.3G"
-			(at 52.07 -875.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/cg0402mlu-3.3g/bourns?utm_currency=USD&region=nac"
-			(at 52.07 -975.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "2"
-			(uuid "4c4c1894-f86a-4c39-857d-06a38d4cf377")
-		)
-		(pin "1"
-			(uuid "7e2bc2e4-0361-4253-b6af-7aad13efadec")
-		)
-		(instances
-			(project "Headless"
-				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
-					(reference "RV3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0402,510Ω")
 		(at 157.48 114.3 0)
 		(unit 1)
@@ -31204,6 +31108,172 @@
 		)
 	)
 	(symbol
+		(lib_id "SamacSys_Parts:CG0402MLU-3.3G")
+		(at 43.18 17.78 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5214b0ed-9407-44e9-b2f1-51f9c3737fe9")
+		(property "Reference" "RV4"
+			(at 39.37 24.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CG0402MLU-3.3G"
+			(at 27.94 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:R_0402"
+			(at -53.01 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/MLU.pdf"
+			(at -153.01 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "ESD Suppressors / TVS Diodes CHIP GUARD 3.3VOLT"
+			(at 43.18 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "0.41"
+			(at -353.01 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Bourns"
+			(at -453.01 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CG0402MLU-3.3G"
+			(at -553.01 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "652-CG0402MLU-3.3G"
+			(at -653.01 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bourns/CG0402MLU-3.3G?qs=m8myXnDJXpWVM8EQWErxtQ%3D%3D"
+			(at -753.01 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "CG0402MLU-3.3G"
+			(at -853.01 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/cg0402mlu-3.3g/bourns?utm_currency=USD&region=nac"
+			(at -953.01 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "2"
+			(uuid "5e3adc87-f5ce-430f-bb4a-a988d9b1da93")
+		)
+		(pin "1"
+			(uuid "7b7e9dca-e2c3-4988-aaf8-897e74706507")
+		)
+		(instances
+			(project "Headless"
+				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
+					(reference "RV4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDD")
 		(at 186.69 91.44 0)
 		(mirror y)
@@ -31361,7 +31431,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0402,4.7kΩ")
-		(at 49.53 33.02 270)
+		(at 31.75 38.1 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -31372,7 +31442,7 @@
 		(dnp no)
 		(uuid "558f334b-596b-4d26-8cf9-587eb1466ee7")
 		(property "Reference" "R54"
-			(at 54.864 31.75 90)
+			(at 31.75 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31382,7 +31452,7 @@
 			)
 		)
 		(property "Value" "4.7kΩ"
-			(at 49.53 33.02 90)
+			(at 31.75 38.1 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -31392,7 +31462,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0402"
-			(at 49.53 34.798 90)
+			(at 31.75 36.322 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31403,7 +31473,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF4701TCE_C25900.pdf"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31414,7 +31484,7 @@
 			)
 		)
 		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/°C ±1% 4.7kΩ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31425,7 +31495,7 @@
 			)
 		)
 		(property "LCSC" "C25900"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31436,7 +31506,7 @@
 			)
 		)
 		(property "Stock" "7644059"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31447,7 +31517,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31458,7 +31528,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31469,7 +31539,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31480,7 +31550,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31491,7 +31561,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31502,7 +31572,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31513,7 +31583,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31524,7 +31594,7 @@
 			)
 		)
 		(property "Part" "0402WGF4701TCE"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31535,7 +31605,7 @@
 			)
 		)
 		(property "Resistance" "4.7kΩ"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31546,7 +31616,7 @@
 			)
 		)
 		(property "Power(Watts)" "62.5mW"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31557,7 +31627,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31568,7 +31638,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "50V"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31579,7 +31649,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31590,7 +31660,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31601,7 +31671,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 49.53 33.02 0)
+			(at 31.75 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31865,7 +31935,7 @@
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:CG0402MLU-3.3G")
-		(at 66.04 25.4 180)
+		(at 76.2 22.86 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31875,7 +31945,7 @@
 		(dnp no)
 		(uuid "56eb7272-c6b7-4a17-a5a4-2a3c9ddabb44")
 		(property "Reference" "RV1"
-			(at 66.294 26.67 0)
+			(at 72.39 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31885,7 +31955,8 @@
 			)
 		)
 		(property "Value" "CG0402MLU-3.3G"
-			(at 59.69 14.478 0)
+			(at 60.96 29.21 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31895,7 +31966,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0402"
-			(at 52.07 -70.79 0)
+			(at -19.99 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31907,7 +31978,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/MLU.pdf"
-			(at 52.07 -170.79 0)
+			(at -119.99 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31919,7 +31990,7 @@
 			)
 		)
 		(property "Description" "ESD Suppressors / TVS Diodes CHIP GUARD 3.3VOLT"
-			(at 66.04 25.4 0)
+			(at 76.2 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31930,7 +32001,7 @@
 			)
 		)
 		(property "Height" "0.41"
-			(at 52.07 -370.79 0)
+			(at -319.99 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31942,7 +32013,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Bourns"
-			(at 52.07 -470.79 0)
+			(at -419.99 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31954,7 +32025,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "CG0402MLU-3.3G"
-			(at 52.07 -570.79 0)
+			(at -519.99 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31966,7 +32037,7 @@
 			)
 		)
 		(property "Mouser Part Number" "652-CG0402MLU-3.3G"
-			(at 52.07 -670.79 0)
+			(at -619.99 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31978,7 +32049,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bourns/CG0402MLU-3.3G?qs=m8myXnDJXpWVM8EQWErxtQ%3D%3D"
-			(at 52.07 -770.79 0)
+			(at -719.99 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31990,7 +32061,7 @@
 			)
 		)
 		(property "Arrow Part Number" "CG0402MLU-3.3G"
-			(at 52.07 -870.79 0)
+			(at -819.99 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32002,7 +32073,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/cg0402mlu-3.3g/bourns?utm_currency=USD&region=nac"
-			(at 52.07 -970.79 0)
+			(at -919.99 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33903,7 +33974,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0402,4.7kΩ")
-		(at 49.53 40.64 270)
+		(at 86.36 40.64 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -33914,7 +33985,7 @@
 		(dnp no)
 		(uuid "6285bd62-4a98-435a-a7af-c60812374110")
 		(property "Reference" "R55"
-			(at 54.864 39.37 90)
+			(at 78.74 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33924,7 +33995,7 @@
 			)
 		)
 		(property "Value" "4.7kΩ"
-			(at 49.53 40.64 90)
+			(at 86.36 40.64 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -33934,7 +34005,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0402"
-			(at 49.53 42.418 90)
+			(at 86.36 42.418 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33945,7 +34016,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF4701TCE_C25900.pdf"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33956,7 +34027,7 @@
 			)
 		)
 		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/°C ±1% 4.7kΩ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33967,7 +34038,7 @@
 			)
 		)
 		(property "LCSC" "C25900"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33978,7 +34049,7 @@
 			)
 		)
 		(property "Stock" "7644059"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33989,7 +34060,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34000,7 +34071,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34011,7 +34082,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34022,7 +34093,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34033,7 +34104,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34044,7 +34115,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34055,7 +34126,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34066,7 +34137,7 @@
 			)
 		)
 		(property "Part" "0402WGF4701TCE"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34077,7 +34148,7 @@
 			)
 		)
 		(property "Resistance" "4.7kΩ"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34088,7 +34159,7 @@
 			)
 		)
 		(property "Power(Watts)" "62.5mW"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34099,7 +34170,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34110,7 +34181,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "50V"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34121,7 +34192,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34132,7 +34203,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34143,7 +34214,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 49.53 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34674,7 +34745,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 71.12 38.1 90)
+		(at 82.55 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34682,10 +34753,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "66691c26-e5c0-47e0-a9a9-7c6d1563d713")
 		(property "Reference" "#PWR0268"
-			(at 74.93 38.1 0)
+			(at 82.55 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34696,7 +34766,7 @@
 			)
 		)
 		(property "Value" "+3V3FPGA"
-			(at 67.31 38.0999 90)
+			(at 83.82 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34707,7 +34777,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 71.12 38.1 0)
+			(at 82.55 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34718,7 +34788,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 38.1 0)
+			(at 82.55 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34729,7 +34799,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 71.12 38.1 0)
+			(at 82.55 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34903,172 +34973,6 @@
 			(project "Headless"
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
 					(reference "#PWR0228")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SamacSys_Parts:CG0402MLU-3.3G")
-		(at 66.04 17.78 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6a8b4ad4-aefe-432c-bea7-4f20523d0fa0")
-		(property "Reference" "RV4"
-			(at 66.294 19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CG0402MLU-3.3G"
-			(at 59.436 20.828 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
-			(at 52.07 -78.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/MLU.pdf"
-			(at 52.07 -178.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "ESD Suppressors / TVS Diodes CHIP GUARD 3.3VOLT"
-			(at 66.04 17.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "0.41"
-			(at 52.07 -378.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Bourns"
-			(at 52.07 -478.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CG0402MLU-3.3G"
-			(at 52.07 -578.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "652-CG0402MLU-3.3G"
-			(at 52.07 -678.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bourns/CG0402MLU-3.3G?qs=m8myXnDJXpWVM8EQWErxtQ%3D%3D"
-			(at 52.07 -778.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "CG0402MLU-3.3G"
-			(at 52.07 -878.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/cg0402mlu-3.3g/bourns?utm_currency=USD&region=nac"
-			(at 52.07 -978.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "2"
-			(uuid "9b69392e-623c-498b-8ff6-cfb998c28365")
-		)
-		(pin "1"
-			(uuid "fd054ea2-9745-41f2-b11a-7103bff4cfba")
-		)
-		(instances
-			(project "Headless"
-				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
-					(reference "RV4")
 					(unit 1)
 				)
 			)
@@ -40755,85 +40659,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 45.72 40.64 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9a7f8ea2-2406-420f-b52d-ef3df982ced6")
-		(property "Reference" "#PWR0393"
-			(at 49.53 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3FPGA"
-			(at 41.91 40.6399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 45.72 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 45.72 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 45.72 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "792abb56-bec9-48c0-9fb3-da756f15986f")
-		)
-		(instances
-			(project "Headless"
-				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
-					(reference "#PWR0393")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDD")
 		(at 81.28 152.4 0)
 		(mirror y)
@@ -41938,7 +41763,8 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 45.72 33.02 90)
+		(at 46.99 38.1 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -41946,10 +41772,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a477dd47-5bf2-4f39-9cf8-2c16bd823775")
 		(property "Reference" "#PWR0394"
-			(at 49.53 33.02 0)
+			(at 46.99 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41960,7 +41785,7 @@
 			)
 		)
 		(property "Value" "+3V3FPGA"
-			(at 41.91 33.0199 90)
+			(at 52.07 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41971,7 +41796,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 33.02 0)
+			(at 46.99 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41982,7 +41807,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 33.02 0)
+			(at 46.99 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41993,7 +41818,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 45.72 33.02 0)
+			(at 46.99 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42017,7 +41842,7 @@
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:CG0402MLU-3.3G")
-		(at 66.04 22.86 180)
+		(at 59.69 20.32 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42027,7 +41852,7 @@
 		(dnp no)
 		(uuid "a4b78f68-7b92-443e-913d-ac5cb14d7680")
 		(property "Reference" "RV2"
-			(at 66.294 24.13 0)
+			(at 55.88 26.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42037,7 +41862,7 @@
 			)
 		)
 		(property "Value" "CG0402MLU-3.3G"
-			(at 59.436 25.908 0)
+			(at 62.738 26.924 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42048,7 +41873,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0402"
-			(at 52.07 -73.33 0)
+			(at -36.5 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42060,7 +41885,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/MLU.pdf"
-			(at 52.07 -173.33 0)
+			(at -136.5 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42072,7 +41897,7 @@
 			)
 		)
 		(property "Description" "ESD Suppressors / TVS Diodes CHIP GUARD 3.3VOLT"
-			(at 66.04 22.86 0)
+			(at 59.69 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42083,7 +41908,7 @@
 			)
 		)
 		(property "Height" "0.41"
-			(at 52.07 -373.33 0)
+			(at -336.5 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42095,7 +41920,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Bourns"
-			(at 52.07 -473.33 0)
+			(at -436.5 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42107,7 +41932,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "CG0402MLU-3.3G"
-			(at 52.07 -573.33 0)
+			(at -536.5 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42119,7 +41944,7 @@
 			)
 		)
 		(property "Mouser Part Number" "652-CG0402MLU-3.3G"
-			(at 52.07 -673.33 0)
+			(at -636.5 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42131,7 +41956,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bourns/CG0402MLU-3.3G?qs=m8myXnDJXpWVM8EQWErxtQ%3D%3D"
-			(at 52.07 -773.33 0)
+			(at -736.5 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42143,7 +41968,7 @@
 			)
 		)
 		(property "Arrow Part Number" "CG0402MLU-3.3G"
-			(at 52.07 -873.33 0)
+			(at -836.5 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42155,7 +41980,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/cg0402mlu-3.3g/bourns?utm_currency=USD&region=nac"
-			(at 52.07 -973.33 0)
+			(at -936.5 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43134,6 +42959,172 @@
 			(project "Headless"
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
 					(reference "R73")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SamacSys_Parts:CG0402MLU-3.3G")
+		(at 26.67 15.24 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a8db5ad8-d2b5-4f7f-b3d5-f147f26b409b")
+		(property "Reference" "RV3"
+			(at 22.86 21.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CG0402MLU-3.3G"
+			(at 29.718 21.844 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:R_0402"
+			(at -69.52 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/MLU.pdf"
+			(at -169.52 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "ESD Suppressors / TVS Diodes CHIP GUARD 3.3VOLT"
+			(at 26.67 15.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "0.41"
+			(at -369.52 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Bourns"
+			(at -469.52 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CG0402MLU-3.3G"
+			(at -569.52 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "652-CG0402MLU-3.3G"
+			(at -669.52 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bourns/CG0402MLU-3.3G?qs=m8myXnDJXpWVM8EQWErxtQ%3D%3D"
+			(at -769.52 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "CG0402MLU-3.3G"
+			(at -869.52 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/cg0402mlu-3.3g/bourns?utm_currency=USD&region=nac"
+			(at -969.52 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "2"
+			(uuid "583426f7-cc80-4aa2-8539-94e68d08ef8a")
+		)
+		(pin "1"
+			(uuid "e343c0cc-f32b-42f8-83f4-66df19acfd50")
+		)
+		(instances
+			(project "Headless"
+				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
+					(reference "RV3")
 					(unit 1)
 				)
 			)
@@ -45060,7 +45051,7 @@
 			)
 		)
 		(property "Value" "XC7Z020-1CLG484C"
-			(at 155.448 13.716 0)
+			(at 139.7 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -46561,6 +46552,10 @@
 		)
 		(instances
 			(project "Headless"
+				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8"
+					(reference "U17")
+					(unit 5)
+				)
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
 					(reference "U17")
 					(unit 5)
@@ -46682,7 +46677,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD"
 			(at 240.03 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -46984,6 +46979,84 @@
 			(project "Headless"
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
 					(reference "#PWR0244")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 59.69 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b9001ee4-f52e-4a5d-8d2a-f3455ab0a2e5")
+		(property "Reference" "#PWR043"
+			(at 59.69 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 59.69 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.69 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 59.69 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22a6529c-9831-4ff9-85bb-f81ef5bdff1a")
+		)
+		(instances
+			(project "Headless"
+				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -48943,6 +49016,84 @@
 			(project "Headless"
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
 					(reference "#PWR0270")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 26.67 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ce80a34e-863a-4c5b-92f9-056afa0d7674")
+		(property "Reference" "#PWR044"
+			(at 26.67 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 26.67 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 26.67 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3831a812-20ca-4b2c-b0d0-90568e9056f7")
+		)
+		(instances
+			(project "Headless"
+				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -51553,7 +51704,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Connectors_Buttons:Tactile Button, 160gf, 12V, 50mA, 4.0mm")
-		(at 20.32 30.48 90)
+		(at 22.86 43.18 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -51563,7 +51714,7 @@
 		(dnp no)
 		(uuid "e13af716-7e77-48a5-b09b-8e40dc8a2d1f")
 		(property "Reference" "S1"
-			(at 27.94 29.2101 90)
+			(at 21.5901 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51574,7 +51725,7 @@
 			)
 		)
 		(property "Value" "Tactile Button, 160gf"
-			(at 27.94 26.67 90)
+			(at 19.05 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51585,7 +51736,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:SW_TS-1088-AR02016"
-			(at 30.48 30.48 0)
+			(at 22.86 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51597,7 +51748,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XUNPU-TS-1088-AR02016_C720477.pdf"
-			(at 20.193 32.766 0)
+			(at 25.146 43.307 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51609,7 +51760,7 @@
 			)
 		)
 		(property "Description" "Without 50mA 4mm 100MΩ 100000 Times 12V 160gf 3mm 2mm Round Button Standing paste SPST SMD Tactile Switches ROHS"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51620,7 +51771,7 @@
 			)
 		)
 		(property "LCSC" "C720477"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51631,7 +51782,7 @@
 			)
 		)
 		(property "Stock" "346801"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51642,7 +51793,7 @@
 			)
 		)
 		(property "Price" "0.044USD"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51653,7 +51804,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51664,7 +51815,7 @@
 			)
 		)
 		(property "Minimum Qty" "5"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51675,7 +51826,7 @@
 			)
 		)
 		(property "Attrition Qty" "4"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51686,7 +51837,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51697,7 +51848,7 @@
 			)
 		)
 		(property "Category" "Switches,Tactile Switches"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51708,7 +51859,7 @@
 			)
 		)
 		(property "Manufacturer" "XUNPU"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51719,7 +51870,7 @@
 			)
 		)
 		(property "Part" "TS-1088-AR02016"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51730,7 +51881,7 @@
 			)
 		)
 		(property "Switch Length" "4mm"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51741,7 +51892,7 @@
 			)
 		)
 		(property "Voltage Rating (Dc)" "12V"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51752,7 +51903,7 @@
 			)
 		)
 		(property "With Lamp" "No"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51763,7 +51914,7 @@
 			)
 		)
 		(property "Operating Force" "160gf@±50gf"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51774,7 +51925,7 @@
 			)
 		)
 		(property "Actuator/Cap Color" "Black"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51785,7 +51936,7 @@
 			)
 		)
 		(property "Mechanical Life" "100000 Times"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51796,7 +51947,7 @@
 			)
 		)
 		(property "Strike Gundam" "NO"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51807,7 +51958,7 @@
 			)
 		)
 		(property "Circuit" "SPST"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51818,7 +51969,7 @@
 			)
 		)
 		(property "Switch Height" "2mm"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51829,7 +51980,7 @@
 			)
 		)
 		(property "Actuator Style" "Round Button"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51840,7 +51991,7 @@
 			)
 		)
 		(property "Switch Width" "3mm"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51851,7 +52002,7 @@
 			)
 		)
 		(property "Contact Current" "50mA"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51862,7 +52013,7 @@
 			)
 		)
 		(property "Operating Temperature" "-30°C~+80°C"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51873,7 +52024,7 @@
 			)
 		)
 		(property "Mounting Style" "Brick nogging"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51884,7 +52035,7 @@
 			)
 		)
 		(property "Insulation Resistance" "100MΩ"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51895,7 +52046,7 @@
 			)
 		)
 		(property "Pin Style" "SMDSplicing"
-			(at 20.32 30.48 0)
+			(at 22.86 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51994,6 +52145,84 @@
 			(project "Headless"
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
 					(reference "#PWR0174")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 43.18 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e2afdd73-65d3-4773-b74d-b33fad48b47c")
+		(property "Reference" "#PWR045"
+			(at 43.18 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDD"
+			(at 43.18 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 43.18 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e223c274-5bc6-43d2-8d50-0a6f71f2df21")
+		)
+		(instances
+			(project "Headless"
+				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -54820,8 +55049,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 17.78 35.56 0)
-		(mirror y)
+		(at 27.94 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -54829,10 +55057,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f12ebb7b-5b41-4946-93e2-0a9dba54d609")
 		(property "Reference" "#PWR0189"
-			(at 17.78 41.91 0)
+			(at 27.94 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54843,7 +55070,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 17.78 40.64 0)
+			(at 27.94 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -54853,7 +55080,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Aesthetic:GNSS_Flex_Template"
-			(at 17.78 35.56 0)
+			(at 27.94 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54864,7 +55091,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 17.78 35.56 0)
+			(at 27.94 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54875,7 +55102,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 17.78 35.56 0)
+			(at 27.94 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
