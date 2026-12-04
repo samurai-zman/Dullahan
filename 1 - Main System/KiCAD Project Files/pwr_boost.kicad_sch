@@ -18203,7 +18203,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "d35a2bc1-f958-4ed8-8455-fde0b8a7c1c1")
-		(property "Sheetname" "Module 1 Power1"
+		(property "Sheetname" "Peripheral Power"
 			(at 187.96 22.1484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18215,7 +18215,7 @@
 			)
 		)
 		(property "Sheetfile" "power_module.kicad_sch"
-			(at 187.96 34.3666 0)
+			(at 187.96 34.8746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18288,7 +18288,7 @@
 		(instances
 			(project "Headless"
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/a22c829e-671d-469e-a8b6-9184e14f8343"
-					(page "4")
+					(page "25")
 				)
 			)
 		)

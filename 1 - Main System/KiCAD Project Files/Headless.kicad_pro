@@ -1534,12 +1534,6 @@
       "/FPGA/FPGA DDR/DQSU_P": [
         "DFRAM"
       ],
-      "/FPGA/FPGA USB/HSDN": [
-        "USB"
-      ],
-      "/FPGA/FPGA USB/HSDP": [
-        "USB"
-      ],
       "/JTAG/JTAG_D+": [
         "USB"
       ],
@@ -1790,7 +1784,7 @@
         "uuid": "dda7fa2c-5331-4d8a-8b2b-3a472ca3df91"
       }
     ],
-    "used_designators": "#PWR1-426,#PWR429,#PWR431-463,#PWR482-483,#PWR485-487,#PWR490-500,#PWR518,#PWR523-531,#PWR533-535,#PWR537-538,#PWR555-561,#PWR565-664,BT1,C1-236,C239-263,C270-271,C285-322,D1-44,D48-74,FB1-3,IC1-10,IC13-16,J1-18,JP1-5,L1-21,Q1-12,R1-120,R127-135,R141,R143,R145-173,RV1-4,S1-3,S5-30,S36-55,SW1-2,TH1-2,TP1-7,U1-40,U42-57,X1,Y1-4",
+    "used_designators": "#PWR1-426,#PWR429,#PWR431-463,#PWR482-483,#PWR485-487,#PWR490-504,#PWR518,#PWR523-531,#PWR533-535,#PWR537-538,#PWR555-562,#PWR565-664,BT1,C1-236,C239-266,C270-271,C278-279,C285-322,D1-44,D48-74,FB1-3,IC1-10,IC13-16,J1-18,JP1-5,L1-21,Q1-12,R1-120,R127-136,R141,R143,R145-173,RV1-4,S1-3,S5-30,S36-55,SW1-2,TH1-2,TP1-7,U1-40,U42-57,X1,Y1-4",
     "variants": []
   },
   "sheets": [
@@ -1805,10 +1799,6 @@
     [
       "d90909eb-79a3-42e8-b97c-ac2a6efe53c6",
       "FPGA Power Distro"
-    ],
-    [
-      "d35a2bc1-f958-4ed8-8455-fde0b8a7c1c1",
-      "Module 1 Power1"
     ],
     [
       "8f528341-3831-409f-bf8d-eeee5fb86eea",
@@ -1879,16 +1869,16 @@
       "FPGA Storage"
     ],
     [
-      "cc5b9cb3-f43a-4eef-8b0d-d3e746eff0a8",
-      "FPGA USB"
-    ],
-    [
       "89378dae-ed42-4872-8158-e756cc8253bd",
       "FPGA ETHER"
     ],
     [
       "c569d5d2-bf32-4f83-ae8c-9c9b0f7733b0",
       "FPGA Display"
+    ],
+    [
+      "d35a2bc1-f958-4ed8-8455-fde0b8a7c1c1",
+      "Peripheral Power"
     ],
     [
       "38ccf9d9-b62d-4f18-8f91-f00a2abf310a",

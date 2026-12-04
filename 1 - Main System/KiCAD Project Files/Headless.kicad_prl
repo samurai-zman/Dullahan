@@ -158,23 +158,13 @@
           "size_x": 1936,
           "size_y": 1048
         }
-      },
-      {
-        "name": "Headless.kicad_sch",
-        "open": true,
-        "window": {
-          "display": 0,
-          "maximized": true,
-          "pos_x": -1928,
-          "pos_y": -8,
-          "size_x": 1936,
-          "size_y": 1048
-        }
       }
     ]
   },
   "schematic": {
-    "hierarchy_collapsed": [],
+    "hierarchy_collapsed": [
+      "/a22c829e-671d-469e-a8b6-9184e14f8343/8f528341-3831-409f-bf8d-eeee5fb86eea/"
+    ],
     "selection_filter": {
       "graphics": true,
       "images": true,

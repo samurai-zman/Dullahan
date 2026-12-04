@@ -3531,9 +3531,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -45.72 180)
+					(at 46.99 -48.26 180)
 					(length 7.62)
-					(name "PS_MIO18_501_S0SS0"
+					(name "PS_MIO18_501_I2C0CK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3549,7 +3549,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -50.8 180)
+					(at 46.99 -45.72 180)
 					(length 7.62)
 					(name "PS_MIO20_501_S0SS2"
 						(effects
@@ -3623,7 +3623,7 @@
 				(pin bidirectional line
 					(at 46.99 -66.04 180)
 					(length 7.62)
-					(name "PS_MIO26_501_S1SS1"
+					(name "PS_MIO26_501_I2C0CK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3747,9 +3747,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -83.82 180)
+					(at 46.99 -86.36 180)
 					(length 7.62)
-					(name "PS_MIO43_501_S0SS1"
+					(name "PS_MIO43_501_I2C0D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3857,7 +3857,7 @@
 				(pin bidirectional line
 					(at 46.99 -104.14 180)
 					(length 7.62)
-					(name "PS_MIO51_501_S1SS2"
+					(name "PS_MIO51_501_I2C0D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3875,7 +3875,7 @@
 				(pin bidirectional line
 					(at 46.99 -111.76 180)
 					(length 7.62)
-					(name "PS_MIO53_501_I2CD"
+					(name "PS_MIO53_501_I2C1D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3947,7 +3947,7 @@
 				(pin bidirectional line
 					(at 46.99 -68.58 180)
 					(length 7.62)
-					(name "PS_MIO27_501_S1SS2"
+					(name "PS_MIO27_501_I2C0D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3963,9 +3963,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -81.28 180)
+					(at 46.99 -83.82 180)
 					(length 7.62)
-					(name "PS_MIO42_501_S0SS0"
+					(name "PS_MIO42_501_I2C0CK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3983,7 +3983,7 @@
 				(pin bidirectional line
 					(at 46.99 -109.22 180)
 					(length 7.62)
-					(name "PS_MIO52_501_I2CCK"
+					(name "PS_MIO52_501_I2C1CK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4037,7 +4037,7 @@
 				(pin bidirectional line
 					(at 46.99 -101.6 180)
 					(length 7.62)
-					(name "PS_MIO50_501_S1SS1"
+					(name "PS_MIO50_501_I2C0CK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4107,9 +4107,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -48.26 180)
+					(at 46.99 -50.8 180)
 					(length 7.62)
-					(name "PS_MIO19_501_S0SS1"
+					(name "PS_MIO19_501_I2C0D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4143,7 +4143,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -86.36 180)
+					(at 46.99 -81.28 180)
 					(length 7.62)
 					(name "PS_MIO44_501_S0SS2"
 						(effects
@@ -29492,6 +29492,16 @@
 	)
 	(wire
 		(pts
+			(xy -270.51 69.85) (xy -267.97 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "036ec6a5-7a6d-4a9d-b5b6-feda95d30048")
+	)
+	(wire
+		(pts
 			(xy 201.93 73.66) (xy 208.28 73.66)
 		)
 		(stroke
@@ -29499,6 +29509,16 @@
 			(type default)
 		)
 		(uuid "065921b2-825c-46c2-a05f-d8faf7e6056d")
+	)
+	(wire
+		(pts
+			(xy -270.51 74.93) (xy -267.97 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f88661d-71de-4809-936a-e0a0779d9843")
 	)
 	(wire
 		(pts
@@ -29539,6 +29559,16 @@
 			(type default)
 		)
 		(uuid "2ea4427e-e5d5-46fc-a12d-73def639ffc7")
+	)
+	(wire
+		(pts
+			(xy -270.51 77.47) (xy -267.97 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35048697-fe3a-4591-a576-eda0d6f7781f")
 	)
 	(wire
 		(pts
@@ -29632,6 +29662,16 @@
 	)
 	(wire
 		(pts
+			(xy -270.51 64.77) (xy -267.97 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a9b6392-1e30-4d3e-96a3-3ce670c9d2c2")
+	)
+	(wire
+		(pts
 			(xy -100.33 186.69) (xy -90.17 186.69)
 		)
 		(stroke
@@ -29639,6 +29679,16 @@
 			(type default)
 		)
 		(uuid "75fcb56c-eef9-459c-b4a7-9ed68d919ab4")
+	)
+	(wire
+		(pts
+			(xy -270.51 67.31) (xy -267.97 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d355c21-6f8f-4a03-bb82-bb698bca79e8")
 	)
 	(wire
 		(pts
@@ -29749,6 +29799,16 @@
 			(type default)
 		)
 		(uuid "d98360ac-ab28-40a0-9c36-1a168cd650b2")
+	)
+	(wire
+		(pts
+			(xy -270.51 72.39) (xy -267.97 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da0ea2e2-fa47-4185-946d-41819df26187")
 	)
 	(wire
 		(pts
@@ -30979,6 +31039,54 @@
 			)
 		)
 	)
+	(global_label "SD_IO_2"
+		(shape input)
+		(at -270.51 74.93 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "34fc8e2d-0e0a-4fa9-a2d9-a1dc1574377e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at -281.0547 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SD_CMD"
+		(shape input)
+		(at -270.51 67.31 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "35385509-6c57-4488-8d38-9b6d9907f288")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at -280.9337 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "HDMI_D1_P"
 		(shape input)
 		(at -254 342.9 0)
@@ -31040,6 +31148,78 @@
 		(uuid "5295cde2-9146-4272-98ac-f1a0886b1327")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at -113.6566 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SD_IO_3"
+		(shape input)
+		(at -270.51 77.47 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7773b14c-7481-43e8-ac41-037291116aab")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at -281.0547 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SD_CLK"
+		(shape input)
+		(at -270.51 69.85 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "88b7a88f-66a3-4020-945d-3d656847b7eb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at -280.5104 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SD_IO_1"
+		(shape input)
+		(at -270.51 72.39 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9080c45f-8c94-4791-9d61-0ca19027e861")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at -281.0547 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31183,6 +31363,30 @@
 		(uuid "cb1afed3-e470-4a3c-96be-023841524c1a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at -113.7171 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SD_IO_0"
+		(shape input)
+		(at -270.51 64.77 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d83eb08e-4835-4d3b-a796-99d9be01fcf4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at -281.0547 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32997,7 +33201,7 @@
 		(dnp no)
 		(uuid "912e3af6-f6a1-4d50-9b24-c86ff19ab88b")
 		(property "Reference" "U17"
-			(at -200.152 68.326 0)
+			(at -224.79 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33007,7 +33211,7 @@
 			)
 		)
 		(property "Value" "XC7Z020-1CLG484C"
-			(at -215.9 53.34 0)
+			(at -247.65 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38793,63 +38997,6 @@
 			(project "Headless"
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8"
 					(page "24")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 180.34 101.6)
-		(size 30.48 24.13)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "cc5b9cb3-f43a-4eef-8b0d-d3e746eff0a8")
-		(property "Sheetname" "FPGA USB"
-			(at 180.34 100.8884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "fpga_usb.kicad_sch"
-			(at 180.34 126.3146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Field2" ""
-			(at 180.34 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "Headless"
-				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8"
-					(page "22")
 				)
 			)
 		)

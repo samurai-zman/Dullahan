@@ -11247,7 +11247,7 @@
 		(uuid "6302cbfd-8d8c-4566-be10-5bfd7bc19bc2")
 	)
 	(hierarchical_label "DP"
-		(shape input)
+		(shape output)
 		(at 128.27 77.47 0)
 		(effects
 			(font
@@ -11258,7 +11258,7 @@
 		(uuid "74dad07a-72c3-4bc3-9990-339b946d2c81")
 	)
 	(hierarchical_label "DN"
-		(shape input)
+		(shape output)
 		(at 128.27 74.93 0)
 		(effects
 			(font

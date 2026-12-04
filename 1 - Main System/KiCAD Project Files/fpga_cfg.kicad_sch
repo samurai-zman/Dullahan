@@ -18499,6 +18499,54 @@
 			)
 		)
 	)
+	(global_label "QBOO_D2_BM2"
+		(shape input)
+		(at 148.59 77.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "52fac8cc-3de4-465b-9596-c093cf3d2dc6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 165.1823 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "QBOO_CS"
+		(shape input)
+		(at 148.59 69.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "541bf028-1ddc-468f-bd20-178441297450")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 160.2838 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "FPGA_TCK"
 		(shape input)
 		(at 73.66 25.4 180)
@@ -18547,6 +18595,102 @@
 			)
 		)
 	)
+	(global_label "QBOO_CLK_BM4"
+		(shape input)
+		(at 148.59 82.55 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7945ed90-bd7f-4699-88d4-ab57f5b61cc3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 166.2709 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "QBOO_D0_BM3"
+		(shape input)
+		(at 148.59 72.39 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f061e733-5984-4a0c-b6da-8b02ab66d0f6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 165.1823 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "QBOO_D3_BM0"
+		(shape input)
+		(at 148.59 80.01 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f74e75d4-76d9-4c54-a4d5-e8dd3fc81142")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 165.1823 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "QBOO_D1_BM1"
+		(shape input)
+		(at 148.59 74.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ff02c31e-bc86-4cbc-a2e1-c761c379e0e1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 165.1823 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(hierarchical_label "UART0_RX"
 		(shape input)
 		(at 166.37 97.79 0)
@@ -18558,50 +18702,6 @@
 		)
 		(uuid "038cb195-19bb-42b3-8288-e44a28748b04")
 	)
-	(hierarchical_label "QBOO_D3_BM0"
-		(shape input)
-		(at 148.59 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "82cfcc44-51ad-4f45-9374-89a2a5eda9df")
-	)
-	(hierarchical_label "QBOO_D2_BM2"
-		(shape input)
-		(at 148.59 77.47 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a9b57fd9-2376-446b-bead-c69d67943564")
-	)
-	(hierarchical_label "QBOO_D0_BM3"
-		(shape input)
-		(at 148.59 72.39 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c1cbed58-72f1-4d6c-bcfb-becc99defdae")
-	)
-	(hierarchical_label "QBOO_CLK_BM4"
-		(shape input)
-		(at 148.59 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d4c2f217-890e-46eb-88f4-c43916599c54")
-	)
 	(hierarchical_label "UART0_TX"
 		(shape input)
 		(at 166.37 95.25 0)
@@ -18612,28 +18712,6 @@
 			(justify left)
 		)
 		(uuid "f16f5be0-a65e-4376-b598-34dcfd369ea3")
-	)
-	(hierarchical_label "QBOO_D1_BM1"
-		(shape input)
-		(at 148.59 74.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f7dd48b2-1f79-4edf-b7e5-28de767ade3c")
-	)
-	(hierarchical_label "QBOO_CS"
-		(shape input)
-		(at 148.59 69.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fda70569-3606-4c20-b522-221ecae9ea50")
 	)
 	(symbol
 		(lib_id "power:GNDD")
@@ -46552,10 +46630,6 @@
 		)
 		(instances
 			(project "Headless"
-				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8"
-					(reference "U17")
-					(unit 5)
-				)
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
 					(reference "U17")
 					(unit 5)

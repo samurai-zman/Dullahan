@@ -1328,7 +1328,7 @@
 				(justify left top)
 			)
 		)
-		(pin "DN" input
+		(pin "DN" output
 			(at 54.61 29.21 0)
 			(uuid "71210671-7336-4544-bc7a-f26e9f9d5c64")
 			(effects
@@ -1338,7 +1338,7 @@
 				(justify right)
 			)
 		)
-		(pin "DP" input
+		(pin "DP" output
 			(at 54.61 31.75 0)
 			(uuid "82414ccb-9bbf-4ff9-9a45-e35278f9adaa")
 			(effects

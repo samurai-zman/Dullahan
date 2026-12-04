@@ -4443,17 +4443,6 @@
 		)
 		(uuid "2d67dd2e-3d3f-4d94-b621-aeec005b6629")
 	)
-	(hierarchical_label "3M2"
-		(shape output)
-		(at 278.13 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "35e622f5-c968-4cfe-8894-70ed4a173b5c")
-	)
 	(hierarchical_label "M3_PG"
 		(shape output)
 		(at 143.51 123.19 0)
@@ -4476,39 +4465,6 @@
 		)
 		(uuid "500e1e7f-eb24-4227-85a2-9cb99fd1c017")
 	)
-	(hierarchical_label "5M1"
-		(shape output)
-		(at 223.52 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "55edb6b6-776e-49c4-a90d-293e6876643b")
-	)
-	(hierarchical_label "5M3"
-		(shape output)
-		(at 223.52 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5a2404bc-52c5-4ccb-ac0b-d704c98da47d")
-	)
-	(hierarchical_label "3M1"
-		(shape output)
-		(at 278.13 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5cfaac8f-3d16-4db7-8528-fb5efc25510a")
-	)
 	(hierarchical_label "M2_PG"
 		(shape output)
 		(at 143.51 80.01 0)
@@ -4519,17 +4475,6 @@
 			(justify left)
 		)
 		(uuid "5f3ed613-07d4-4b1b-94be-cd6bc087563c")
-	)
-	(hierarchical_label "5M2"
-		(shape output)
-		(at 223.52 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6206dba8-5c3c-4320-978e-2c5840dd0350")
 	)
 	(hierarchical_label "M2_5VEN"
 		(shape input)
@@ -4553,28 +4498,6 @@
 		)
 		(uuid "7af40f5f-03c5-449f-aa3d-df4f619fc862")
 	)
-	(hierarchical_label "3M4"
-		(shape output)
-		(at 278.13 153.67 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8d4527e7-920a-4d50-bf01-1f2f9ae05cd6")
-	)
-	(hierarchical_label "5M4"
-		(shape output)
-		(at 223.52 153.67 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9f15c3f4-07c1-429d-97a1-83bee3052448")
-	)
 	(hierarchical_label "M2_3VEN"
 		(shape input)
 		(at 53.34 85.09 180)
@@ -4596,17 +4519,6 @@
 			(justify right)
 		)
 		(uuid "a96007e8-af58-4566-868b-2266d5b2265e")
-	)
-	(hierarchical_label "3M3"
-		(shape output)
-		(at 278.13 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "be4129f2-0975-4b42-91b2-03b17fb27c05")
 	)
 	(hierarchical_label "M4_5VEN"
 		(shape input)
