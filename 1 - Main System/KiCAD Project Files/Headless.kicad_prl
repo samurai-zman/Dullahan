@@ -1,13 +1,13 @@
 {
   "board": {
-    "active_layer": 2,
+    "active_layer": 0,
     "active_layer_preset": "",
     "auto_track_width": false,
     "hidden_netclasses": [],
     "hidden_nets": [
       "GNDA"
     ],
-    "high_contrast_mode": 0,
+    "high_contrast_mode": 1,
     "net_color_mode": 1,
     "opacity": {
       "images": 0.6,
@@ -152,8 +152,20 @@
         "open": false,
         "window": {
           "display": 1,
+          "maximized": false,
+          "pos_x": 1,
+          "pos_y": 1,
+          "size_x": 1918,
+          "size_y": 1030
+        }
+      },
+      {
+        "name": "Headless.kicad_sch",
+        "open": false,
+        "window": {
+          "display": 0,
           "maximized": true,
-          "pos_x": -8,
+          "pos_x": -1928,
           "pos_y": -8,
           "size_x": 1936,
           "size_y": 1048
