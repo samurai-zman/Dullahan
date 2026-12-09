@@ -25,7 +25,7 @@
       "graphics": true,
       "gridItems": true,
       "keepouts": true,
-      "lockedItems": false,
+      "lockedItems": true,
       "otherItems": true,
       "pads": true,
       "text": true,
@@ -163,6 +163,16 @@
       "symbols": true,
       "text": true,
       "wires": true
+    }
+  },
+  "workspace": {
+    "bases": {},
+    "disabled_here": false,
+    "items": {},
+    "items_binding": {
+      "backend": "",
+      "binding": "",
+      "workspace_id": ""
     }
   }
 }

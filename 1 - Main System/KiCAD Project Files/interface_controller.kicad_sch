@@ -1,5 +1,5 @@
 (kicad_sch
-	(version 20261106)
+	(version 20261130)
 	(generator "eeschema")
 	(generator_version "10.99")
 	(uuid "289986f4-984b-4af6-9efc-8982ad6db0f1")
@@ -8149,6 +8149,52 @@
 		)
 		(uuid "38042023-84c1-4d40-bbbe-1a459888d0ce")
 	)
+	(label "RUSB_P"
+		(at 133.35 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3c6f6fff-59cd-4bf7-b207-c2e422a5d7d7")
+		(property "Netclass" "USB"
+			(at 133.35 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+	)
+	(label "RUSB_N"
+		(at 142.24 91.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "50fdb961-3643-416e-9d4d-5d52fae091ce")
+		(property "Netclass" "USB"
+			(at 142.24 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+	)
 	(label "CC1"
 		(at 48.26 82.55 0)
 		(effects
@@ -8330,17 +8376,6 @@
 		)
 		(uuid "04381e3b-59d1-4f7c-a4c7-a785fe4dfc7f")
 	)
-	(hierarchical_label "RUSB_P"
-		(shape input)
-		(at 142.24 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0c231b6e-95e2-4c82-bb1f-2184c8a41a09")
-	)
 	(hierarchical_label "KOL1"
 		(shape input)
 		(at 238.76 95.25 270)
@@ -8395,17 +8430,6 @@
 			(justify left)
 		)
 		(uuid "2f5d870b-eb6b-44b7-9926-77b8497ea286")
-	)
-	(hierarchical_label "RUSB_N"
-		(shape input)
-		(at 142.24 91.44 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "361d2669-ae89-4494-8779-4656321438c1")
 	)
 	(hierarchical_label "COL11"
 		(shape input)

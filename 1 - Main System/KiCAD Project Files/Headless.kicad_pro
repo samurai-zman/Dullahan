@@ -1214,6 +1214,7 @@
       "isolated_pin_label": "warning",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
+      "lib_part_not_released": "warning",
       "lib_symbol_issues": "warning",
       "lib_symbol_mismatch": "warning",
       "missing_bidi_pin": "warning",
@@ -1533,6 +1534,12 @@
       ],
       "/FPGA/FPGA DDR/DQSU_P": [
         "DFRAM"
+      ],
+      "/Interface/Interface Controller/RUSB_N": [
+        "USB"
+      ],
+      "/Interface/Interface Controller/RUSB_P": [
+        "USB"
       ],
       "/JTAG/JTAG_D+": [
         "USB"
@@ -1985,5 +1992,11 @@
         "via_prop_delay": 0
       }
     ]
+  },
+  "workspace": {
+    "backend": "",
+    "binding": "",
+    "library_sources": [],
+    "workspace_id": ""
   }
 }
