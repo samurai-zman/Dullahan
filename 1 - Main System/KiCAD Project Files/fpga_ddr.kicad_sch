@@ -3510,7 +3510,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U17"
-				(at 60.198 -6.096 0)
+				(at 19.05 4.318 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3520,7 +3520,7 @@
 				)
 			)
 			(property "Value" "XC7Z020-1CLG484C"
-				(at 44.45 8.89 0)
+				(at 19.558 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4961,8 +4961,8 @@
 			)
 			(symbol "XC7Z020-1CLG484C_2_0"
 				(rectangle
-					(start 12.7 0.635)
-					(end 39.37 -116.205)
+					(start 0 -1.905)
+					(end 39.37 -118.745)
 					(stroke
 						(width 0)
 						(type default)
@@ -4974,7 +4974,7 @@
 			)
 			(symbol "XC7Z020-1CLG484C_2_1"
 				(pin bidirectional line
-					(at 46.99 -109.22 180)
+					(at -7.62 -12.7 0)
 					(length 7.62)
 					(name "PS_MIO13_500"
 						(effects
@@ -4992,9 +4992,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -55.88 180)
+					(at 46.99 -50.8 180)
 					(length 7.62)
-					(name "PS_MIO18_501"
+					(name "PS_MIO18_501_I2C0CK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5010,9 +5010,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -58.42 180)
+					(at 46.99 -48.26 180)
 					(length 7.62)
-					(name "PS_MIO20_501"
+					(name "PS_MIO20_501_S0SS2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5028,9 +5028,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -60.96 180)
+					(at 46.99 -27.94 180)
 					(length 7.62)
-					(name "PS_MIO36_501"
+					(name "PS_MIO36_501_E1RXD1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5046,9 +5046,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -96.52 180)
+					(at 46.99 -10.16 180)
 					(length 7.62)
-					(name "PS_MIO30_501"
+					(name "PS_MIO30_501_E1TXD1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5064,9 +5064,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -93.98 180)
+					(at 46.99 -5.08 180)
 					(length 7.62)
-					(name "PS_MIO28_501"
+					(name "PS_MIO28_501_E1TXCK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5082,9 +5082,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -91.44 180)
+					(at 46.99 -68.58 180)
 					(length 7.62)
-					(name "PS_MIO26_501"
+					(name "PS_MIO26_501_I2C0CK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5100,9 +5100,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -88.9 180)
+					(at 46.99 -60.96 180)
 					(length 7.62)
-					(name "PS_MIO22_501"
+					(name "PS_MIO22_501_S1MOSI"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5118,7 +5118,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -104.14 180)
+					(at -7.62 -7.62 0)
 					(length 7.62)
 					(name "PS_MIO11_500"
 						(effects
@@ -5136,7 +5136,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -111.76 180)
+					(at -7.62 -15.24 0)
 					(length 7.62)
 					(name "PS_MIO14_500"
 						(effects
@@ -5154,9 +5154,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -63.5 180)
+					(at 46.99 -58.42 180)
 					(length 7.62)
-					(name "PS_MIO24_501"
+					(name "PS_MIO24_501_S1CK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5172,9 +5172,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -66.04 180)
+					(at 46.99 -81.28 180)
 					(length 7.62)
-					(name "PS_MIO45_501"
+					(name "PS_MIO45_501_S0MOSI"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5190,9 +5190,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -2.54 180)
+					(at 46.99 -96.52 180)
 					(length 7.62)
-					(name "PS_MIO47_501"
+					(name "PS_MIO47_501_S1MISO"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5208,9 +5208,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -5.08 180)
+					(at 46.99 -88.9 180)
 					(length 7.62)
-					(name "PS_MIO43_501"
+					(name "PS_MIO43_501_I2C0D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5226,9 +5226,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -7.62 180)
+					(at 46.99 -22.86 180)
 					(length 7.62)
-					(name "PS_MIO34_501"
+					(name "PS_MIO34_501_E1RXCK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5244,9 +5244,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -10.16 180)
+					(at 46.99 -30.48 180)
 					(length 7.62)
-					(name "PS_MIO37_501"
+					(name "PS_MIO37_501_E1RXD2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5262,25 +5262,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -99.06 180)
-					(length 7.62)
-					(name "PS_MIO9_500"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "C4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 46.99 -106.68 180)
+					(at -7.62 -10.16 0)
 					(length 7.62)
 					(name "PS_MIO12_500"
 						(effects
@@ -5298,9 +5280,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -68.58 180)
+					(at 46.99 -15.24 180)
 					(length 7.62)
-					(name "PS_MIO32_501"
+					(name "PS_MIO32_501_E1TXD3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5316,9 +5298,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -71.12 180)
+					(at 46.99 -78.74 180)
 					(length 7.62)
-					(name "PS_MIO41_501"
+					(name "PS_MIO41_501_S0MISO"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5334,9 +5316,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -53.34 180)
+					(at 46.99 -106.68 180)
 					(length 7.62)
-					(name "PS_MIO51_501"
+					(name "PS_MIO51_501_I2C0D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5352,9 +5334,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -12.7 180)
+					(at 46.99 -114.3 180)
 					(length 7.62)
-					(name "PS_MIO53_501"
+					(name "PS_MIO53_501_I2C1D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5370,9 +5352,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -15.24 180)
+					(at 46.99 -35.56 180)
 					(length 7.62)
-					(name "PS_MIO39_501"
+					(name "PS_MIO39_501_E1RXCTL"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5388,9 +5370,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -17.78 180)
+					(at 46.99 -101.6 180)
 					(length 7.62)
-					(name "PS_MIO49_501"
+					(name "PS_MIO49_501_S1SS0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5406,9 +5388,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -73.66 180)
+					(at 46.99 -40.64 180)
 					(length 7.62)
-					(name "PS_MIO16_501"
+					(name "PS_MIO16_501_S0CK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5424,9 +5406,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -76.2 180)
+					(at 46.99 -71.12 180)
 					(length 7.62)
-					(name "PS_MIO27_501"
+					(name "PS_MIO27_501_I2C0D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5442,9 +5424,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -78.74 180)
+					(at 46.99 -86.36 180)
 					(length 7.62)
-					(name "PS_MIO42_501"
+					(name "PS_MIO42_501_I2C0CK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5460,9 +5442,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -20.32 180)
+					(at 46.99 -111.76 180)
 					(length 7.62)
-					(name "PS_MIO52_501"
+					(name "PS_MIO52_501_I2C1CK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5478,9 +5460,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -22.86 180)
+					(at 46.99 -99.06 180)
 					(length 7.62)
-					(name "PS_MIO48_501"
+					(name "PS_MIO48_501_S1CK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5496,9 +5478,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -25.4 180)
+					(at 46.99 -93.98 180)
 					(length 7.62)
-					(name "PS_MIO46_501"
+					(name "PS_MIO46_501_S1MOSI"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5514,9 +5496,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -27.94 180)
+					(at 46.99 -104.14 180)
 					(length 7.62)
-					(name "PS_MIO50_501"
+					(name "PS_MIO50_501_I2C0CK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5532,7 +5514,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -114.3 180)
+					(at -7.62 -17.78 0)
 					(length 7.62)
 					(name "PS_MIO15_500"
 						(effects
@@ -5550,9 +5532,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -81.28 180)
+					(at 46.99 -7.62 180)
 					(length 7.62)
-					(name "PS_MIO29_501"
+					(name "PS_MIO29_501_E1TXD0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5568,9 +5550,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -83.82 180)
+					(at 46.99 -43.18 180)
 					(length 7.62)
-					(name "PS_MIO17_501"
+					(name "PS_MIO17_501_S0MISO"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5586,9 +5568,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -48.26 180)
+					(at 46.99 -53.34 180)
 					(length 7.62)
-					(name "PS_MIO19_501"
+					(name "PS_MIO19_501_I2C0D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5604,9 +5586,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -45.72 180)
+					(at 46.99 -63.5 180)
 					(length 7.62)
-					(name "PS_MIO23_501"
+					(name "PS_MIO23_501_S1MISO"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5622,9 +5604,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -43.18 180)
+					(at 46.99 -83.82 180)
 					(length 7.62)
-					(name "PS_MIO44_501"
+					(name "PS_MIO44_501_S0SS2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5640,9 +5622,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -40.64 180)
+					(at 46.99 -76.2 180)
 					(length 7.62)
-					(name "PS_MIO40_501"
+					(name "PS_MIO40_501_S0CK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5658,9 +5640,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -86.36 180)
+					(at 46.99 -12.7 180)
 					(length 7.62)
-					(name "PS_MIO31_501"
+					(name "PS_MIO31_501_E1TXD2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5676,9 +5658,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -38.1 180)
+					(at 46.99 -45.72 180)
 					(length 7.62)
-					(name "PS_MIO21_501"
+					(name "PS_MIO21_501_S0MOSI"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5694,9 +5676,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -35.56 180)
+					(at 46.99 -66.04 180)
 					(length 7.62)
-					(name "PS_MIO25_501"
+					(name "PS_MIO25_501_S1SS0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5714,7 +5696,7 @@
 				(pin bidirectional line
 					(at 46.99 -33.02 180)
 					(length 7.62)
-					(name "PS_MIO38_501"
+					(name "PS_MIO38_501_E1RXD3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5730,9 +5712,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -30.48 180)
+					(at 46.99 -25.4 180)
 					(length 7.62)
-					(name "PS_MIO35_501"
+					(name "PS_MIO35_501_E1RXD0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5748,7 +5730,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -101.6 180)
+					(at -7.62 -5.08 0)
 					(length 7.62)
 					(name "PS_MIO10_500"
 						(effects
@@ -5766,9 +5748,9 @@
 					)
 				)
 				(pin bidirectional line
-					(at 46.99 -50.8 180)
+					(at 46.99 -17.78 180)
 					(length 7.62)
-					(name "PS_MIO33_501"
+					(name "PS_MIO33_501_E1TXCTL"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5799,7 +5781,7 @@
 			)
 			(symbol "XC7Z020-1CLG484C_3_1"
 				(pin bidirectional line
-					(at 10.16 -21.59 0)
+					(at 10.16 -29.21 0)
 					(length 7.62)
 					(name "IO_L9P_T1_DQS_AD3P_35"
 						(effects
@@ -5817,7 +5799,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -24.13 0)
+					(at 10.16 -31.75 0)
 					(length 7.62)
 					(name "IO_L9N_T1_DQS_AD3N_35"
 						(effects
@@ -5871,7 +5853,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -31.75 0)
+					(at 10.16 -34.29 0)
 					(length 7.62)
 					(name "IO_L15P_T2_DQS_AD12P_35"
 						(effects
@@ -5889,7 +5871,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -34.29 0)
+					(at 10.16 -36.83 0)
 					(length 7.62)
 					(name "IO_L15N_T2_DQS_AD12N_35"
 						(effects
@@ -5907,7 +5889,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -36.83 0)
+					(at 10.16 -39.37 0)
 					(length 7.62)
 					(name "IO_L7N_T1_AD2N_35"
 						(effects
@@ -5925,7 +5907,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -39.37 0)
+					(at 10.16 -41.91 0)
 					(length 7.62)
 					(name "IO_L8P_T1_AD10P_35"
 						(effects
@@ -5943,7 +5925,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -41.91 0)
+					(at 10.16 -44.45 0)
 					(length 7.62)
 					(name "IO_L8N_T1_AD10N_35"
 						(effects
@@ -5961,7 +5943,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -26.67 0)
+					(at 10.16 -24.13 0)
 					(length 7.62)
 					(name "IO_L13P_T2_MRCC_35"
 						(effects
@@ -5979,7 +5961,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -29.21 0)
+					(at 10.16 -26.67 0)
 					(length 7.62)
 					(name "IO_L13N_T2_MRCC_35"
 						(effects
@@ -5997,7 +5979,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -44.45 0)
+					(at 10.16 -46.99 0)
 					(length 7.62)
 					(name "IO_L18P_T2_AD13P_35"
 						(effects
@@ -6015,7 +5997,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -46.99 0)
+					(at 10.16 -49.53 0)
 					(length 7.62)
 					(name "IO_L18N_T2_AD13N_35"
 						(effects
@@ -6033,7 +6015,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -49.53 0)
+					(at 10.16 -52.07 0)
 					(length 7.62)
 					(name "IO_L7P_T1_AD2P_35"
 						(effects
@@ -6105,7 +6087,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -52.07 0)
+					(at 10.16 -19.05 0)
 					(length 7.62)
 					(name "IO_L14N_T2_AD4N_SRCC_35"
 						(effects
@@ -6213,7 +6195,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -19.05 0)
+					(at 10.16 -21.59 0)
 					(length 7.62)
 					(name "IO_L14P_T2_AD4P_SRCC_35"
 						(effects
@@ -6555,7 +6537,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -105.41 0)
+					(at 10.16 -102.87 0)
 					(length 7.62)
 					(name "IO_L22P_T3_AD7P_35"
 						(effects
@@ -6573,7 +6555,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 10.16 -102.87 0)
+					(at 10.16 -105.41 0)
 					(length 7.62)
 					(name "IO_L22N_T3_AD7N_35"
 						(effects
@@ -21994,7 +21976,7 @@
 		(dnp no)
 		(uuid "24662330-f1f3-4272-89ca-e9d9bc348a29")
 		(property "Reference" "U17"
-			(at 49.022 70.866 0)
+			(at 90.17 60.452 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22004,7 +21986,7 @@
 			)
 		)
 		(property "Value" "XC7Z020-1CLG484C"
-			(at 64.77 55.88 0)
+			(at 89.662 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23500,11 +23482,12 @@
 		(pin "A8"
 			(uuid "03ae65c1-ebd3-4241-9d77-7f41e49a1f6a")
 		)
-		(pin "C4"
-			(uuid "b7072c2b-aad8-4062-88ef-fc35cd18c50b")
-		)
 		(instances
 			(project "Headless"
+				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8"
+					(reference "U17")
+					(unit 1)
+				)
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/ac04c22f-7716-4fa3-a384-a301d63d8934"
 					(reference "U17")
 					(unit 1)
