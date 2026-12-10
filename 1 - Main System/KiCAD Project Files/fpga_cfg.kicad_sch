@@ -46609,10 +46609,6 @@
 		)
 		(instances
 			(project "Headless"
-				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8"
-					(reference "U17")
-					(unit 5)
-				)
 				(path "/dda7fa2c-5331-4d8a-8b2b-3a472ca3df91/02a67ef7-3730-4860-88de-b913baf889a8/9407b73e-fc3c-4a5d-91ee-b38ef574e5f1"
 					(reference "U17")
 					(unit 5)
