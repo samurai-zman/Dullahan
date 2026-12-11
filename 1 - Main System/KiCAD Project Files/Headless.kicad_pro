@@ -1289,7 +1289,7 @@
         "diff_pair_width": 0.194,
         "name": "DFRAM",
         "pcb_color": "rgb(255, 255, 0)",
-        "priority": 3,
+        "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.194,
         "tuning_profile": "DFRAM",
@@ -1300,7 +1300,7 @@
         "clearance": 0.1016,
         "name": "POW",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 4,
+        "priority": 5,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
@@ -1308,9 +1308,22 @@
         "clearance": 0.1016,
         "name": "RF",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 5,
+        "priority": 6,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
+      },
+      {
+        "clearance": 0.1016,
+        "diff_pair_gap": 0.127,
+        "diff_pair_width": 0.194,
+        "name": "RF50",
+        "pcb_color": "rgb(255, 255, 0)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.165,
+        "tuning_profile": "",
+        "via_diameter": 0.4064,
+        "via_drill": 0.2032
       },
       {
         "clearance": 0.1016,
@@ -1318,7 +1331,7 @@
         "diff_pair_width": 0.186,
         "name": "SERAM",
         "pcb_color": "rgb(255, 0, 255)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.165,
         "tuning_profile": "RAM",
@@ -1331,7 +1344,7 @@
         "diff_pair_width": 0.186,
         "name": "SERAM1",
         "pcb_color": "rgb(0, 255, 0)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.165,
         "tuning_profile": "RAM",
@@ -1344,7 +1357,7 @@
         "diff_pair_width": 0.186,
         "name": "SERAM2",
         "pcb_color": "rgb(0, 255, 255)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.165,
         "tuning_profile": "RAM",
@@ -1359,7 +1372,7 @@
         "microvia_drill": 0.3,
         "name": "USB",
         "pcb_color": "rgb(0, 0, 194)",
-        "priority": 6,
+        "priority": 7,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.3556,
         "tuning_profile": "",
@@ -1583,28 +1596,40 @@
       "35_IO_L21P": [
         "DFRAM"
       ],
+      "35_MRCC_L13N": [
+        "RF50"
+      ],
+      "35_MRCC_L13P": [
+        "RF50"
+      ],
+      "35_SRCC_L14N": [
+        "RF50"
+      ],
+      "35_SRCC_L14P": [
+        "RF50"
+      ],
       "HDMI_CLK_N": [
-        "DFRAM"
+        "RF50"
       ],
       "HDMI_CLK_P": [
-        "DFRAM"
+        "RF50"
       ],
       "HDMI_D0_N": [
-        "DFRAM"
+        "RF50"
       ],
       "HDMI_D0_P": [
-        "DFRAM"
+        "RF50"
       ],
       "HDMI_D1_N": [
-        "DFRAM"
+        "RF50"
       ],
       "HDMI_D1_P": [
-        "DFRAM"
+        "RF50"
       ]
     },
     "netclass_patterns": [
       {
-        "netclass": "DFRAM",
+        "netclass": "RF50",
         "pattern": "DFRAM"
       },
       {
@@ -1622,6 +1647,10 @@
       {
         "netclass": "SERAM",
         "pattern": "SERAM"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "RF50"
       }
     ]
   },
