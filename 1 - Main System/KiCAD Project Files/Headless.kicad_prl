@@ -25,7 +25,7 @@
       "graphics": true,
       "gridItems": true,
       "keepouts": true,
-      "lockedItems": false,
+      "lockedItems": true,
       "otherItems": true,
       "pads": true,
       "text": true,
@@ -158,13 +158,23 @@
           "size_x": 1936,
           "size_y": 1048
         }
+      },
+      {
+        "name": "Headless.kicad_sch",
+        "open": false,
+        "window": {
+          "display": 1,
+          "maximized": true,
+          "pos_x": -8,
+          "pos_y": -8,
+          "size_x": 1936,
+          "size_y": 1048
+        }
       }
     ]
   },
   "schematic": {
-    "hierarchy_collapsed": [
-      "/a22c829e-671d-469e-a8b6-9184e14f8343/8f528341-3831-409f-bf8d-eeee5fb86eea/"
-    ],
+    "hierarchy_collapsed": [],
     "selection_filter": {
       "graphics": true,
       "images": true,

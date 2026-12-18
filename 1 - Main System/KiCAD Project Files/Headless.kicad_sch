@@ -545,6 +545,16 @@
 		)
 		(uuid "c73f9647-56e7-4209-b48d-e99d32f15daf")
 	)
+	(bus
+		(pts
+			(xy 232.41 138.43) (xy 242.57 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e544e02d-75a0-45d7-a44a-9684fe349688")
+	)
 	(wire
 		(pts
 			(xy 54.61 31.75) (xy 172.72 31.75)
@@ -598,6 +608,30 @@
 			(color 194 0 0 1)
 		)
 		(uuid "f254d8ca-c10d-415d-b49a-d744888b6192")
+	)
+	(global_label "MODULE4_IO[0..60]"
+		(shape bidirectional)
+		(at 232.41 138.43 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c7d1666e-635f-4192-ad9c-d91acb6a8867")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 210.1101 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GNDD")
@@ -1050,7 +1084,7 @@
 	)
 	(sheet
 		(at 172.72 24.1299)
-		(size 35.56 72.3901)
+		(size 35.56 49.5301)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1076,7 +1110,7 @@
 			)
 		)
 		(property "Sheetfile" "jtag.kicad_sch"
-			(at 172.72 97.1046 0)
+			(at 172.72 74.2446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1177,7 +1211,7 @@
 			)
 		)
 		(pin "M3_PG" input
-			(at 172.72 71.12 180)
+			(at 172.72 68.58 180)
 			(uuid "ca2a84ec-6fc6-4ae0-b1ff-197a49d11461")
 			(effects
 				(font
@@ -1187,7 +1221,7 @@
 			)
 		)
 		(pin "M1_PG" input
-			(at 172.72 66.04 180)
+			(at 172.72 63.5 180)
 			(uuid "b85749d4-0da7-439c-9590-8d314b1fadf9")
 			(effects
 				(font
@@ -1197,7 +1231,7 @@
 			)
 		)
 		(pin "M4_PG" input
-			(at 172.72 73.66 180)
+			(at 172.72 71.12 180)
 			(uuid "d3221cf1-d72f-406c-9d88-d4927d4ac723")
 			(effects
 				(font
@@ -1207,7 +1241,7 @@
 			)
 		)
 		(pin "M2_PG" input
-			(at 172.72 68.58 180)
+			(at 172.72 66.04 180)
 			(uuid "b2b1d37e-2871-4ce3-9ff5-24c5bd315e62")
 			(effects
 				(font
@@ -1280,6 +1314,46 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "+3V3" input
+			(at 242.57 132.08 180)
+			(uuid "8f617eb4-e1c5-4ebe-8b10-fdc5e1b21141")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+5V0" output
+			(at 266.7 132.08 0)
+			(uuid "8c5e6a47-2972-45e3-977b-c629089e56d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MODULE_SOCKETED" output
+			(at 242.57 152.4 180)
+			(uuid "ff37481d-f55b-4f33-a6ec-30cf527e1df7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MODULE_IO[0..60]" bidirectional
+			(at 242.57 138.43 180)
+			(uuid "57321330-560b-4fd5-9896-0e8d042e5e27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -1453,56 +1527,6 @@
 				(justify left top)
 			)
 		)
-		(pin "5VM1" output
-			(at 92.71 66.04 0)
-			(uuid "46e2f7a9-65b8-436d-b4f3-dfdc3028a018")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "5VM2" output
-			(at 92.71 68.58 0)
-			(uuid "9698a1c1-70c1-4096-b110-fb2159b8d72b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "5VM3" output
-			(at 92.71 71.12 0)
-			(uuid "0b964553-81bc-4dfb-9e82-d4d1f0db3157")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "5VM4" output
-			(at 92.71 73.66 0)
-			(uuid "a105e649-6962-431f-b2ed-c91e3065be48")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "5V_PI" output
-			(at 92.71 78.74 0)
-			(uuid "db640d0d-5fcd-4a6f-8e0e-0fcca1412715")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "VIN" input
 			(at 68.58 54.61 180)
 			(uuid "61ef1a47-228f-478c-8709-4eee20784ed5")
@@ -1566,6 +1590,106 @@
 		(pin "5VP_SDA" input
 			(at 92.71 48.26 0)
 			(uuid "2851f856-2891-4d5f-b159-bf5a8cc98888")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5M3" output
+			(at 92.71 93.98 0)
+			(uuid "957e8c64-dfd7-46c1-90e6-e808e0132f26")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5M2" output
+			(at 92.71 91.44 0)
+			(uuid "91c60bda-5665-4e37-81c8-0f79bfcf5a02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+3V3PERI" output
+			(at 92.71 64.77 0)
+			(uuid "44e6d165-e009-47e7-ae10-2c492fe8cff5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "3M3" output
+			(at 92.71 82.55 0)
+			(uuid "d08dd934-7667-4a6f-beff-cf06336b0394")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "3M2" output
+			(at 92.71 80.01 0)
+			(uuid "388960bf-c42a-4212-a7f8-282e2b619487")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "3M1" output
+			(at 92.71 77.47 0)
+			(uuid "64bdf2f2-5052-4366-8219-09e798ba3523")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5M4" output
+			(at 92.71 96.52 0)
+			(uuid "ef809621-aef8-4dd5-9f49-917d7281148e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "5M1" output
+			(at 92.71 88.9 0)
+			(uuid "0a7189fb-cff1-4304-9c84-8d137de8be73")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+5VPERI" output
+			(at 92.71 67.31 0)
+			(uuid "7582a19f-1667-4264-b7c7-af90c7aa1175")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "3M4" output
+			(at 92.71 85.09 0)
+			(uuid "ea6835eb-e1e9-4bdc-9f31-0abbbb4bb0c5")
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -4841,6 +4841,16 @@
 	)
 	(wire
 		(pts
+			(xy 245.11 93.98) (xy 247.65 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d9a8e4e-068b-4bfc-a771-44e54533b7ce")
+	)
+	(wire
+		(pts
 			(xy 161.29 172.72) (xy 160.02 172.72)
 		)
 		(stroke
@@ -4908,6 +4918,16 @@
 			(type default)
 		)
 		(uuid "7c9a8d1e-af45-487e-9b61-d06334baf70a")
+	)
+	(wire
+		(pts
+			(xy 245.11 91.44) (xy 247.65 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80216a87-8f4d-4351-9f6b-c47d478c30cb")
 	)
 	(wire
 		(pts
@@ -7702,6 +7722,29 @@
 			)
 		)
 	)
+	(global_label "S_I2C1CLK"
+		(shape input)
+		(at 247.65 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5903f09c-dd39-43e5-be75-1af44a024da7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 258.497 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "M2_5VEN"
 		(shape input)
 		(at 148.59 111.76 180)
@@ -7723,6 +7766,29 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "S_I2C1D"
+		(shape input)
+		(at 247.65 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "682f69bb-063a-4d09-bc57-6f18b5bf82c2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 258.497 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
