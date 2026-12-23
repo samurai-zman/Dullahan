@@ -1287,7 +1287,7 @@
         "clearance": 0.1016,
         "name": "ADC",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 8,
+        "priority": 9,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.127,
         "tuning_profile": "",
@@ -1300,7 +1300,7 @@
         "diff_pair_width": 0.194,
         "name": "DFRAM",
         "pcb_color": "rgb(255, 255, 0)",
-        "priority": 4,
+        "priority": 5,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.194,
         "tuning_profile": "DFRAM",
@@ -1309,9 +1309,22 @@
       },
       {
         "clearance": 0.1016,
+        "diff_pair_gap": 0.127,
+        "diff_pair_width": 0.194,
+        "name": "ETH",
+        "pcb_color": "rgb(255, 255, 0)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.165,
+        "tuning_profile": "",
+        "via_diameter": 0.4064,
+        "via_drill": 0.2032
+      },
+      {
+        "clearance": 0.1016,
         "name": "POW",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 5,
+        "priority": 6,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
@@ -1319,7 +1332,7 @@
         "clearance": 0.1016,
         "name": "RF",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 6,
+        "priority": 7,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       },
@@ -1329,7 +1342,7 @@
         "diff_pair_width": 0.194,
         "name": "RF50",
         "pcb_color": "rgb(255, 255, 0)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.165,
         "tuning_profile": "",
@@ -1342,7 +1355,7 @@
         "diff_pair_width": 0.186,
         "name": "SERAM",
         "pcb_color": "rgb(255, 0, 255)",
-        "priority": 3,
+        "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.165,
         "tuning_profile": "RAM",
@@ -1355,7 +1368,7 @@
         "diff_pair_width": 0.186,
         "name": "SERAM1",
         "pcb_color": "rgb(0, 255, 0)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.165,
         "tuning_profile": "RAM",
@@ -1368,7 +1381,7 @@
         "diff_pair_width": 0.186,
         "name": "SERAM2",
         "pcb_color": "rgb(0, 255, 255)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.165,
         "tuning_profile": "RAM",
@@ -1383,7 +1396,7 @@
         "microvia_drill": 0.3,
         "name": "USB",
         "pcb_color": "rgb(0, 0, 194)",
-        "priority": 7,
+        "priority": 8,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.3556,
         "tuning_profile": "",
@@ -1559,6 +1572,30 @@
       "/FPGA/FPGA DDR/DQSU_P": [
         "DFRAM"
       ],
+      "/FPGA/FPGA ETHER/MDI_0N": [
+        "ETH"
+      ],
+      "/FPGA/FPGA ETHER/MDI_0P": [
+        "ETH"
+      ],
+      "/FPGA/FPGA ETHER/MDI_1N": [
+        "ETH"
+      ],
+      "/FPGA/FPGA ETHER/MDI_1P": [
+        "ETH"
+      ],
+      "/FPGA/FPGA ETHER/MDI_2N": [
+        "ETH"
+      ],
+      "/FPGA/FPGA ETHER/MDI_2P": [
+        "ETH"
+      ],
+      "/FPGA/FPGA ETHER/MDI_3N": [
+        "ETH"
+      ],
+      "/FPGA/FPGA ETHER/MDI_3P": [
+        "ETH"
+      ],
       "/Interface/Interface Controller/RUSB_N": [
         "USB"
       ],
@@ -1664,7 +1701,7 @@
     },
     "netclass_patterns": [
       {
-        "netclass": "RF50",
+        "netclass": "ETH",
         "pattern": "DFRAM"
       },
       {
@@ -1684,7 +1721,7 @@
         "pattern": "SERAM"
       },
       {
-        "netclass": "RF50",
+        "netclass": "ETH",
         "pattern": "RF50"
       },
       {
@@ -1994,7 +2031,7 @@
         "layer_entries": [
           {
             "bottom_reference_layer": "In4.Cu",
-            "delay": 6398400,
+            "delay": 6398402,
             "diff_pair_gap": 0,
             "signal_layer": "In2.Cu",
             "top_reference_layer": "In1.Cu",
@@ -2002,7 +2039,7 @@
           },
           {
             "bottom_reference_layer": "In4.Cu",
-            "delay": 6398400,
+            "delay": 6398402,
             "diff_pair_gap": 0,
             "signal_layer": "In3.Cu",
             "top_reference_layer": "In1.Cu",
