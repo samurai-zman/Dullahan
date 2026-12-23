@@ -5,32 +5,30 @@
 	(uuid "f9904277-597f-49a5-bd53-3fb6bb49b11a")
 	(paper "A4")
 	(lib_symbols
-		(symbol "SamacSys_Parts:DF40C-100DP-0.4V_51_"
+		(symbol "libby:DF40C-100DP-0.4V_51_"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 21.59 7.62 0)
+			(property "Reference" "J13"
+				(at 12.7 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
 			(property "Value" "DF40C-100DP-0.4V_51_"
-				(at 21.59 5.08 0)
+				(at 12.7 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
 			(property "Footprint" "DF40C100DP04V51"
@@ -11932,7 +11930,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SamacSys_Parts:DF40C-100DP-0.4V_51_")
+		(lib_id "libby:DF40C-100DP-0.4V_51_")
 		(at 60.96 31.75 0)
 		(mirror y)
 		(unit 1)
@@ -11963,7 +11961,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DF40C100DP04V51"
+		(property "Footprint" "SamacSys_Parts:DF40C100DP04V51"
 			(at 39.37 126.67 0)
 			(hide yes)
 			(show_name no)
@@ -12639,7 +12637,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SamacSys_Parts:DF40C-100DP-0.4V_51_")
+		(lib_id "libby:DF40C-100DP-0.4V_51_")
 		(at 262.89 31.75 0)
 		(mirror y)
 		(unit 1)
@@ -12670,7 +12668,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DF40C100DP04V51"
+		(property "Footprint" "SamacSys_Parts:DF40C100DP04V51"
 			(at 241.3 126.67 0)
 			(hide yes)
 			(show_name no)
@@ -13583,7 +13581,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SamacSys_Parts:DF40C-100DP-0.4V_51_")
+		(lib_id "libby:DF40C-100DP-0.4V_51_")
 		(at 171.45 31.75 0)
 		(unit 1)
 		(body_style 1)
@@ -13592,7 +13590,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2e99b325-12e0-4ca1-a2ed-ce9fb14b9bde")
 		(property "Reference" "J12"
 			(at 184.15 24.13 0)
@@ -13614,7 +13611,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DF40C100DP04V51"
+		(property "Footprint" "SamacSys_Parts:DF40C100DP04V51"
 			(at 193.04 126.67 0)
 			(hide yes)
 			(show_name no)
@@ -16643,7 +16640,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SamacSys_Parts:DF40C-100DP-0.4V_51_")
+		(lib_id "libby:DF40C-100DP-0.4V_51_")
 		(at 102.87 31.75 0)
 		(unit 1)
 		(body_style 1)
@@ -16673,7 +16670,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DF40C100DP04V51"
+		(property "Footprint" "SamacSys_Parts:DF40C100DP04V51"
 			(at 124.46 126.67 0)
 			(hide yes)
 			(show_name no)

@@ -35902,7 +35902,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CLG484_XIL"
+		(property "Footprint" "footprints:CLG484_XIL-L"
 			(at -260.35 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -37507,7 +37507,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CLG484_XIL"
+		(property "Footprint" "footprints:CLG484_XIL-L"
 			(at -100.33 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -39113,7 +39113,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CLG484_XIL"
+		(property "Footprint" "footprints:CLG484_XIL-L"
 			(at -13.97 322.58 0)
 			(hide yes)
 			(show_name no)

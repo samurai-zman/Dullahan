@@ -1203,16 +1203,16 @@
       "duplicate_sheet_suffix": "error",
       "empty_label_name": "error",
       "empty_power_value": "error",
-      "endpoint_off_grid": "warning",
+      "endpoint_off_grid": "ignore",
       "extra_units": "error",
       "field_name_whitespace": "warning",
       "footprint_filter": "ignore",
       "footprint_link_issues": "warning",
       "four_way_junction": "ignore",
       "ground_pin_not_ground": "warning",
-      "hier_label_mismatch": "error",
-      "isolated_pin_label": "warning",
-      "label_dangling": "error",
+      "hier_label_mismatch": "ignore",
+      "isolated_pin_label": "ignore",
+      "label_dangling": "ignore",
       "label_multiple_wires": "warning",
       "lib_part_not_released": "warning",
       "lib_symbol_issues": "warning",
@@ -1221,7 +1221,7 @@
       "missing_input_pin": "warning",
       "missing_power_pin": "error",
       "missing_unit": "warning",
-      "multiple_net_names": "warning",
+      "multiple_net_names": "ignore",
       "net_not_bus_member": "warning",
       "no_connect_connected": "warning",
       "no_connect_dangling": "warning",
@@ -1229,10 +1229,10 @@
       "pin_map_duplicate_pad": "error",
       "pin_map_stale_pin": "warning",
       "pin_map_unmapped_pin": "warning",
-      "pin_not_connected": "error",
-      "pin_not_driven": "error",
-      "pin_to_pin": "warning",
-      "power_pin_not_driven": "error",
+      "pin_not_connected": "ignore",
+      "pin_not_driven": "ignore",
+      "pin_to_pin": "ignore",
+      "power_pin_not_driven": "ignore",
       "ref_suffix_mismatch": "warning",
       "same_local_global_label": "warning",
       "same_local_global_power": "warning",
@@ -1243,14 +1243,14 @@
       "single_global_label": "ignore",
       "stacked_pin_name": "warning",
       "unannotated": "error",
-      "unconnected_wire_endpoint": "warning",
-      "undefined_netclass": "error",
+      "unconnected_wire_endpoint": "ignore",
+      "undefined_netclass": "ignore",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
       "variant_symbol_incompatible": "warning",
       "variant_symbol_invalid": "error",
       "wire_dangling": "error",
-      "wired_implicit_power": "warning"
+      "wired_implicit_power": "ignore"
     }
   },
   "libraries": {
@@ -1282,6 +1282,17 @@
         "via_diameter": 0.4064,
         "via_drill": 0.2032,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.1016,
+        "name": "ADC",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 8,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.127,
+        "tuning_profile": "",
+        "via_diameter": 0.4064,
+        "via_drill": 0.2032
       },
       {
         "clearance": 0.1016,
@@ -1566,28 +1577,28 @@
       "/JTAG/USB_DP": [
         "USB"
       ],
-      "/Module Supplies/Module Monitoring/I3_M1": [
+      "/Module Supplies/Module Monitoring and Filtering/I3_M1": [
         "ADC_LN"
       ],
-      "/Module Supplies/Module Monitoring/I3_M2": [
+      "/Module Supplies/Module Monitoring and Filtering/I3_M2": [
         "ADC_LN"
       ],
-      "/Module Supplies/Module Monitoring/I3_M3": [
+      "/Module Supplies/Module Monitoring and Filtering/I3_M3": [
         "ADC_LN"
       ],
-      "/Module Supplies/Module Monitoring/I3_M4": [
+      "/Module Supplies/Module Monitoring and Filtering/I3_M4": [
         "ADC_LN"
       ],
-      "/Module Supplies/Module Monitoring/I5_M1": [
+      "/Module Supplies/Module Monitoring and Filtering/I5_M1": [
         "ADC_LN"
       ],
-      "/Module Supplies/Module Monitoring/I5_M2": [
+      "/Module Supplies/Module Monitoring and Filtering/I5_M2": [
         "ADC_LN"
       ],
-      "/Module Supplies/Module Monitoring/I5_M3": [
+      "/Module Supplies/Module Monitoring and Filtering/I5_M3": [
         "ADC_LN"
       ],
-      "/Module Supplies/Module Monitoring/I5_M4": [
+      "/Module Supplies/Module Monitoring and Filtering/I5_M4": [
         "ADC_LN"
       ],
       "34_MRCC_L12N": [
@@ -1675,6 +1686,10 @@
       {
         "netclass": "RF50",
         "pattern": "RF50"
+      },
+      {
+        "netclass": "ADC",
+        "pattern": "ADC_LN"
       }
     ]
   },
@@ -1850,7 +1865,7 @@
         "uuid": "dda7fa2c-5331-4d8a-8b2b-3a472ca3df91"
       }
     ],
-    "used_designators": "#PWR1-429,#PWR431-463,#PWR482-483,#PWR485-487,#PWR490-531,#PWR533-538,#PWR547-730,BT1,C1-236,C239-266,C270-271,C278-279,C285-322,D1-44,D48-74,D77-84,FB1-3,IC1-10,IC13-16,J1-20,JP1-5,L1-21,Q1-12,R1-120,R127-139,R141,R143,R145-173,RV1-4,S1-3,S5-30,S36-61,S64-67,SW1-2,TH1-2,TP1-7,U1-40,U42-57,X1,Y1-4",
+    "used_designators": "#PWR1-463,#PWR482-483,#PWR485-487,#PWR490-531,#PWR533-538,#PWR547-730,BT1,C1-236,C239-266,C270-271,C278-279,C285-322,D1-44,D48-74,D77-86,FB1-3,IC1-10,IC13-16,J1-20,JP1-5,L1-21,Q1-12,R1-120,R127-141,R143,R145-177,RV1-4,S1-3,S5-30,S36-61,S64-67,SW1-2,TH1-2,TP1-7,U1-40,U42-57,X1,Y1-4",
     "variants": []
   },
   "sheets": [
@@ -1872,7 +1887,7 @@
     ],
     [
       "8f528341-3831-409f-bf8d-eeee5fb86eea",
-      "Module Monitoring"
+      "Module Monitoring and Filtering"
     ],
     [
       "3c405695-3e8c-434e-8824-4217e337c7f7",

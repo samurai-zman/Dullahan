@@ -45120,7 +45120,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CLG484_XIL"
+		(property "Footprint" "footprints:CLG484_XIL-L"
 			(at 95.25 15.24 0)
 			(hide yes)
 			(show_name no)
