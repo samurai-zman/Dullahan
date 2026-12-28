@@ -147,7 +147,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_57555009)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -6916,7 +6915,7 @@
 		(layer "F.Cu")
 		(uuid "0ea5217a-8d6a-4dfa-bd7d-c633f1adbb75")
 		(transform
-			(translate -394.249999 237.0525)
+			(translate -389.199999 180.427499)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -13557,14 +13556,14 @@
 		(layer "F.Cu")
 		(uuid "184de33b-a39f-4e39-9593-8146cb99afe4")
 		(transform
-			(translate -386.092893 305.820583)
-			(rotate 45)
+			(translate -385.074998 304.074999)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R83"
-			(at -1.05 -0.85 45)
+			(at -1.05 -0.85 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "4c8dcd1a-5873-4594-8305-d13b20fdfe93")
@@ -13577,7 +13576,7 @@
 			)
 		)
 		(property "Value" "10kΩ"
-			(at 0 0.199999 45)
+			(at 0 0.199999 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4e3fc157-f3e0-4ac9-a979-c010ba42ac09")
@@ -13589,7 +13588,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13602,7 +13601,7 @@
 			)
 		)
 		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/°C ±1% 10kΩ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13615,7 +13614,7 @@
 			)
 		)
 		(property "Field4" "${REFERENCE}"
-			(at 0 -0.25 45)
+			(at 0 -0.25 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "64211fcd-1684-4af8-bec2-f8d9ad7737d9")
@@ -13627,7 +13626,7 @@
 			)
 		)
 		(property "LCSC" "C25744"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13640,7 +13639,7 @@
 			)
 		)
 		(property "Stock" "24372091"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13653,7 +13652,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13666,7 +13665,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13679,7 +13678,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13692,7 +13691,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13705,7 +13704,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13718,7 +13717,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13731,7 +13730,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13744,7 +13743,7 @@
 			)
 		)
 		(property "Part" "0402WGF1002TCE"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13757,7 +13756,7 @@
 			)
 		)
 		(property "Resistance" "10kΩ"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13770,7 +13769,7 @@
 			)
 		)
 		(property "Power(Watts)" "62.5mW"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13783,7 +13782,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13796,7 +13795,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "50V"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13809,7 +13808,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13822,7 +13821,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13835,7 +13834,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13911,7 +13910,7 @@
 			(uuid "5a41ef0b-7130-4728-a691-4388ddb4090a")
 		)
 		(pad "1" smd roundrect
-			(at -0.499999 0 45)
+			(at -0.499999 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -13920,7 +13919,7 @@
 			(uuid "989b1d0b-df51-4cb5-8c3f-80691508a071")
 		)
 		(pad "2" smd roundrect
-			(at 0.499999 0 45)
+			(at 0.499999 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -13945,7 +13944,7 @@
 		(layer "F.Cu")
 		(uuid "18622f6a-3e25-4f7c-9d28-7c6df365781a")
 		(transform
-			(translate -444.05 233.775)
+			(translate -439 177.149999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -19078,7 +19077,7 @@
 		(layer "F.Cu")
 		(uuid "1dcd5f7d-fa3c-4a9b-b64f-d547aadfdb08")
 		(transform
-			(translate -478.8625 233.84)
+			(translate -475.9875 180.974999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -24720,14 +24719,14 @@
 		(layer "F.Cu")
 		(uuid "25294ce8-1341-477d-8e60-327470747040")
 		(transform
-			(translate -390.724443 300.69406)
-			(rotate -135)
+			(translate -384.724999 297.174999)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C103"
-			(at 0 -1.679999 45)
+			(at 0 -1.679999 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "18a2b49a-4f63-4a06-bd31-ee8630315289")
@@ -24739,7 +24738,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 0 1.679999 45)
+			(at 0 1.679999 0)
 			(layer "F.Fab")
 			(uuid "6e01f8cd-e85a-424d-897a-ad3066c575e7")
 			(effects
@@ -24750,7 +24749,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A106KAYNNNE_C15850.pdf"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24763,7 +24762,7 @@
 			)
 		)
 		(property "Description" "25V 10uF X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24776,7 +24775,7 @@
 			)
 		)
 		(property "LCSC" "C15850"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24789,7 +24788,7 @@
 			)
 		)
 		(property "Stock" "6525809"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24802,7 +24801,7 @@
 			)
 		)
 		(property "Price" "0.014USD"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24815,7 +24814,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24828,7 +24827,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24841,7 +24840,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24854,7 +24853,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24867,7 +24866,7 @@
 			)
 		)
 		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24880,7 +24879,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24893,7 +24892,7 @@
 			)
 		)
 		(property "Part" "CL21A106KAYNNNE"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24906,7 +24905,7 @@
 			)
 		)
 		(property "Voltage Rated" "25V"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24919,7 +24918,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24932,7 +24931,7 @@
 			)
 		)
 		(property "Capacitance" "10uF"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24945,7 +24944,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "X5R"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25091,7 +25090,7 @@
 			(uuid "6057e5f4-719a-4def-b49f-3f30f5dd0dac")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 45)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "12d3bf94-ba7c-42c6-a5a6-20eb99691598")
 			(effects
@@ -25102,7 +25101,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.949999 0 225)
+			(at -0.949999 0 180)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -25111,7 +25110,7 @@
 			(uuid "f0457d3e-30bf-4296-9a7e-035b457ac67a")
 		)
 		(pad "2" smd roundrect
-			(at 0.949999 0 225)
+			(at 0.949999 0 180)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -28886,7 +28885,7 @@
 		(layer "F.Cu")
 		(uuid "2bc12579-67e8-4d87-b466-89c53c083088")
 		(transform
-			(translate -387.499999 237.0625)
+			(translate -382.449999 180.437499)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -30157,7 +30156,7 @@
 		(layer "F.Cu")
 		(uuid "2d731fea-5ce1-4686-89d1-8b1446cff472")
 		(transform
-			(translate -450.8 233.765)
+			(translate -445.75 177.139999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -38401,7 +38400,7 @@
 		(layer "F.Cu")
 		(uuid "366632e5-676b-4ed5-a8f3-22db0b1fcda6")
 		(transform
-			(translate -415.649999 237.1625)
+			(translate -410.599999 180.537499)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -46452,14 +46451,14 @@
 		(layer "F.Cu")
 		(uuid "46da9651-d011-49cd-a70f-fdb943de830d")
 		(transform
-			(translate -393.800359 298.820228)
-			(rotate -135)
+			(translate -385.575001 293.674999)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C101"
-			(at 0 -1.16 45)
+			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "e4eb76fa-c741-4f5d-91a1-405804c9de62")
@@ -46471,7 +46470,7 @@
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 0 1.16 45)
+			(at 0 1.16 0)
 			(layer "F.Fab")
 			(uuid "3695970d-75c1-457b-a69b-c15a1ecb34b6")
 			(effects
@@ -46482,7 +46481,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A225MQ5NSNC_C12530.pdf"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46495,7 +46494,7 @@
 			)
 		)
 		(property "Description" "6.3V 2.2uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46508,7 +46507,7 @@
 			)
 		)
 		(property "LCSC" "C12530"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46521,7 +46520,7 @@
 			)
 		)
 		(property "Stock" "4528431"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46534,7 +46533,7 @@
 			)
 		)
 		(property "Price" "0.006USD"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46547,7 +46546,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46560,7 +46559,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46573,7 +46572,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46586,7 +46585,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46599,7 +46598,7 @@
 			)
 		)
 		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46612,7 +46611,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46625,7 +46624,7 @@
 			)
 		)
 		(property "Part" "CL05A225MQ5NSNC"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46638,7 +46637,7 @@
 			)
 		)
 		(property "Voltage Rated" "6.3V"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46651,7 +46650,7 @@
 			)
 		)
 		(property "Tolerance" "±20%"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46664,7 +46663,7 @@
 			)
 		)
 		(property "Capacitance" "2.2uF"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46677,7 +46676,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "X5R"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46783,7 +46782,7 @@
 			(uuid "60d3b0d0-26e5-4df0-812d-4ee5fd8d565a")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 45)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "4706703e-e8aa-4339-8779-73899880c8bb")
 			(effects
@@ -46794,7 +46793,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.499999 0 225)
+			(at -0.499999 0 180)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -46803,7 +46802,7 @@
 			(uuid "544c3e2c-995a-44e1-94b1-506ab62fe391")
 		)
 		(pad "2" smd roundrect
-			(at 0.499999 0 225)
+			(at 0.499999 0 180)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -46828,14 +46827,14 @@
 		(layer "F.Cu")
 		(uuid "481f16dc-687a-438b-be5c-d6786258dcf4")
 		(transform
-			(translate -387.56014 307.217121)
-			(rotate -45)
+			(translate -387.1 304.025)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C1"
-			(at 0 -1.679999 135)
+			(at 0 -1.679999 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "882a7fee-5ccb-42a0-b3c8-7fcdca358cae")
@@ -46847,7 +46846,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 0 1.679999 135)
+			(at 0 1.679999 90)
 			(layer "F.Fab")
 			(uuid "e9da27da-7a73-4e91-9949-515a0c5946a6")
 			(effects
@@ -46858,7 +46857,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46871,7 +46870,7 @@
 			)
 		)
 		(property "Description" "25V 22uF X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46884,7 +46883,7 @@
 			)
 		)
 		(property "LCSC" "C45783"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46897,7 +46896,7 @@
 			)
 		)
 		(property "Stock" "6479946"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46910,7 +46909,7 @@
 			)
 		)
 		(property "Price" "0.027USD"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46923,7 +46922,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46936,7 +46935,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46949,7 +46948,7 @@
 			)
 		)
 		(property "Attrition Qty" "8"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46962,7 +46961,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46975,7 +46974,7 @@
 			)
 		)
 		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -46988,7 +46987,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -47001,7 +47000,7 @@
 			)
 		)
 		(property "Part" "CL21A226MAQNNNE"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -47014,7 +47013,7 @@
 			)
 		)
 		(property "Voltage Rated" "25V"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -47027,7 +47026,7 @@
 			)
 		)
 		(property "Tolerance" "±20%"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -47040,7 +47039,7 @@
 			)
 		)
 		(property "Capacitance" "22uF"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -47053,7 +47052,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "X5R"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -47199,7 +47198,7 @@
 			(uuid "af6b8573-8b68-4026-8687-70a2b4a30a24")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 135)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "d1c6d3c0-741b-4940-bbdc-6c4d71583a36")
 			(effects
@@ -47210,7 +47209,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.949999 0 315)
+			(at -0.949999 0 270)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -47219,7 +47218,7 @@
 			(uuid "e8835094-0d2b-4aa7-be4a-142632d6d31d")
 		)
 		(pad "2" smd roundrect
-			(at 0.949999 0 315)
+			(at 0.949999 0 270)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -48298,7 +48297,7 @@
 		(layer "F.Cu")
 		(uuid "4a8bdce2-3aba-46b3-b8ac-8bf108f5eb44")
 		(transform
-			(translate -444.05 237.1125)
+			(translate -439 180.487499)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -49522,14 +49521,14 @@
 		(layer "F.Cu")
 		(uuid "4d8ffb4b-e81e-4473-bc67-781a552647ca")
 		(transform
-			(translate -390.370891 310.027868)
-			(rotate -45)
+			(translate -391.074999 304.024997)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C3"
-			(at 0 -1.679999 135)
+			(at 0 -1.679999 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "947590f6-6973-45c3-9ffa-88ea9b8a5405")
@@ -49541,7 +49540,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 0 1.679999 135)
+			(at 0 1.679999 90)
 			(layer "F.Fab")
 			(uuid "eeb34087-803b-4785-a49d-22a4ac341e81")
 			(effects
@@ -49552,7 +49551,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21B105KBFNNNE_C28323.pdf"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49565,7 +49564,7 @@
 			)
 		)
 		(property "Description" "50V 1uF X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49578,7 +49577,7 @@
 			)
 		)
 		(property "LCSC" "C28323"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49591,7 +49590,7 @@
 			)
 		)
 		(property "Stock" "4334256"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49604,7 +49603,7 @@
 			)
 		)
 		(property "Price" "0.012USD"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49617,7 +49616,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49630,7 +49629,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49643,7 +49642,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49656,7 +49655,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49669,7 +49668,7 @@
 			)
 		)
 		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49682,7 +49681,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49695,7 +49694,7 @@
 			)
 		)
 		(property "Part" "CL21B105KBFNNNE"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49708,7 +49707,7 @@
 			)
 		)
 		(property "Voltage Rated" "50V"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49721,7 +49720,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49734,7 +49733,7 @@
 			)
 		)
 		(property "Capacitance" "1uF"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49747,7 +49746,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49893,7 +49892,7 @@
 			(uuid "ed83bbdb-f0f0-4050-b943-41a9310cb93b")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 135)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "fa5a53f1-112a-4934-90bd-aaa371b06296")
 			(effects
@@ -49904,7 +49903,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.949999 0 315)
+			(at -0.949999 0 270)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -49913,7 +49912,7 @@
 			(uuid "1c482413-5faa-4aaf-8c90-0a9ae76446a3")
 		)
 		(pad "2" smd roundrect
-			(at 0.949999 0 315)
+			(at 0.949999 0 270)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -51368,14 +51367,14 @@
 		(layer "F.Cu")
 		(uuid "526e478e-2269-4b9f-902c-a627159d3b81")
 		(transform
-			(translate -392.103302 299.315201)
-			(rotate -135)
+			(translate -384.724999 295.224998)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C149"
-			(at 0 -1.679999 45)
+			(at 0 -1.679999 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "449a2c0a-3364-4bea-9deb-fb2563f0e158")
@@ -51387,7 +51386,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 0 1.679999 45)
+			(at 0 1.679999 0)
 			(layer "F.Fab")
 			(uuid "40390ca6-4eda-479b-89fe-c7c05fc7eca7")
 			(effects
@@ -51398,7 +51397,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A106KAYNNNE_C15850.pdf"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51411,7 +51410,7 @@
 			)
 		)
 		(property "Description" "25V 10uF X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51424,7 +51423,7 @@
 			)
 		)
 		(property "LCSC" "C15850"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51437,7 +51436,7 @@
 			)
 		)
 		(property "Stock" "6525809"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51450,7 +51449,7 @@
 			)
 		)
 		(property "Price" "0.014USD"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51463,7 +51462,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51476,7 +51475,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51489,7 +51488,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51502,7 +51501,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51515,7 +51514,7 @@
 			)
 		)
 		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51528,7 +51527,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51541,7 +51540,7 @@
 			)
 		)
 		(property "Part" "CL21A106KAYNNNE"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51554,7 +51553,7 @@
 			)
 		)
 		(property "Voltage Rated" "25V"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51567,7 +51566,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51580,7 +51579,7 @@
 			)
 		)
 		(property "Capacitance" "10uF"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51593,7 +51592,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "X5R"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -51739,7 +51738,7 @@
 			(uuid "3f9643c6-25e7-47e0-9520-a372f0fa753e")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 45)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "f06aeac2-4370-4fec-9b94-4520b1d6c982")
 			(effects
@@ -51750,7 +51749,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.949999 0 225)
+			(at -0.949999 0 180)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -51759,7 +51758,7 @@
 			(uuid "cc37f4a4-6658-4a33-998f-0914108724b8")
 		)
 		(pad "2" smd roundrect
-			(at 0.949999 0 225)
+			(at 0.949999 0 180)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -59006,7 +59005,7 @@
 		(layer "F.Cu")
 		(uuid "5d24dffe-f8c6-40e4-b6f5-d1ef6fa3f7cf")
 		(transform
-			(translate -415.649999 233.825)
+			(translate -410.599999 177.199999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -63559,14 +63558,14 @@
 		(layer "F.Cu")
 		(uuid "6432f90b-274d-4f60-ac89-b5bc2649ce57")
 		(transform
-			(translate -388.956676 308.613654)
-			(rotate -45)
+			(translate -389.074998 304.024998)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C2"
-			(at 0 -1.679999 135)
+			(at 0 -1.679999 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b7e598b6-cb3c-4056-9406-00273b081533")
@@ -63578,7 +63577,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 0 1.679999 135)
+			(at 0 1.679999 90)
 			(layer "F.Fab")
 			(uuid "5557e27e-5548-40e7-8eec-954c0cd82699")
 			(effects
@@ -63589,7 +63588,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21B105KBFNNNE_C28323.pdf"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63602,7 +63601,7 @@
 			)
 		)
 		(property "Description" "50V 1uF X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63615,7 +63614,7 @@
 			)
 		)
 		(property "LCSC" "C28323"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63628,7 +63627,7 @@
 			)
 		)
 		(property "Stock" "4334256"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63641,7 +63640,7 @@
 			)
 		)
 		(property "Price" "0.012USD"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63654,7 +63653,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63667,7 +63666,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63680,7 +63679,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63693,7 +63692,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63706,7 +63705,7 @@
 			)
 		)
 		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63719,7 +63718,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63732,7 +63731,7 @@
 			)
 		)
 		(property "Part" "CL21B105KBFNNNE"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63745,7 +63744,7 @@
 			)
 		)
 		(property "Voltage Rated" "50V"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63758,7 +63757,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63771,7 +63770,7 @@
 			)
 		)
 		(property "Capacitance" "1uF"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63784,7 +63783,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
-			(at 0 0 315)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -63930,7 +63929,7 @@
 			(uuid "a3bd91c5-78ca-4bc3-a8ae-f15778578c31")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 135)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "bd5f4a07-c3ae-4479-b349-357c9ab59c1a")
 			(effects
@@ -63941,7 +63940,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.949999 0 315)
+			(at -0.949999 0 270)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -63950,7 +63949,7 @@
 			(uuid "0f9b2b6a-3700-4433-b5f8-bc6d37518630")
 		)
 		(pad "2" smd roundrect
-			(at 0.949999 0 315)
+			(at 0.949999 0 270)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -65907,14 +65906,14 @@
 		(layer "F.Cu")
 		(uuid "679b6118-882b-438b-b777-663e455a462b")
 		(transform
-			(translate -384.961524 306.951955)
-			(rotate 45)
+			(translate -385.075 305.674998)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R82"
-			(at -1.05 -0.85 45)
+			(at -1.05 -0.85 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8f31c4ec-7524-46aa-b931-2973c5d9294b")
@@ -65927,7 +65926,7 @@
 			)
 		)
 		(property "Value" "10kΩ"
-			(at 0 0.199999 45)
+			(at 0 0.199999 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7539cea5-8900-41ca-9849-ebbe6cbb64df")
@@ -65939,7 +65938,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -65952,7 +65951,7 @@
 			)
 		)
 		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/°C ±1% 10kΩ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -65965,7 +65964,7 @@
 			)
 		)
 		(property "Field4" "${REFERENCE}"
-			(at 0 -0.25 45)
+			(at 0 -0.25 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7f92c328-4d70-4b7f-bb3a-c702241f3288")
@@ -65977,7 +65976,7 @@
 			)
 		)
 		(property "LCSC" "C25744"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -65990,7 +65989,7 @@
 			)
 		)
 		(property "Stock" "24372091"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66003,7 +66002,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66016,7 +66015,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66029,7 +66028,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66042,7 +66041,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66055,7 +66054,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66068,7 +66067,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66081,7 +66080,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66094,7 +66093,7 @@
 			)
 		)
 		(property "Part" "0402WGF1002TCE"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66107,7 +66106,7 @@
 			)
 		)
 		(property "Resistance" "10kΩ"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66120,7 +66119,7 @@
 			)
 		)
 		(property "Power(Watts)" "62.5mW"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66133,7 +66132,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66146,7 +66145,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "50V"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66159,7 +66158,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66172,7 +66171,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66185,7 +66184,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -66261,7 +66260,7 @@
 			(uuid "294cc3ac-2e88-4bf3-8901-fe0a54b43675")
 		)
 		(pad "1" smd roundrect
-			(at -0.499999 0 45)
+			(at -0.499999 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -66270,7 +66269,7 @@
 			(uuid "ab7aea22-4af0-463b-9dc0-35cec9f3a62f")
 		)
 		(pad "2" smd roundrect
-			(at 0.499999 0 45)
+			(at 0.499999 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -74360,7 +74359,7 @@
 		(layer "F.Cu")
 		(uuid "72e70ab9-fa11-432d-80c5-3a80f85087a0")
 		(transform
-			(translate -472.1125 237.1875)
+			(translate -469.2375 184.322499)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -78041,7 +78040,7 @@
 		(layer "F.Cu")
 		(uuid "7d2e2bc2-d07a-49d2-9458-a68cffd8bac2")
 		(transform
-			(translate -472.1125 233.85)
+			(translate -469.2375 180.984999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -80518,14 +80517,14 @@
 		(layer "F.Cu")
 		(uuid "80b80f16-4029-40a4-978c-30bb09664085")
 		(transform
-			(translate -387.153553 300.517284)
-			(rotate 45)
+			(translate -382.074999 299.575)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R1"
-			(at -1.05 -0.85 45)
+			(at -1.05 -0.85 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "36f4628b-4d5c-446a-abfb-55ed300734f0")
@@ -80538,7 +80537,7 @@
 			)
 		)
 		(property "Value" "10kΩ"
-			(at 0 0.199999 45)
+			(at 0 0.199999 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5449fb34-de2e-4f18-87af-83ce7591e7b0")
@@ -80550,7 +80549,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80563,7 +80562,7 @@
 			)
 		)
 		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/°C ±1% 10kΩ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80576,7 +80575,7 @@
 			)
 		)
 		(property "Field4" "${REFERENCE}"
-			(at 0 -0.25 45)
+			(at 0 -0.25 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "96b1bef7-363e-4621-919a-081bc129940b")
@@ -80588,7 +80587,7 @@
 			)
 		)
 		(property "LCSC" "C25744"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80601,7 +80600,7 @@
 			)
 		)
 		(property "Stock" "24372091"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80614,7 +80613,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80627,7 +80626,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80640,7 +80639,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80653,7 +80652,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80666,7 +80665,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80679,7 +80678,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80692,7 +80691,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80705,7 +80704,7 @@
 			)
 		)
 		(property "Part" "0402WGF1002TCE"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80718,7 +80717,7 @@
 			)
 		)
 		(property "Resistance" "10kΩ"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80731,7 +80730,7 @@
 			)
 		)
 		(property "Power(Watts)" "62.5mW"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80744,7 +80743,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80757,7 +80756,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "50V"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80770,7 +80769,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80783,7 +80782,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80796,7 +80795,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80872,7 +80871,7 @@
 			(uuid "048d5105-52c9-43fd-ba88-d8589d8d7b89")
 		)
 		(pad "1" smd roundrect
-			(at -0.499999 0 45)
+			(at -0.499999 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -80881,7 +80880,7 @@
 			(uuid "b9a772d4-390b-4284-a246-0a2b7a356c0e")
 		)
 		(pad "2" smd roundrect
-			(at 0.499999 0 45)
+			(at 0.499999 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -93037,13 +93036,13 @@
 		(layer "F.Cu")
 		(uuid "8cc340b0-cecb-4e12-800d-c0431566a1e3")
 		(transform
-			(translate -386.8 303.275)
-			(rotate 135)
+			(translate -383.774999 301.775)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(tags "MAX77789EWX+T ")
 		(property "Reference" "U19"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "4565e3af-3aa2-43c6-8b0b-0d72100956dc")
@@ -93055,7 +93054,7 @@
 			)
 		)
 		(property "Value" "MAX77789EWX+T"
-			(at 0.95 1.750001 135)
+			(at 0.95 1.750001 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "426a0438-dfda-4293-a86b-ce70aef4a8ce")
@@ -93067,7 +93066,7 @@
 			)
 		)
 		(property "Datasheet" "MAX77789EWX+T"
-			(at 0 0 135)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8df6f554-64fd-4b95-836e-d84caffe25b7")
@@ -93078,7 +93077,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 135)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7fa65733-9010-468e-8cb3-329363dde8dd")
@@ -93234,7 +93233,7 @@
 			(uuid "701c676f-ecb9-4bdc-9c40-c258f2712e26")
 		)
 		(fp_text user "A"
-			(at -2.0574 -1 135)
+			(at -2.0574 -1 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "0fc2c9ca-4a19-4f85-986a-370f0a650a5b")
@@ -93246,7 +93245,7 @@
 			)
 		)
 		(fp_text user "F"
-			(at -2.0574 1 135)
+			(at -2.0574 1 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "227788db-2839-481d-ab03-d7d139f89b06")
@@ -93258,7 +93257,7 @@
 			)
 		)
 		(fp_text user "1"
-			(at -1 -2.0574 225)
+			(at -1 -2.0574 180)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "1f3c8e0b-f1a5-45ae-9a00-852e60118a2a")
@@ -93270,7 +93269,7 @@
 			)
 		)
 		(fp_text user "6"
-			(at 1 -2.0574 225)
+			(at 1 -2.0574 180)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "f6769b00-f926-42da-b173-e0d55bde47d0")
@@ -93282,7 +93281,7 @@
 			)
 		)
 		(fp_text user "A"
-			(at -2.0574 -1 135)
+			(at -2.0574 -1 90)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "09af5b39-8551-4701-a8da-2ad9991d5108")
@@ -93294,7 +93293,7 @@
 			)
 		)
 		(fp_text user "F"
-			(at -2.0574 1 135)
+			(at -2.0574 1 90)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "249f2f4e-5bdf-4bef-aca2-64cf4b510545")
@@ -93306,7 +93305,7 @@
 			)
 		)
 		(fp_text user "1"
-			(at -1 -2.0574 225)
+			(at -1 -2.0574 180)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "88386f8b-e7cf-46e1-be2c-435c739cc486")
@@ -93318,7 +93317,7 @@
 			)
 		)
 		(fp_text user "6"
-			(at 1 -2.0574 225)
+			(at 1 -2.0574 180)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "ab993865-0da4-4ad6-bee5-57c4be2161c3")
@@ -93330,7 +93329,7 @@
 			)
 		)
 		(fp_text user "A"
-			(at -2.0574 -1 135)
+			(at -2.0574 -1 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "322b6e8a-cbe3-4223-bbbb-5e2bc14a67ec")
@@ -93342,7 +93341,7 @@
 			)
 		)
 		(fp_text user "F"
-			(at -2.0574 1 135)
+			(at -2.0574 1 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "3047a84a-3e8c-4bb6-b6c5-b1d7d0194cf5")
@@ -93354,7 +93353,7 @@
 			)
 		)
 		(fp_text user "1"
-			(at -1 -2.0574 225)
+			(at -1 -2.0574 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "f7ee7f5d-3f77-46c3-bff1-f0bb0e3b0d9a")
@@ -93366,7 +93365,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "838275d1-19c3-4a83-ac03-f897d40e1d5d")
@@ -93378,7 +93377,7 @@
 			)
 		)
 		(fp_text user "6"
-			(at 1 -2.0574 225)
+			(at 1 -2.0574 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "c43d88db-c2d6-4167-8dff-fa754177724c")
@@ -93390,7 +93389,7 @@
 			)
 		)
 		(pad "A1" smd circle
-			(at -1 -1 135)
+			(at -1 -1 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U19-BST)")
@@ -93399,7 +93398,7 @@
 			(uuid "408c9814-cb24-4136-9935-4bff7f0fc5ad")
 		)
 		(pad "A2" smd circle
-			(at -0.6 -1 135)
+			(at -0.6 -1 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "VBUS0")
@@ -93408,7 +93407,7 @@
 			(uuid "227cb827-9816-4ab8-979e-9d15b0dd1e8d")
 		)
 		(pad "A3" smd circle
-			(at -0.2 -1 135)
+			(at -0.2 -1 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(C152-Pad1)")
@@ -93417,7 +93416,7 @@
 			(uuid "eefe40e3-aece-43e2-a5bc-2875fc63d14a")
 		)
 		(pad "A4" smd circle
-			(at 0.2 -1 135)
+			(at 0.2 -1 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(C151-Pad2)")
@@ -93426,7 +93425,7 @@
 			(uuid "eaa6405a-7651-44f2-bd34-60310adeb7ad")
 		)
 		(pad "A5" smd circle
-			(at 0.6 -1 135)
+			(at 0.6 -1 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(C151-Pad2)")
@@ -93435,7 +93434,7 @@
 			(uuid "639bb662-f294-4fb9-8e43-cb9b11582cab")
 		)
 		(pad "A6" smd circle
-			(at 1 -1 135)
+			(at 1 -1 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GNDA")
@@ -93444,7 +93443,7 @@
 			(uuid "9b3566e9-fc64-40ec-a359-01ebf7dc98bc")
 		)
 		(pad "B1" smd circle
-			(at -1 -0.6 135)
+			(at -1 -0.6 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Module Supplies/5VP_INT")
@@ -93453,7 +93452,7 @@
 			(uuid "6993e2e5-c82d-4e6a-b8b6-7c3b58ec80a8")
 		)
 		(pad "B2" smd circle
-			(at -0.6 -0.6 135)
+			(at -0.6 -0.6 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "VBUS0")
@@ -93462,7 +93461,7 @@
 			(uuid "36eb921f-4a68-4211-ab97-fdefc63ff9dd")
 		)
 		(pad "B3" smd circle
-			(at -0.199999 -0.6 135)
+			(at -0.199999 -0.6 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(C152-Pad1)")
@@ -93471,7 +93470,7 @@
 			(uuid "1cd53937-5986-4a0a-bc52-2f620ba4d615")
 		)
 		(pad "B4" smd circle
-			(at 0.199999 -0.6 135)
+			(at 0.199999 -0.6 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(C151-Pad2)")
@@ -93480,7 +93479,7 @@
 			(uuid "f96f7724-0226-4c3d-9d86-6d910793eb95")
 		)
 		(pad "B5" smd circle
-			(at 0.6 -0.6 135)
+			(at 0.6 -0.6 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(C151-Pad2)")
@@ -93489,7 +93488,7 @@
 			(uuid "c35d34c9-2f74-4966-8397-d721c124605b")
 		)
 		(pad "B6" smd circle
-			(at 1 -0.6 135)
+			(at 1 -0.6 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GNDA")
@@ -93498,7 +93497,7 @@
 			(uuid "121438a0-22ae-4002-b889-c42aaaa8f610")
 		)
 		(pad "C1" smd circle
-			(at -1 -0.2 135)
+			(at -1 -0.2 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Module Supplies/5VP_SDA")
@@ -93507,7 +93506,7 @@
 			(uuid "cf4235b6-227d-494a-b5dc-1b9ea09a1a13")
 		)
 		(pad "C2" smd circle
-			(at -0.6 -0.199999 135)
+			(at -0.6 -0.199999 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "VBUS0")
@@ -93516,7 +93515,7 @@
 			(uuid "5cc3d99f-7597-4aa4-a250-497d32b90f45")
 		)
 		(pad "C3" smd circle
-			(at -0.2 -0.2 135)
+			(at -0.2 -0.2 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(C152-Pad1)")
@@ -93525,7 +93524,7 @@
 			(uuid "66d37f47-02d9-4567-99eb-fda7f06c34be")
 		)
 		(pad "C4" smd circle
-			(at 0.2 -0.2 135)
+			(at 0.2 -0.2 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U19-STAT1)")
@@ -93534,7 +93533,7 @@
 			(uuid "1f1d3ff8-fb24-4b54-bfa9-f76430bed674")
 		)
 		(pad "C5" smd circle
-			(at 0.6 -0.199999 135)
+			(at 0.6 -0.199999 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GNDA")
@@ -93543,7 +93542,7 @@
 			(uuid "f3758758-80e7-4f2e-8967-0fa466858253")
 		)
 		(pad "C6" smd circle
-			(at 1 -0.2 135)
+			(at 1 -0.2 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(JP3-A)")
@@ -93552,7 +93551,7 @@
 			(uuid "181dad12-6e03-4e99-abd1-4c1b6046e324")
 		)
 		(pad "D1" smd circle
-			(at -1 0.2 135)
+			(at -1 0.2 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Module Supplies/5VP_SCL")
@@ -93561,7 +93560,7 @@
 			(uuid "13a25648-cb34-41e7-8dc2-fb0859b4e185")
 		)
 		(pad "D2" smd circle
-			(at -0.6 0.199999 135)
+			(at -0.6 0.199999 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U19-INOKB)")
@@ -93570,7 +93569,7 @@
 			(uuid "6b0d3583-fb3a-4daa-8653-a25eb923f81e")
 		)
 		(pad "D3" smd circle
-			(at -0.2 0.2 135)
+			(at -0.2 0.2 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J3-Pin_2)")
@@ -93579,7 +93578,7 @@
 			(uuid "00dd7566-5907-4ae5-8ef0-d5064d33eb00")
 		)
 		(pad "D4" smd circle
-			(at 0.2 0.2 135)
+			(at 0.2 0.2 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+VBUS_JTAG")
@@ -93588,7 +93587,7 @@
 			(uuid "e5f5981b-2b00-467b-9905-abd6a1bfdf04")
 		)
 		(pad "D5" smd circle
-			(at 0.6 0.199999 135)
+			(at 0.6 0.199999 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+VBUS_JTAG")
@@ -93597,7 +93596,7 @@
 			(uuid "c020c30f-389a-49de-bf18-9fc850800586")
 		)
 		(pad "D6" smd circle
-			(at 1 0.2 135)
+			(at 1 0.2 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+VBUS_JTAG")
@@ -93606,7 +93605,7 @@
 			(uuid "7d3a6e02-4b60-415f-9220-081acc2c8f88")
 		)
 		(pad "E1" smd circle
-			(at -1 0.6 135)
+			(at -1 0.6 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB and Battery Management/CC2")
@@ -93615,7 +93614,7 @@
 			(uuid "b98c7cf5-6775-4f04-b3a0-01e0a23789e1")
 		)
 		(pad "E2" smd circle
-			(at -0.6 0.6 135)
+			(at -0.6 0.6 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB and Battery Management/STAT2")
@@ -93624,7 +93623,7 @@
 			(uuid "e04d82e1-4b15-4b82-a189-bc1249d782ea")
 		)
 		(pad "E3" smd circle
-			(at -0.199999 0.6 135)
+			(at -0.199999 0.6 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB and Battery Management/BATT_STBY")
@@ -93633,7 +93632,7 @@
 			(uuid "0b0b0953-62dc-4055-b9a7-9781dbd84093")
 		)
 		(pad "E4" smd circle
-			(at 0.199999 0.6 135)
+			(at 0.199999 0.6 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB and Battery Management/VBAT+")
@@ -93642,7 +93641,7 @@
 			(uuid "3bde1dc4-0937-4e22-a39d-bcc29f96a4df")
 		)
 		(pad "E5" smd circle
-			(at 0.6 0.6 135)
+			(at 0.6 0.6 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB and Battery Management/VBAT+")
@@ -93651,7 +93650,7 @@
 			(uuid "b9bbeb37-9fee-4020-a8bb-ba8bf9754996")
 		)
 		(pad "E6" smd circle
-			(at 1 0.6 135)
+			(at 1 0.6 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB and Battery Management/VBAT+")
@@ -93660,7 +93659,7 @@
 			(uuid "d5304053-a8d3-40cb-8806-f58aa990ba06")
 		)
 		(pad "F1" smd circle
-			(at -1 1 135)
+			(at -1 1 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB and Battery Management/CC1")
@@ -93669,7 +93668,7 @@
 			(uuid "87b953ac-0666-4193-9736-90f80bf528ca")
 		)
 		(pad "F2" smd circle
-			(at -0.6 1 135)
+			(at -0.6 1 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(IC5-DB+)")
@@ -93678,7 +93677,7 @@
 			(uuid "8dc32646-6c7e-4282-b2ca-1b771fe88a3a")
 		)
 		(pad "F3" smd circle
-			(at -0.2 1 135)
+			(at -0.2 1 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(IC5-DB-)")
@@ -93687,7 +93686,7 @@
 			(uuid "548c3cfe-e8e9-4a96-8917-7a4a5267789d")
 		)
 		(pad "F4" smd circle
-			(at 0.2 1 135)
+			(at 0.2 1 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+VIOB")
@@ -93696,7 +93695,7 @@
 			(uuid "37f1b231-db5c-421a-a2d5-83237c7c0a0d")
 		)
 		(pad "F5" smd circle
-			(at 0.6 1 135)
+			(at 0.6 1 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GNDA")
@@ -93705,7 +93704,7 @@
 			(uuid "6e20e92f-0ff3-4403-8186-de2a75ed5e0c")
 		)
 		(pad "F6" smd circle
-			(at 1 1 135)
+			(at 1 1 90)
 			(size 0.2286 0.2286)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U19-THM)")
@@ -104971,7 +104970,7 @@
 		(layer "F.Cu")
 		(uuid "a0f8f1bb-eb91-411e-aca9-96ff3edab5d6")
 		(transform
-			(translate -387.499999 233.725)
+			(translate -382.449999 177.099999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -108188,7 +108187,7 @@
 		(layer "F.Cu")
 		(uuid "a993b376-150a-4b0c-96ea-3d4f0f7d070f")
 		(transform
-			(translate -422.399999 237.1525)
+			(translate -417.349999 180.527499)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -108404,7 +108403,7 @@
 		(layer "F.Cu")
 		(uuid "a9cf8316-9a46-42ec-a75c-46a439731964")
 		(transform
-			(translate -450.8 237.1025)
+			(translate -445.75 180.477499)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -128314,7 +128313,7 @@
 		(layer "F.Cu")
 		(uuid "ccfc802c-9d3c-4363-8533-5c207a2ba957")
 		(transform
-			(translate -478.862499 237.1775)
+			(translate -475.987499 184.312499)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -140168,14 +140167,14 @@
 		(layer "F.Cu")
 		(uuid "e22e67ff-b81b-4a5f-9276-030317b51536")
 		(transform
-			(translate -391.431549 306.138783)
-			(rotate 135)
+			(translate -389.074999 300.525)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C152"
-			(at 0 -1.679999 135)
+			(at 0 -1.679999 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "a430f5bc-b442-401b-aa2d-5581abe73c7a")
@@ -140187,7 +140186,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 0 1.679999 135)
+			(at 0 1.679999 90)
 			(layer "F.Fab")
 			(uuid "ae78053b-8738-477f-a04e-a7b0341ecb6f")
 			(effects
@@ -140198,7 +140197,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140211,7 +140210,7 @@
 			)
 		)
 		(property "Description" "25V 22uF X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140224,7 +140223,7 @@
 			)
 		)
 		(property "LCSC" "C45783"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140237,7 +140236,7 @@
 			)
 		)
 		(property "Stock" "6479946"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140250,7 +140249,7 @@
 			)
 		)
 		(property "Price" "0.027USD"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140263,7 +140262,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140276,7 +140275,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140289,7 +140288,7 @@
 			)
 		)
 		(property "Attrition Qty" "8"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140302,7 +140301,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140315,7 +140314,7 @@
 			)
 		)
 		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140328,7 +140327,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140341,7 +140340,7 @@
 			)
 		)
 		(property "Part" "CL21A226MAQNNNE"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140354,7 +140353,7 @@
 			)
 		)
 		(property "Voltage Rated" "25V"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140367,7 +140366,7 @@
 			)
 		)
 		(property "Tolerance" "±20%"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140380,7 +140379,7 @@
 			)
 		)
 		(property "Capacitance" "22uF"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140393,7 +140392,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "X5R"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -140539,7 +140538,7 @@
 			(uuid "f2e3995b-3633-4a1c-8906-fc31d95c7936")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 135)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "5abac7ca-9fdd-4d77-855a-599792890379")
 			(effects
@@ -140550,7 +140549,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.949999 0 135)
+			(at -0.949999 0 90)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -140559,7 +140558,7 @@
 			(uuid "8dcaa1c0-c7a1-474c-81fd-74b1dc6d21c9")
 		)
 		(pad "2" smd roundrect
-			(at 0.949999 0 135)
+			(at 0.949999 0 90)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -142975,14 +142974,14 @@
 		(layer "F.Cu")
 		(uuid "e50167ba-f30d-43f0-82a1-44633a6e445b")
 		(transform
-			(translate -397.406602 302.567893)
-			(rotate 45)
+			(translate -390.774999 293.774999)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "4x4mm Inductor - https://www.bourns.com/docs/Product-Datasheets/SRN4018.pdf")
 		(tags "SparkFun")
 		(property "Reference" "L12"
-			(at 0 -3.175 45)
+			(at 0 -3.175 0)
 			(layer "F.Fab")
 			(uuid "30a301e7-6d95-4044-80c8-2375f0fc56f6")
 			(effects
@@ -142995,7 +142994,7 @@
 			)
 		)
 		(property "Value" "0.47uH"
-			(at 0 3.175 45)
+			(at 0 3.175 0)
 			(layer "F.Fab")
 			(uuid "57466902-a131-40bf-bd71-5a92650b5a76")
 			(effects
@@ -143008,7 +143007,7 @@
 			)
 		)
 		(property "Datasheet" "https://products.sumida.com/products/pdf/CDRH4D28.pdf"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -143020,7 +143019,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -143032,7 +143031,7 @@
 			)
 		)
 		(property "PROD_ID" "NDUC-09819"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -143045,7 +143044,7 @@
 			)
 		)
 		(property "Current" "1000mA"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -143112,7 +143111,7 @@
 			(uuid "a26044cf-5805-414a-b011-4837cf4bdca2")
 		)
 		(pad "1" smd rect
-			(at 0 -1.700001 45)
+			(at 0 -1.700001)
 			(size 5.3 1.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+VBUS_JTAG")
@@ -143121,7 +143120,7 @@
 			(uuid "af93bc81-c986-4db8-8f18-e11cb7c64ac2")
 		)
 		(pad "2" smd rect
-			(at 0 1.700001 45)
+			(at 0 1.700001)
 			(size 5.3 1.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(C151-Pad2)")
@@ -144565,14 +144564,14 @@
 		(layer "F.Cu")
 		(uuid "e8d3a703-11f5-494d-af97-7ae79909449e")
 		(transform
-			(translate -387.577818 298.961648)
-			(rotate 45)
+			(translate -381.274999 298.174999)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C102"
-			(at 0 -1.679999 45)
+			(at 0 -1.679999 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "024d2811-e736-42b3-aece-c7de794d0bfd")
@@ -144584,7 +144583,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 0 1.679999 45)
+			(at 0 1.679999 0)
 			(layer "F.Fab")
 			(uuid "9830c32c-d1bf-4976-9349-1fac51712753")
 			(effects
@@ -144595,7 +144594,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A106KAYNNNE_C15850.pdf"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144608,7 +144607,7 @@
 			)
 		)
 		(property "Description" "25V 10uF X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144621,7 +144620,7 @@
 			)
 		)
 		(property "LCSC" "C15850"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144634,7 +144633,7 @@
 			)
 		)
 		(property "Stock" "6525809"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144647,7 +144646,7 @@
 			)
 		)
 		(property "Price" "0.014USD"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144660,7 +144659,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144673,7 +144672,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144686,7 +144685,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144699,7 +144698,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144712,7 +144711,7 @@
 			)
 		)
 		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144725,7 +144724,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144738,7 +144737,7 @@
 			)
 		)
 		(property "Part" "CL21A106KAYNNNE"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144751,7 +144750,7 @@
 			)
 		)
 		(property "Voltage Rated" "25V"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144764,7 +144763,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144777,7 +144776,7 @@
 			)
 		)
 		(property "Capacitance" "10uF"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144790,7 +144789,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "X5R"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -144936,7 +144935,7 @@
 			(uuid "c3227652-6546-433a-a83d-c720ee80b1f8")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 45)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "826b5c8f-1c02-4343-8e35-005515f1f8d2")
 			(effects
@@ -144947,7 +144946,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.949999 0 45)
+			(at -0.949999 0)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -144956,7 +144955,7 @@
 			(uuid "911d4e23-e10d-4f9e-a454-1b5f84ede264")
 		)
 		(pad "2" smd roundrect
-			(at 0.949999 0 45)
+			(at 0.949999 0)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -150287,7 +150286,7 @@
 		(layer "F.Cu")
 		(uuid "f1d797f0-6bcf-42c0-96ef-69d0b254e108")
 		(transform
-			(translate -394.249999 233.715)
+			(translate -389.199999 177.089999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -150702,14 +150701,14 @@
 		(layer "F.Cu")
 		(uuid "f1e98f89-6b1b-4513-8da8-c90e0d01fdfd")
 		(transform
-			(translate -385.527209 306.386269)
-			(rotate 45)
+			(translate -385.075 304.874998)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R2"
-			(at -1.05 -0.85 45)
+			(at -1.05 -0.85 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "5402a0be-94fc-4249-ae3c-3147fb8ce4a7")
@@ -150722,7 +150721,7 @@
 			)
 		)
 		(property "Value" "10kΩ"
-			(at 0 0.199999 45)
+			(at 0 0.199999 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0c7cb5ab-fca7-4b79-a6ad-7b3f630b8143")
@@ -150734,7 +150733,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150747,7 +150746,7 @@
 			)
 		)
 		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/°C ±1% 10kΩ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150760,7 +150759,7 @@
 			)
 		)
 		(property "Field4" "${REFERENCE}"
-			(at 0 -0.25 45)
+			(at 0 -0.25 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d1987f31-2be6-416b-af90-ecc3c8f5087a")
@@ -150772,7 +150771,7 @@
 			)
 		)
 		(property "LCSC" "C25744"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150785,7 +150784,7 @@
 			)
 		)
 		(property "Stock" "24372091"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150798,7 +150797,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150811,7 +150810,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150824,7 +150823,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150837,7 +150836,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150850,7 +150849,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150863,7 +150862,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150876,7 +150875,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150889,7 +150888,7 @@
 			)
 		)
 		(property "Part" "0402WGF1002TCE"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150902,7 +150901,7 @@
 			)
 		)
 		(property "Resistance" "10kΩ"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150915,7 +150914,7 @@
 			)
 		)
 		(property "Power(Watts)" "62.5mW"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150928,7 +150927,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150941,7 +150940,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "50V"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150954,7 +150953,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150967,7 +150966,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -150980,7 +150979,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -151056,7 +151055,7 @@
 			(uuid "92ae5b8e-55ac-4c94-a1c4-ff578782e36f")
 		)
 		(pad "1" smd roundrect
-			(at -0.499999 0 45)
+			(at -0.499999 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -151065,7 +151064,7 @@
 			(uuid "c7ec07bc-0c5e-440c-be45-f1e6dc52a301")
 		)
 		(pad "2" smd roundrect
-			(at 0.499999 0 45)
+			(at 0.499999 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -152810,7 +152809,7 @@
 		(layer "F.Cu")
 		(uuid "f43a026c-12ce-492c-a809-c7bcf249bf58")
 		(transform
-			(translate -422.399999 233.815)
+			(translate -417.349999 177.189999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -153225,14 +153224,14 @@
 		(layer "F.Cu")
 		(uuid "f445dbfe-1d99-412f-8691-75b6b1c53ced")
 		(transform
-			(translate -390.017334 304.724569)
-			(rotate 135)
+			(translate -387.074998 300.525001)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C153"
-			(at 0 -1.679999 135)
+			(at 0 -1.679999 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "50a29a3a-e9cf-4439-9f08-83cc76f4d696")
@@ -153244,7 +153243,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 0 1.679999 135)
+			(at 0 1.679999 90)
 			(layer "F.Fab")
 			(uuid "c483e74f-a7e7-446c-afc0-f88ba2711988")
 			(effects
@@ -153255,7 +153254,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A106KAYNNNE_C15850.pdf"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153268,7 +153267,7 @@
 			)
 		)
 		(property "Description" "25V 10uF X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153281,7 +153280,7 @@
 			)
 		)
 		(property "LCSC" "C15850"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153294,7 +153293,7 @@
 			)
 		)
 		(property "Stock" "6525809"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153307,7 +153306,7 @@
 			)
 		)
 		(property "Price" "0.014USD"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153320,7 +153319,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153333,7 +153332,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153346,7 +153345,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153359,7 +153358,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153372,7 +153371,7 @@
 			)
 		)
 		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153385,7 +153384,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153398,7 +153397,7 @@
 			)
 		)
 		(property "Part" "CL21A106KAYNNNE"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153411,7 +153410,7 @@
 			)
 		)
 		(property "Voltage Rated" "25V"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153424,7 +153423,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153437,7 +153436,7 @@
 			)
 		)
 		(property "Capacitance" "10uF"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153450,7 +153449,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "X5R"
-			(at 0 0 135)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -153596,7 +153595,7 @@
 			(uuid "d578d02c-84f6-47c2-9c9c-d24142603da8")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 135)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "e820c601-2c46-48e5-a491-464180511bd9")
 			(effects
@@ -153607,7 +153606,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.949999 0 135)
+			(at -0.949999 0 90)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -153616,7 +153615,7 @@
 			(uuid "81f24024-b480-41b5-b5f5-5b7c46535a1b")
 		)
 		(pad "2" smd roundrect
-			(at 0.949999 0 135)
+			(at 0.949999 0 90)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -154029,14 +154028,14 @@
 		(layer "F.Cu")
 		(uuid "f54a64a3-2a5f-4e8f-854b-cdbdde72d6d1")
 		(transform
-			(translate -395.497413 306.032717)
-			(rotate 45)
+			(translate -391.874999 297.575)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C151"
-			(at 0 -1.679999 45)
+			(at 0 -1.679999 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "f26ac87b-1e63-4302-b43e-797d68e2a70e")
@@ -154048,7 +154047,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 1.679999 45)
+			(at 0 1.679999 0)
 			(layer "F.Fab")
 			(uuid "4ddf483d-dc23-4c08-814c-1b9b6833c74c")
 			(effects
@@ -154059,7 +154058,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21B104KCFNNNE_C28233.pdf"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154072,7 +154071,7 @@
 			)
 		)
 		(property "Description" "100V 100nF X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154085,7 +154084,7 @@
 			)
 		)
 		(property "LCSC" "C28233"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154098,7 +154097,7 @@
 			)
 		)
 		(property "Stock" "1168020"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154111,7 +154110,7 @@
 			)
 		)
 		(property "Price" "0.009USD"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154124,7 +154123,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154137,7 +154136,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154150,7 +154149,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154163,7 +154162,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154176,7 +154175,7 @@
 			)
 		)
 		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154189,7 +154188,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154202,7 +154201,7 @@
 			)
 		)
 		(property "Part" "CL21B104KCFNNNE"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154215,7 +154214,7 @@
 			)
 		)
 		(property "Voltage Rated" "100V"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154228,7 +154227,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154241,7 +154240,7 @@
 			)
 		)
 		(property "Capacitance" "100nF"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154254,7 +154253,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -154400,7 +154399,7 @@
 			(uuid "fb06586c-c3c4-40b3-a990-7c947cd27cbb")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 45)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "d81c8901-9408-4fb7-803e-28574b980474")
 			(effects
@@ -154411,7 +154410,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.949999 0 45)
+			(at -0.949999 0)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -154420,7 +154419,7 @@
 			(uuid "d4e08ab2-64da-432d-89b9-b73f7ddd1497")
 		)
 		(pad "2" smd roundrect
-			(at 0.949999 0 45)
+			(at 0.949999 0)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -157075,7 +157074,7 @@
 		(layer "F.Cu")
 		(uuid "fd470d96-97eb-48d4-9890-85db1fd8c5b3")
 		(transform
-			(translate -426.3 285.8)
+			(translate -473.175 268.475)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -157225,14 +157224,14 @@
 		(layer "F.Cu")
 		(uuid "fd98540d-a577-42a6-aa4e-a35dadb55deb")
 		(transform
-			(translate -385.615595 300.85316)
-			(rotate 45)
+			(translate -381.224999 300.900001)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C150"
-			(at 0 -1.16 45)
+			(at 0 -1.16 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "e95cf576-006a-479c-a923-df4bf5f583f1")
@@ -157244,7 +157243,7 @@
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 0 1.16 45)
+			(at 0 1.16 0)
 			(layer "F.Fab")
 			(uuid "c2fcb664-7d05-4e1b-ad57-9b44cefa70cf")
 			(effects
@@ -157255,7 +157254,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A225MQ5NSNC_C12530.pdf"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157268,7 +157267,7 @@
 			)
 		)
 		(property "Description" "6.3V 2.2uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157281,7 +157280,7 @@
 			)
 		)
 		(property "LCSC" "C12530"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157294,7 +157293,7 @@
 			)
 		)
 		(property "Stock" "4528431"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157307,7 +157306,7 @@
 			)
 		)
 		(property "Price" "0.006USD"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157320,7 +157319,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157333,7 +157332,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157346,7 +157345,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157359,7 +157358,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157372,7 +157371,7 @@
 			)
 		)
 		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157385,7 +157384,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157398,7 +157397,7 @@
 			)
 		)
 		(property "Part" "CL05A225MQ5NSNC"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157411,7 +157410,7 @@
 			)
 		)
 		(property "Voltage Rated" "6.3V"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157424,7 +157423,7 @@
 			)
 		)
 		(property "Tolerance" "±20%"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157437,7 +157436,7 @@
 			)
 		)
 		(property "Capacitance" "2.2uF"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157450,7 +157449,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "X5R"
-			(at 0 0 45)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -157556,7 +157555,7 @@
 			(uuid "5b1ebeb4-2386-4ed8-8c25-10d6e8c1ddb5")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 45)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "330bd844-39f2-4dcc-b1c0-fd87df2e9bba")
 			(effects
@@ -157567,7 +157566,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.499999 0 45)
+			(at -0.499999 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -157576,7 +157575,7 @@
 			(uuid "da2e86f2-0176-4130-879c-ff007e77e52e")
 		)
 		(pad "2" smd roundrect
-			(at 0.499999 0 45)
+			(at 0.499999 0)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -162192,7 +162191,7 @@
 		(layer "B.Cu")
 		(uuid "07af6b54-2cf9-4c22-81fd-798b96b53896")
 		(transform
-			(translate -470.5 225.84)
+			(translate -469.35 172.899999)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -164921,7 +164920,7 @@
 		(layer "B.Cu")
 		(uuid "0c3ff7fc-88f1-42eb-a5ab-ade6a127494c")
 		(transform
-			(translate -415.649999 238.925)
+			(translate -410.599999 182.299999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -165603,7 +165602,7 @@
 		(layer "B.Cu")
 		(uuid "0ced75bf-8266-4aa0-a079-e14435677c91")
 		(transform
-			(translate -411.519999 224.74)
+			(translate -406.469999 168.114999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -166901,7 +166900,7 @@
 		(layer "B.Cu")
 		(uuid "10397e93-c7ea-4195-ac55-a76e9a3cf200")
 		(transform
-			(translate -477.6575 242.100001)
+			(translate -474.7825 189.235)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -168168,7 +168167,7 @@
 		(layer "B.Cu")
 		(uuid "116d2272-7ffe-40c4-83c5-187ed9c7e32e")
 		(transform
-			(translate -443.08 244.65)
+			(translate -438.03 188.024999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -169733,7 +169732,7 @@
 		(layer "B.Cu")
 		(uuid "14ef7c4a-bf02-462b-ac9d-d4ebf221adff")
 		(transform
-			(translate -393.999999 231.45)
+			(translate -388.949999 174.824999)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -170168,7 +170167,7 @@
 		(layer "B.Cu")
 		(uuid "15ff4cb2-710b-45d3-b938-533170f65d76")
 		(transform
-			(translate -421.195 242.075001)
+			(translate -416.145 185.45)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -171639,7 +171638,7 @@
 		(layer "B.Cu")
 		(uuid "1702a0e8-1b33-4477-80c1-1733072c167f")
 		(transform
-			(translate -423.074999 234.825)
+			(translate -418.024999 178.199999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -172520,7 +172519,7 @@
 		(layer "B.Cu")
 		(uuid "171b89b0-5747-4ac9-aec0-05676155e885")
 		(transform
-			(translate -417.2 225.475)
+			(translate -412.15 168.849999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -173169,7 +173168,7 @@
 		(layer "B.Cu")
 		(uuid "175c45a7-56e9-40ef-af29-f2d43f098a38")
 		(transform
-			(translate -448.445 235.125)
+			(translate -443.395 178.499999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -174928,8 +174927,8 @@
 		(layer "B.Cu")
 		(uuid "1d18af81-b8dc-41c5-92c1-b281ba178589")
 		(transform
-			(translate -380.05 297.6)
-			(rotate -90)
+			(translate -381.095001 307.4)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Through hole straight socket strip, 1x03, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
@@ -175170,7 +175169,7 @@
 			)
 		)
 		(pad "1" thru_hole rect
-			(at 0 0 270)
+			(at 0 0 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -175181,7 +175180,7 @@
 			(uuid "c8cfddab-1adb-4708-b28f-73b1a40d85fc")
 		)
 		(pad "2" thru_hole circle
-			(at 0 -2.54 270)
+			(at 0 -2.54 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -175192,7 +175191,7 @@
 			(uuid "b7f8fafe-38c5-4eee-8f4a-df4cfcd28587")
 		)
 		(pad "3" thru_hole circle
-			(at 0 -5.08 270)
+			(at 0 -5.08 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -176272,7 +176271,7 @@
 		(layer "B.Cu")
 		(uuid "20e00f8a-2151-463f-926a-f41b48e39162")
 		(transform
-			(translate -448.125001 227.14)
+			(translate -443.075001 170.514999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -176667,7 +176666,7 @@
 		(layer "B.Cu")
 		(uuid "210635d2-c40a-4b94-ab20-a6858a1822b1")
 		(transform
-			(translate -471.1425 244.725001)
+			(translate -468.2675 191.86)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -179003,7 +179002,7 @@
 		(layer "B.Cu")
 		(uuid "2485b6f5-d238-4028-bdaf-eec25258e7fd")
 		(transform
-			(translate -422.245001 225.965)
+			(translate -417.195001 169.339999)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -179795,7 +179794,7 @@
 		(layer "B.Cu")
 		(uuid "249dc676-4403-4b45-92d1-fc3a00002894")
 		(transform
-			(translate -479.5375 234.850001)
+			(translate -476.6625 181.985)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -183887,7 +183886,7 @@
 		(layer "B.Cu")
 		(uuid "2c36d462-f641-40cc-8c34-e7bf698b8a52")
 		(transform
-			(translate -451.475 234.775)
+			(translate -446.425 178.149999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -185015,7 +185014,7 @@
 		(layer "B.Cu")
 		(uuid "2ccaea74-9915-4b89-a075-199f9fdd5470")
 		(transform
-			(translate -389.895 235.075001)
+			(translate -384.845 178.45)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -185450,7 +185449,7 @@
 		(layer "B.Cu")
 		(uuid "2cded23e-6242-4ff4-89ee-8ab66fa6c15d")
 		(transform
-			(translate -417.349999 245.95)
+			(translate -412.299999 189.324999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -187110,7 +187109,7 @@
 		(layer "B.Cu")
 		(uuid "30a7e3fb-6a0d-4422-ad8d-21d20aa22403")
 		(transform
-			(translate -450.650001 225.909999)
+			(translate -445.600001 169.284998)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -189380,7 +189379,7 @@
 		(layer "B.Cu")
 		(uuid "3352afd1-3a4b-4a5a-9661-2ffcbb81f8a9")
 		(transform
-			(translate -383.394999 224.915001)
+			(translate -378.344999 168.29)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -194985,7 +194984,7 @@
 		(layer "B.Cu")
 		(uuid "3d677ada-43b7-40c0-bbcd-d877e154e6d2")
 		(transform
-			(translate -478.695002 225.84)
+			(translate -475.820002 172.974999)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -195382,7 +195381,7 @@
 		(layer "B.Cu")
 		(uuid "3db1f6d0-dc8e-4404-be68-e010861fde9e")
 		(transform
-			(translate -418.995 242.075001)
+			(translate -413.945 185.45)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -195791,7 +195790,7 @@
 		(layer "B.Cu")
 		(uuid "3dd6f41c-3125-4c88-b1d4-7d0d4465eeb9")
 		(transform
-			(translate -419.725001 224.745)
+			(translate -414.675001 168.119999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -197293,7 +197292,7 @@
 		(layer "B.Cu")
 		(uuid "41012f87-6368-4105-b4fb-e1555fe142ad")
 		(transform
-			(translate -472.1125 238.949999)
+			(translate -469.2375 186.084998)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -198163,7 +198162,7 @@
 		(layer "B.Cu")
 		(uuid "44d77eb5-eef2-4e84-8670-e3d9ce2432aa")
 		(transform
-			(translate -394.249999 238.825)
+			(translate -389.199999 182.199999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -199839,7 +199838,7 @@
 		(layer "B.Cu")
 		(uuid "4803d27c-c639-407d-a52b-eb5ce09a39f6")
 		(transform
-			(translate -447.395001 242.025001)
+			(translate -442.345001 185.4)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -202090,7 +202089,7 @@
 		(layer "B.Cu")
 		(uuid "492dbc15-f74e-4bec-9dc0-09dc377f3bd9")
 		(transform
-			(translate -474.507501 235.200001)
+			(translate -471.632501 182.335)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -202525,7 +202524,7 @@
 		(layer "B.Cu")
 		(uuid "4b212811-d71f-49d5-b1f6-c9748d15b5a8")
 		(transform
-			(translate -477.6575 244.250001)
+			(translate -474.7825 191.385)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -204159,13 +204158,13 @@
 		(layer "B.Cu")
 		(uuid "4e84acca-7040-4149-9ba4-f54527de3262")
 		(transform
-			(translate -388.638477 301.012259)
-			(rotate 45)
+			(translate -383.474999 298.875001)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(tags "SparkFun")
 		(property "Reference" "JP3"
-			(at 0 1.143 45)
+			(at 0 1.143 0)
 			(layer "B.Fab")
 			(uuid "ee5fa6ad-3038-4e57-8d8a-5a5d50ea38fd")
 			(effects
@@ -204178,7 +204177,7 @@
 			)
 		)
 		(property "Value" "Jumper_2_Bridged"
-			(at 0 -1.143 45)
+			(at 0 -1.143 0)
 			(layer "B.Fab")
 			(uuid "37d393f9-1ea0-452e-ab63-2ca79918d0f6")
 			(effects
@@ -204191,7 +204190,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -204205,7 +204204,7 @@
 			)
 		)
 		(property "Description" "Jumper, 2-pole, closed/bridged"
-			(at 0 0 225)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -204351,7 +204350,7 @@
 			(uuid "5227a2fe-25c6-4972-9a77-2e557cafb14f")
 		)
 		(pad "1" smd rect
-			(at -0.520701 0 45)
+			(at -0.520701 0)
 			(size 0.6604 1.27)
 			(layers "B.Cu" "B.Mask")
 			(net "Net-(JP3-A)")
@@ -204361,7 +204360,7 @@
 			(uuid "51099ffd-3e68-4099-8add-5b604b3d34a7")
 		)
 		(pad "2" smd rect
-			(at 0.520701 0 45)
+			(at 0.520701 0)
 			(size 0.6604 1.27)
 			(layers "B.Cu" "B.Mask")
 			(net "/USB and Battery Management/Vpvl")
@@ -205180,7 +205179,7 @@
 		(layer "B.Cu")
 		(uuid "503125c0-609e-41bb-ab82-17331cb743d7")
 		(transform
-			(translate -389.199999 245.85)
+			(translate -384.149999 189.224999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -208197,7 +208196,7 @@
 		(layer "B.Cu")
 		(uuid "5509c5cd-2292-4581-9bc9-3dc837fe9644")
 		(transform
-			(translate -390.845 241.975001)
+			(translate -385.795 185.35)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -208606,7 +208605,7 @@
 		(layer "B.Cu")
 		(uuid "561c2d96-083c-479a-8184-c669d6c6315b")
 		(transform
-			(translate -422.399999 238.925)
+			(translate -417.349999 182.299999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -209978,7 +209977,7 @@
 		(layer "B.Cu")
 		(uuid "58f5083c-836d-48e3-8ec0-2a7e5dbf4cf6")
 		(transform
-			(translate -445.75 245.9)
+			(translate -440.7 189.274999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -210494,7 +210493,7 @@
 		(layer "B.Cu")
 		(uuid "591a55e3-3426-40f0-8400-9d3d29c259c9")
 		(transform
-			(translate -476.507499 235.2)
+			(translate -473.632499 182.334999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -211585,7 +211584,7 @@
 		(layer "B.Cu")
 		(uuid "5cd463ee-b41c-492d-9cc7-4262368099f2")
 		(transform
-			(translate -394.095001 225.865)
+			(translate -389.045001 169.239999)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -213006,7 +213005,7 @@
 		(layer "B.Cu")
 		(uuid "5eb6a51e-5a0c-40c0-8824-b02c0fed4e9d")
 		(transform
-			(translate -416.794999 242.075001)
+			(translate -411.744999 185.45)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -214083,7 +214082,7 @@
 		(layer "B.Cu")
 		(uuid "609aae46-f3a1-4772-9c1a-a1e70487ae7b")
 		(transform
-			(translate -392.915 228.990001)
+			(translate -387.865 172.365)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -214906,7 +214905,7 @@
 		(layer "B.Cu")
 		(uuid "61071f16-16bd-4763-bcf9-fda585943178")
 		(transform
-			(translate -420.044999 235.175)
+			(translate -414.994999 178.549999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -216464,7 +216463,7 @@
 		(layer "B.Cu")
 		(uuid "648d55a1-9e17-44dd-8990-320a9b5b84b9")
 		(transform
-			(translate -477.460002 228.97)
+			(translate -474.585002 176.104999)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -216899,7 +216898,7 @@
 		(layer "B.Cu")
 		(uuid "6575dd3b-2a5b-40da-9acc-7245b06ca822")
 		(transform
-			(translate -468 227.065)
+			(translate -466.85 174.124999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -217541,7 +217540,7 @@
 		(layer "B.Cu")
 		(uuid "663fc9f2-9ee3-4390-85ce-980ba02e4aca")
 		(transform
-			(translate -445.6 225.450001)
+			(translate -440.55 168.825)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -219951,7 +219950,7 @@
 		(layer "B.Cu")
 		(uuid "6acddd5e-82e0-41ef-9c46-b52a41f9ba50")
 		(transform
-			(translate -389.05 225.375)
+			(translate -386.8 207.475)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -220452,7 +220451,7 @@
 		(layer "B.Cu")
 		(uuid "6c7b1463-ba1a-4ed7-824e-f8c04c35a755")
 		(transform
-			(translate -425.45 225.475)
+			(translate -420.4 168.849999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -221841,7 +221840,7 @@
 		(layer "B.Cu")
 		(uuid "6f6ab1ad-8d2a-40ba-9725-e2a24658f4ef")
 		(transform
-			(translate -393.045 241.975001)
+			(translate -387.995 185.35)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -222525,7 +222524,7 @@
 		(layer "B.Cu")
 		(uuid "7009ba64-dd75-4c80-be2a-d4fb3a80d410")
 		(transform
-			(translate -421.025001 229.095)
+			(translate -415.975001 172.469999)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -224246,7 +224245,7 @@
 		(layer "B.Cu")
 		(uuid "73738759-e6a7-4811-b6ce-0f94c7f0bfd3")
 		(transform
-			(translate -478.6125 231.575)
+			(translate -475.7375 178.709999)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -225866,7 +225865,7 @@
 		(layer "B.Cu")
 		(uuid "756422e5-ff4a-46bb-8006-8e1fd23a6d5c")
 		(transform
-			(translate -390.845 238.724999)
+			(translate -385.795 182.099998)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -226964,7 +226963,7 @@
 		(layer "B.Cu")
 		(uuid "78a874aa-d897-4c5e-a0e3-bc54709bd65c")
 		(transform
-			(translate -450.55 231.5)
+			(translate -445.5 174.874999)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -227399,7 +227398,7 @@
 		(layer "B.Cu")
 		(uuid "792421c7-69df-496c-97ca-2794173c77cc")
 		(transform
-			(translate -444.05 238.875001)
+			(translate -439 182.25)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -228271,7 +228270,7 @@
 		(layer "B.Cu")
 		(uuid "7a43c3da-c59d-4ac1-901f-e95f83502e9e")
 		(transform
-			(translate -469.3 228.965)
+			(translate -468.15 176.024999)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -228706,7 +228705,7 @@
 		(layer "B.Cu")
 		(uuid "7ad6cf86-d024-4b14-bca5-338f0acef108")
 		(transform
-			(translate -420.494999 249.225001)
+			(translate -415.444999 192.6)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -231008,7 +231007,7 @@
 		(layer "B.Cu")
 		(uuid "7d7385af-0ddb-4f31-89d5-acec1b0ed3a2")
 		(transform
-			(translate -385.899999 225.865)
+			(translate -380.849999 169.239999)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -231405,7 +231404,7 @@
 		(layer "B.Cu")
 		(uuid "7e0c7a97-7b1b-45ff-96aa-9886063c123c")
 		(transform
-			(translate -449.595001 242.025001)
+			(translate -444.545001 185.4)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -231840,7 +231839,7 @@
 		(layer "B.Cu")
 		(uuid "7e2256e4-db73-4193-aee2-f4366ee3de96")
 		(transform
-			(translate -386.529999 244.6)
+			(translate -381.479999 187.974999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -233079,7 +233078,7 @@
 		(layer "B.Cu")
 		(uuid "80ab3778-c8e3-4568-ae0d-00c911bccdc3")
 		(transform
-			(translate -419.725001 227.195)
+			(translate -414.675001 170.569999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -233868,7 +233867,7 @@
 		(layer "B.Cu")
 		(uuid "81020734-55f7-463f-b1d1-679633e9c7e1")
 		(transform
-			(translate -448.125001 224.689999)
+			(translate -443.075001 168.064998)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -234672,7 +234671,7 @@
 		(layer "B.Cu")
 		(uuid "81850355-12c5-4c12-8548-559103635be9")
 		(transform
-			(translate -397.225 225.35)
+			(translate -394.975 207.45)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -234926,7 +234925,7 @@
 		(layer "B.Cu")
 		(uuid "81fcd5fc-ff64-43f3-8e34-e39b2e35a823")
 		(transform
-			(translate -383.37 227.09)
+			(translate -378.32 170.464999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -235965,7 +235964,7 @@
 		(layer "B.Cu")
 		(uuid "86860a79-5f80-4be4-b98c-9fbf94cdc560")
 		(transform
-			(translate -476.160002 227.070001)
+			(translate -473.285002 174.205)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -236360,7 +236359,7 @@
 		(layer "B.Cu")
 		(uuid "86cf8cb9-f485-4242-8cfd-44ac96597981")
 		(transform
-			(translate -387.499999 238.825)
+			(translate -382.449999 182.199999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -239402,7 +239401,7 @@
 		(layer "B.Cu")
 		(uuid "8c434161-9555-4f74-a1cd-084c1c8c0291")
 		(transform
-			(translate -453.825 225.45)
+			(translate -448.775 168.824999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -241433,7 +241432,7 @@
 		(layer "B.Cu")
 		(uuid "8f951b06-c92f-4aca-ac8b-051e6df4a10a")
 		(transform
-			(translate -476.9575 249.25)
+			(translate -474.0825 196.384999)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -242277,7 +242276,7 @@
 		(layer "B.Cu")
 		(uuid "910c9eba-4766-4fce-9daf-9c59dcd8d1d6")
 		(transform
-			(translate -388.645 241.975001)
+			(translate -383.595 185.35)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -242712,7 +242711,7 @@
 		(layer "B.Cu")
 		(uuid "91231529-ae81-4de1-ac66-75888bc9eb6e")
 		(transform
-			(translate -394.924999 234.725)
+			(translate -389.874999 178.099999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -245424,7 +245423,7 @@
 		(layer "B.Cu")
 		(uuid "92e8d9d6-1d77-4eef-a8a8-9b815597fc2e")
 		(transform
-			(translate -411.544999 227.19)
+			(translate -406.494999 170.564999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -245819,7 +245818,7 @@
 		(layer "B.Cu")
 		(uuid "94c27ef9-d26c-4f00-9ecb-7795435e1866")
 		(transform
-			(translate -391.565001 227.090001)
+			(translate -386.515001 170.465)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -246214,7 +246213,7 @@
 		(layer "B.Cu")
 		(uuid "94de1049-3b1c-44e8-9373-4f59c4865035")
 		(transform
-			(translate -478.862499 238.95)
+			(translate -475.987499 186.084999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -248530,7 +248529,7 @@
 		(layer "B.Cu")
 		(uuid "994134cb-8291-48cf-bda8-ed1cb183197d")
 		(transform
-			(translate -421.194999 244.225001)
+			(translate -416.144999 187.6)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -248965,7 +248964,7 @@
 		(layer "B.Cu")
 		(uuid "9a44433a-9604-4911-b049-f39dc183a009")
 		(transform
-			(translate -475.457501 238.849999)
+			(translate -472.582501 185.984998)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -249379,7 +249378,7 @@
 		(layer "B.Cu")
 		(uuid "9a46bdbb-e3c5-4611-8604-601efabd4a44")
 		(transform
-			(translate -393.044999 244.125001)
+			(translate -387.994999 187.5)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -250223,7 +250222,7 @@
 		(layer "B.Cu")
 		(uuid "9acc937a-d253-4fdb-97e6-92101ef056b9")
 		(transform
-			(translate -448.894999 249.175001)
+			(translate -443.844999 192.55)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -251053,7 +251052,7 @@
 		(layer "B.Cu")
 		(uuid "9bf2de10-f1d2-4d67-89b1-c365178126da")
 		(transform
-			(translate -439.934998 227.14)
+			(translate -434.884998 170.514999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -251857,7 +251856,7 @@
 		(layer "B.Cu")
 		(uuid "a05812e4-9df4-4770-ab8c-0b2ef11444ef")
 		(transform
-			(translate -414.049999 225.965)
+			(translate -408.999999 169.339999)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -254651,7 +254650,7 @@
 		(layer "B.Cu")
 		(uuid "a5ebb0c5-0ddb-4019-bdc7-f9e0a46bf51b")
 		(transform
-			(translate -384.719998 228.990002)
+			(translate -379.669998 172.365001)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -255086,7 +255085,7 @@
 		(layer "B.Cu")
 		(uuid "a67f9f6c-0dc1-402a-8508-88671b48b755")
 		(transform
-			(translate -473.257502 242.100001)
+			(translate -470.382502 189.235)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -257153,7 +257152,7 @@
 		(layer "B.Cu")
 		(uuid "a6e43244-234e-4f0f-8d0b-09c776623c05")
 		(transform
-			(translate -449.595 244.175001)
+			(translate -444.545 187.55)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -257997,7 +257996,7 @@
 		(layer "B.Cu")
 		(uuid "a78ddb3f-ee96-4e76-b639-6453e59c79c8")
 		(transform
-			(translate -476.160002 224.62)
+			(translate -473.285002 171.754999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -258406,7 +258405,7 @@
 		(layer "B.Cu")
 		(uuid "a7dba7c3-f30f-485c-8fea-ec3dbd970956")
 		(transform
-			(translate -441.235 229.039999)
+			(translate -436.185 172.414998)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -260475,7 +260474,7 @@
 		(layer "B.Cu")
 		(uuid "ab0edeb6-6396-467d-a49f-147443e0c2ea")
 		(transform
-			(translate -449.425001 229.039999)
+			(translate -444.375001 172.414998)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -263473,7 +263472,7 @@
 		(layer "B.Cu")
 		(uuid "b0d4c5db-f532-4428-a3f5-8cc0d2b49490")
 		(transform
-			(translate -446.244999 249.820001)
+			(translate -441.194999 193.195)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -267945,7 +267944,7 @@
 		(layer "B.Cu")
 		(uuid "b5e45a48-c699-46c5-aeab-4d6a7c5bada6")
 		(transform
-			(translate -414.679999 244.7)
+			(translate -409.629999 188.074999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -270863,7 +270862,7 @@
 		(layer "B.Cu")
 		(uuid "ba86e018-3e49-45f8-aed8-c8dfd8cb3abe")
 		(transform
-			(translate -446.445001 235.125)
+			(translate -441.395001 178.499999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -271532,7 +271531,7 @@
 		(layer "B.Cu")
 		(uuid "bbaf81a3-aefd-47be-b26d-be025f6e48bb")
 		(transform
-			(translate -444.795 249.075001)
+			(translate -439.745 192.45)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -274170,7 +274169,7 @@
 		(layer "B.Cu")
 		(uuid "bf629fe0-e4e3-43fd-bc02-588a6a4972d0")
 		(transform
-			(translate -475.457501 242.1)
+			(translate -472.582501 189.234999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -274579,7 +274578,7 @@
 		(layer "B.Cu")
 		(uuid "bfdc0e74-f7ee-415e-b221-c3fd9b0b3073")
 		(transform
-			(translate -391.894999 235.075)
+			(translate -386.844999 178.449999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -276634,7 +276633,7 @@
 		(layer "B.Cu")
 		(uuid "c51e8726-63e4-407e-a28e-895d72991aeb")
 		(transform
-			(translate -474.3075 249.895001)
+			(translate -471.4325 197.03)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -277318,7 +277317,7 @@
 		(layer "B.Cu")
 		(uuid "c60d8f31-26f3-4958-a1eb-5617934baf60")
 		(transform
-			(translate -473.65 225.275)
+			(translate -470.725 168.684999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -278649,7 +278648,7 @@
 		(layer "B.Cu")
 		(uuid "c7e17e1a-8e83-41c6-a730-2c54486a94ce")
 		(transform
-			(translate -389.694999 249.770001)
+			(translate -384.644999 193.145)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -280804,7 +280803,7 @@
 		(layer "B.Cu")
 		(uuid "cd03b54b-52b6-473b-bd04-da62b2dd23d4")
 		(transform
-			(translate -472.8575 249.150001)
+			(translate -469.9825 196.285)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -281213,7 +281212,7 @@
 		(layer "B.Cu")
 		(uuid "ce0c9fe8-8753-4e5b-9aec-30dac36c9954")
 		(transform
-			(translate -473.8125 245.975)
+			(translate -470.9375 193.109999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -281729,7 +281728,7 @@
 		(layer "B.Cu")
 		(uuid "ce7e0909-c5e4-4b3f-97c8-bcec00bc733f")
 		(transform
-			(translate -388.244999 249.025001)
+			(translate -383.194999 192.4)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -282302,7 +282301,7 @@
 		(layer "B.Cu")
 		(uuid "cf82fa46-c23e-47bb-afaf-62459b00c088")
 		(transform
-			(translate -418.045 235.175001)
+			(translate -412.995 178.55)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -289499,7 +289498,7 @@
 		(layer "B.Cu")
 		(uuid "dcb9a299-c7b9-421a-9fb1-69851c050948")
 		(transform
-			(translate -467.975 224.614999)
+			(translate -466.825 171.674998)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -294264,7 +294263,7 @@
 		(layer "B.Cu")
 		(uuid "e1ea6031-3d51-4aaf-adf1-ea11bdd699dd")
 		(transform
-			(translate -391.590002 224.915001)
+			(translate -386.540002 168.29)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -294673,7 +294672,7 @@
 		(layer "B.Cu")
 		(uuid "e3b90bb2-a18e-4ea5-b9ff-597696c36568")
 		(transform
-			(translate -417.844999 249.870001)
+			(translate -412.794999 193.245)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -295209,7 +295208,7 @@
 		(layer "B.Cu")
 		(uuid "e45e1083-0770-4216-9ea5-dfcc30354a43")
 		(transform
-			(translate -439.934999 224.689999)
+			(translate -434.884999 168.064998)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -295618,7 +295617,7 @@
 		(layer "B.Cu")
 		(uuid "e4a8383c-3fde-4916-b1d8-3cb5b5499baf")
 		(transform
-			(translate -412.849999 229.09)
+			(translate -407.799999 172.464999)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -296053,7 +296052,7 @@
 		(layer "B.Cu")
 		(uuid "e52c4fb0-0a50-40fa-8422-ec15d08fdb75")
 		(transform
-			(translate -442.454999 225.909998)
+			(translate -437.404999 169.284997)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -296845,7 +296844,7 @@
 		(layer "B.Cu")
 		(uuid "e6a9ab4d-7514-4e58-b475-dcee77f57b14")
 		(transform
-			(translate -482.1 225.35)
+			(translate -477.05 168.759999)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -299988,7 +299987,7 @@
 		(layer "B.Cu")
 		(uuid "eb361393-13ba-4132-a211-ba6f47e98e37")
 		(transform
-			(translate -392.344999 249.125001)
+			(translate -387.294999 192.5)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -301474,7 +301473,7 @@
 		(layer "B.Cu")
 		(uuid "ec9a7a2f-ff5f-4e51-8c4f-5688b4bc230a")
 		(transform
-			(translate -418.995 238.824999)
+			(translate -413.945 182.199998)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -301888,7 +301887,7 @@
 		(layer "B.Cu")
 		(uuid "ed418a8f-55ca-4c9f-bb4e-ee918b1940b7")
 		(transform
-			(translate -422.149999 231.55)
+			(translate -417.099999 174.924999)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -303416,7 +303415,7 @@
 		(layer "B.Cu")
 		(uuid "f1d476d0-9692-4110-a0c7-a9a426741071")
 		(transform
-			(translate -447.395002 238.774999)
+			(translate -442.345002 182.149998)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -304895,7 +304894,7 @@
 		(layer "B.Cu")
 		(uuid "fa1e6a57-5a0a-4742-bbfe-71aa4f0ea335")
 		(transform
-			(translate -416.394999 249.125001)
+			(translate -411.344999 192.5)
 			(rotate 90)
 			(scale 1 1)
 		)
@@ -307554,7 +307553,7 @@
 		(layer "B.Cu")
 		(uuid "ff1ca486-792a-451a-8366-c2c7fb2fea62")
 		(transform
-			(translate -450.8 238.875)
+			(translate -445.75 182.249999)
 			(rotate -90)
 			(scale 1 1)
 		)
@@ -308807,7 +308806,7 @@
 		(layer "B.Cu")
 		(uuid "ffc7a2f8-04d6-476d-9c8a-9633432e50c9")
 		(transform
-			(translate -445.195001 242.025001)
+			(translate -440.145001 185.4)
 			(rotate 0)
 			(scale 1 1)
 		)
@@ -309252,6 +309251,20 @@
 	)
 	(gr_poly
 		(pts
+			(xy -308.948675 255.874672) (xy -308.944949 255.494022) (xy -307.227268 254.527828) (xy -306.700634 254.524671)
+			(xy -306.700632 255.874671)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(net "+3V3PERI")
+		(uuid "ba0d87fc-6266-480e-aee4-82551cc3e020")
+	)
+	(gr_poly
+		(pts
 			(arc
 				(start -315.975633 254.85167)
 				(mid -315.938437 254.761867)
@@ -309281,20 +309294,6 @@
 		(layer "F.Cu")
 		(net "Net-(U5-REG_OUT)")
 		(uuid "a1cc14bb-3208-4cfa-824a-0fa427948c40")
-	)
-	(gr_poly
-		(pts
-			(xy -308.948675 255.874672) (xy -308.944949 255.494022) (xy -307.227268 254.527828) (xy -306.700634 254.524671)
-			(xy -306.700632 255.874671)
-		)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill yes)
-		(layer "F.Cu")
-		(net "+3V3PERI")
-		(uuid "ba0d87fc-6266-480e-aee4-82551cc3e020")
 	)
 	(gr_rect
 		(start -201.705 90.459313)
@@ -323134,20 +323133,356 @@
 		(uuid "a73d8742-0096-4563-9258-23b978d89d5f")
 	)
 	(segment
-		(start -313.075634 250.174669)
-		(end -310.525633 250.174669)
-		(width 0.5)
+		(start -313.570433 257.22467)
+		(end -314.250634 257.224671)
+		(width 0.25)
 		(layer "F.Cu")
-		(net "+1V8ETH")
-		(uuid "78c0060c-ddba-46d1-9c95-cb45bfa39a48")
+		(net "+1V0ETH")
+		(uuid "066a6f14-f660-44da-ab9e-7fa41ce2b396")
 	)
 	(segment
-		(start -310.525633 250.174669)
-		(end -310.500634 250.14967)
+		(start -307.880833 259.624671)
+		(end -307.225634 259.62467)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "0f03d4ec-8c69-4cd4-85fb-be54591c722a")
+	)
+	(segment
+		(start -316.575632 254.79967)
+		(end -316.575632 253.224672)
+		(width 0.75)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "113791d0-6950-4676-8ede-41dec32a7422")
+	)
+	(segment
+		(start -308.650634 253.92467)
+		(end -308.625634 253.949671)
+		(width 0.75)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "12aaeaf3-8530-432e-be19-e6c3e8228b4d")
+	)
+	(segment
+		(start -314.300632 259.624671)
+		(end -314.325634 259.59967)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "139f4524-cbdc-422a-8662-8b550d5412ab")
+	)
+	(segment
+		(start -309.725633 255.299668)
+		(end -309.725632 255.779869)
+		(width 0.127)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "15835c21-4e7e-48b6-a045-ae3d0c662f4c")
+	)
+	(segment
+		(start -316.575635 253.224674)
+		(end -316.575632 253.224672)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "+1V8ETH")
-		(uuid "8f2e5d69-db1f-45ee-b2d5-f8eadb1a07c0")
+		(net "+1V0ETH")
+		(uuid "246b7f4d-49a2-4152-a976-6dacb0e779e3")
+	)
+	(segment
+		(start -307.880834 256.424669)
+		(end -307.370832 256.424669)
+		(width 0.194)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "29765f23-32cd-452e-ba0b-40391f756738")
+	)
+	(segment
+		(start -308.825633 253.999668)
+		(end -308.825634 254.39967)
+		(width 0.127)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "2fefeaec-1126-4ae0-9990-744766f7d6bd")
+	)
+	(segment
+		(start -303.300633 259.099669)
+		(end -303.300634 258.39967)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "4190f41b-a2bf-4152-93f2-251bb79aa0e7")
+	)
+	(segment
+		(start -305.225634 260.32467)
+		(end -304.550633 260.32467)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "54fe6251-097c-4d7b-ba1b-06c03699b954")
+	)
+	(segment
+		(start -309.175633 253.92467)
+		(end -308.650634 253.92467)
+		(width 0.75)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "60a69eb3-3777-44d2-b560-f62dbc545a66")
+	)
+	(segment
+		(start -308.825634 254.39967)
+		(end -309.725633 255.299668)
+		(width 0.127)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "68aa2f12-79fb-4c7d-be78-7df9d0d61567")
+	)
+	(segment
+		(start -316.575636 254.02467)
+		(end -316.575635 253.224674)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "731ab7f6-84a5-48a9-9535-d1b6b68d8fa5")
+	)
+	(segment
+		(start -303.300634 258.39967)
+		(end -303.775631 257.92467)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "74874548-0a50-4126-9e83-24f2175aa155")
+	)
+	(segment
+		(start -304.550633 260.32467)
+		(end -304.550633 259.52467)
+		(width 0.75)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "7cf3ad99-147d-4109-8948-3613bad4ce73")
+	)
+	(segment
+		(start -307.370832 256.424669)
+		(end -307.225633 256.279469)
+		(width 0.194)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "988a9304-2635-40e6-86e7-b7a99db89d71")
+	)
+	(segment
+		(start -303.725633 259.52467)
+		(end -303.300633 259.099669)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "af8272f2-3811-4729-9ad8-66d60f499316")
+	)
+	(segment
+		(start -303.775631 257.92467)
+		(end -304.550633 257.924669)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "b45bf49a-2d32-43c2-9248-c423697d139f")
+	)
+	(segment
+		(start -316.575632 253.224672)
+		(end -315.175632 253.224671)
+		(width 0.75)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "cf30e223-4c62-440f-8196-827e255d40d5")
+	)
+	(segment
+		(start -304.550633 259.52467)
+		(end -303.725633 259.52467)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "d2fcebb4-e3b0-4929-9e38-a4802242c629")
+	)
+	(segment
+		(start -313.570433 259.624671)
+		(end -314.300632 259.624671)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "+1V0ETH")
+		(uuid "dfcd4ed9-32cb-4037-90e6-83d2c5da4bf8")
+	)
+	(via
+		(at -307.225634 259.62467)
+		(size 0.4064)
+		(drill 0.2032)
+		(layers "F.Cu" "B.Cu")
+		(net "+1V0ETH")
+		(uuid "2fc16460-4ee6-49cc-ac9e-47215701bc78")
+	)
+	(via
+		(at -307.225633 256.279469)
+		(size 0.4064)
+		(drill 0.2032)
+		(layers "F.Cu" "B.Cu")
+		(net "+1V0ETH")
+		(uuid "529b0b93-2cc3-485a-8b8b-fec9b8796473")
+	)
+	(via
+		(at -316.575632 254.79967)
+		(size 0.4064)
+		(drill 0.2032)
+		(layers "F.Cu" "B.Cu")
+		(net "+1V0ETH")
+		(uuid "6fb3e790-8d17-490e-8fbd-ee3e119ca8ff")
+	)
+	(via
+		(at -314.325634 259.59967)
+		(size 0.4064)
+		(drill 0.2032)
+		(layers "F.Cu" "B.Cu")
+		(net "+1V0ETH")
+		(uuid "73e4af6b-0dd1-4a67-8a87-58529cb66967")
+	)
+	(via
+		(at -309.175633 253.92467)
+		(size 0.4064)
+		(drill 0.2032)
+		(layers "F.Cu" "B.Cu")
+		(net "+1V0ETH")
+		(uuid "7e18fb71-d090-4665-8c27-dffc09215456")
+	)
+	(via
+		(at -314.250634 257.224671)
+		(size 0.4064)
+		(drill 0.2032)
+		(layers "F.Cu" "B.Cu")
+		(net "+1V0ETH")
+		(uuid "851d99d0-41aa-41e0-87a5-96821f4853b7")
+	)
+	(via
+		(at -305.225634 260.32467)
+		(size 0.4064)
+		(drill 0.2032)
+		(layers "F.Cu" "B.Cu")
+		(net "+1V0ETH")
+		(uuid "9f17a3f3-e0eb-4cc1-aabf-c42318d09962")
+	)
+	(segment
+		(start -307.996289 253.924669)
+		(end -309.175633 253.92467)
+		(width 0.75)
+		(layer "B.Cu")
+		(net "+1V0ETH")
+		(uuid "0438e8e5-dc2f-428b-8e61-aefccc6018d4")
+	)
+	(segment
+		(start -314.275632 259.64967)
+		(end -314.325634 259.59967)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "+1V0ETH")
+		(uuid "1e025255-5e59-4342-bd54-d5372b75d694")
+	)
+	(segment
+		(start -306.974032 256.02787)
+		(end -306.974032 254.946926)
+		(width 0.75)
+		(layer "B.Cu")
+		(net "+1V0ETH")
+		(uuid "3f892a33-7893-4c8d-8685-00e2642a8db1")
+	)
+	(segment
+		(start -314.275635 260.249671)
+		(end -314.275632 259.64967)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "+1V0ETH")
+		(uuid "52c8f4da-23f5-4b2c-bfbd-6ad170ab8120")
+	)
+	(segment
+		(start -316.050633 255.324668)
+		(end -316.575632 254.79967)
+		(width 0.75)
+		(layer "B.Cu")
+		(net "+1V0ETH")
+		(uuid "617db329-fa49-4e81-aefe-97b162f79532")
+	)
+	(segment
+		(start -314.250634 255.324669)
+		(end -312.850634 253.924669)
+		(width 0.75)
+		(layer "B.Cu")
+		(net "+1V0ETH")
+		(uuid "88ad404b-daf8-46e9-8abf-17163004f981")
+	)
+	(segment
+		(start -306.974032 254.946926)
+		(end -307.996289 253.924669)
+		(width 0.75)
+		(layer "B.Cu")
+		(net "+1V0ETH")
+		(uuid "a9bce849-fa82-4430-a3dc-437a4ec338ce")
+	)
+	(segment
+		(start -312.850634 253.924669)
+		(end -309.175633 253.92467)
+		(width 0.75)
+		(layer "B.Cu")
+		(net "+1V0ETH")
+		(uuid "b0df44fb-3794-45b9-b0de-f1fc59480721")
+	)
+	(segment
+		(start -314.975634 257.22467)
+		(end -314.250634 257.224671)
+		(width 0.75)
+		(layer "B.Cu")
+		(net "+1V0ETH")
+		(uuid "b232e518-8393-4364-98c5-620c0b49d642")
+	)
+	(segment
+		(start -314.250634 257.224671)
+		(end -314.250634 255.324669)
+		(width 0.75)
+		(layer "B.Cu")
+		(net "+1V0ETH")
+		(uuid "bb17a0f5-006f-4a73-8ec8-43eabddd77d8")
+	)
+	(segment
+		(start -307.225633 256.279469)
+		(end -306.974032 256.02787)
+		(width 0.75)
+		(layer "B.Cu")
+		(net "+1V0ETH")
+		(uuid "bd5f98a7-4d5a-4d8c-b057-0f4923a01794")
+	)
+	(segment
+		(start -314.975634 257.22467)
+		(end -314.375634 257.22467)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "+1V0ETH")
+		(uuid "d79afeb6-c0f1-4d24-9a19-3d55ca817768")
+	)
+	(segment
+		(start -307.225634 259.62467)
+		(end -305.925631 259.62467)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "+1V0ETH")
+		(uuid "e3e228b8-e509-4290-b405-8c6fdaae5e9b")
+	)
+	(segment
+		(start -305.925631 259.62467)
+		(end -305.225634 260.32467)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "+1V0ETH")
+		(uuid "e46e26d0-1749-489f-8eba-4d60a7002e7d")
+	)
+	(segment
+		(start -314.250634 255.324669)
+		(end -316.050633 255.324668)
+		(width 0.75)
+		(layer "B.Cu")
+		(net "+1V0ETH")
+		(uuid "f3d9431b-a59d-4b6e-87dc-3872ed440f87")
 	)
 	(segment
 		(start -310.129603 262.224844)
@@ -391337,78 +391672,6 @@
 		(uuid "6f005fd1-b240-45e0-b351-6491047d26d5")
 	)
 	(segment
-		(start -311.725634 255.779869)
-		(end -311.725634 255.349671)
-		(width 0.224)
-		(layer "F.Cu")
-		(net "Net-(C275-Pad1)")
-		(uuid "40cbeabb-cf3b-48ec-922d-8cf8cb81de14")
-	)
-	(segment
-		(start -311.725634 255.349671)
-		(end -311.475633 255.09967)
-		(width 0.224)
-		(layer "F.Cu")
-		(net "Net-(C275-Pad1)")
-		(uuid "8684c310-707d-4db3-9391-551110e72fef")
-	)
-	(via
-		(at -311.475633 255.09967)
-		(size 0.4064)
-		(drill 0.2032)
-		(layers "F.Cu" "B.Cu")
-		(net "Net-(C275-Pad1)")
-		(uuid "775adb10-9057-4343-9252-eb8634d45325")
-	)
-	(segment
-		(start -311.825633 255.874671)
-		(end -311.825633 255.44967)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "Net-(C275-Pad1)")
-		(uuid "0465e0a5-6980-4160-966d-4c274fd19edf")
-	)
-	(segment
-		(start -310.700634 255.799671)
-		(end -312.550636 255.799671)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "Net-(C275-Pad1)")
-		(uuid "42bb77ed-adf7-4590-a8de-c47f1a22c9e9")
-	)
-	(segment
-		(start -312.550636 255.799671)
-		(end -312.625633 255.874668)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "Net-(C275-Pad1)")
-		(uuid "9336af0c-8674-4300-b692-d0b750c53289")
-	)
-	(segment
-		(start -310.700634 255.799671)
-		(end -310.775634 255.799671)
-		(width 0.75)
-		(layer "B.Cu")
-		(net "Net-(C275-Pad1)")
-		(uuid "a5fdc3b2-167d-4806-8f64-e8cb4f9f2c47")
-	)
-	(segment
-		(start -311.825633 255.44967)
-		(end -311.475633 255.09967)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "Net-(C275-Pad1)")
-		(uuid "aa20c2e6-e431-4ec7-9d63-634b60e17885")
-	)
-	(segment
-		(start -312.625633 255.874668)
-		(end -311.825633 255.87467)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "Net-(C275-Pad1)")
-		(uuid "b275a139-cef5-4a78-b5f2-f6e7795f13a3")
-	)
-	(segment
 		(start -433.271333 35.499978)
 		(end -431.441333 35.499978)
 		(width 0.25)
@@ -391471,6 +391734,22 @@
 		(layer "F.Cu")
 		(net "Net-(Y1-Standby)")
 		(uuid "69b591f3-bee7-4476-ba79-95c7f771b4ea")
+	)
+	(segment
+		(start -313.075634 250.174669)
+		(end -310.525633 250.174669)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "+1V8ETH")
+		(uuid "78c0060c-ddba-46d1-9c95-cb45bfa39a48")
+	)
+	(segment
+		(start -310.525633 250.174669)
+		(end -310.500634 250.14967)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "+1V8ETH")
+		(uuid "8f2e5d69-db1f-45ee-b2d5-f8eadb1a07c0")
 	)
 	(segment
 		(start -418.72 51.16)
@@ -392391,158 +392670,6 @@
 		(layer "F.Cu")
 		(net "/FPGA/FPGA ETHER/E_LED2")
 		(uuid "e1d43146-fd54-4180-8eda-9555459a3cd8")
-	)
-	(segment
-		(start -310.125634 255.77987)
-		(end -310.125634 255.124671)
-		(width 0.165)
-		(layer "F.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "42c256d7-23ca-46c2-9a0e-4b7b87cbe85a")
-	)
-	(segment
-		(start -313.570431 258.42467)
-		(end -314.300633 258.424669)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "47566012-2b62-4f78-a45a-fed9a8e84aa8")
-	)
-	(segment
-		(start -310.125634 255.124671)
-		(end -310.050631 255.04967)
-		(width 0.165)
-		(layer "F.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "b0d450f9-9508-4735-b4d0-5e171628c3ff")
-	)
-	(via
-		(at -310.050631 255.04967)
-		(size 0.4064)
-		(drill 0.2032)
-		(layers "F.Cu" "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "5edaffde-1de5-4a36-a314-2e91fc13b795")
-	)
-	(via
-		(at -314.300633 258.424669)
-		(size 0.4064)
-		(drill 0.2032)
-		(layers "F.Cu" "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "69cfa054-f84e-41c5-a72f-0e2f6e5e0c93")
-	)
-	(segment
-		(start -314.400634 258.424669)
-		(end -315.075633 259.099669)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "23db27e5-76c4-45fd-87cd-92a3abf7bf55")
-	)
-	(segment
-		(start -309.925633 256.64967)
-		(end -311.675634 258.39967)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "7c965da6-8ec8-4053-ade4-3c47c857c952")
-	)
-	(segment
-		(start -317.002234 261.023071)
-		(end -316.675634 261.34967)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "862d1562-2320-4f06-adfa-c9b2308f8e7b")
-	)
-	(segment
-		(start -315.875633 259.09967)
-		(end -315.927233 259.048071)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "943e3340-26ff-48c9-9b38-bb34e471982b")
-	)
-	(segment
-		(start -309.925633 255.17467)
-		(end -309.925633 256.64967)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "9725e1e0-acca-4bb1-a7c0-96ad509db2f9")
-	)
-	(segment
-		(start -315.927233 259.048071)
-		(end -316.649824 259.048071)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "9f1026dd-e74f-431a-9378-ec457e03a04b")
-	)
-	(segment
-		(start -310.050631 255.04967)
-		(end -309.925633 255.17467)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "b170b517-8ae2-4900-817d-9fbf56ec8236")
-	)
-	(segment
-		(start -316.649824 259.048071)
-		(end -317.002231 259.400478)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "db880847-2602-4a96-b0fb-64e034006688")
-	)
-	(segment
-		(start -317.002231 259.400478)
-		(end -317.002234 261.023071)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "e48033ff-daf5-4aa1-9498-c210e42ff403")
-	)
-	(segment
-		(start -311.675634 258.39967)
-		(end -314.275633 258.399671)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "e5372f89-89a3-447e-b03b-5bc25d2c52d3")
-	)
-	(segment
-		(start -314.275633 258.399671)
-		(end -314.300633 258.424669)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "e7e7e2b6-820e-4580-b790-599d9110c1a4")
-	)
-	(segment
-		(start -314.300633 258.424669)
-		(end -314.400634 258.424669)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "eed8b1de-6a34-48da-b48c-81cee4027e5a")
-	)
-	(segment
-		(start -315.075633 259.099669)
-		(end -315.875633 259.09967)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "fd3e18a4-4a41-406f-92ba-a75f63cdd5a0")
-	)
-	(segment
-		(start -316.675634 261.34967)
-		(end -316.200633 261.34967)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "Net-(C285-Pad1)")
-		(uuid "fe54b841-6ade-4959-beaf-07c34955b3e3")
 	)
 	(segment
 		(start -433.28 66.5725)
@@ -394113,358 +394240,6 @@
 		(uuid "eb92a53a-968b-475b-81c4-242e381d47e4")
 	)
 	(segment
-		(start -313.570433 257.22467)
-		(end -314.250634 257.224671)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "066a6f14-f660-44da-ab9e-7fa41ce2b396")
-	)
-	(segment
-		(start -307.880833 259.624671)
-		(end -307.225634 259.62467)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "0f03d4ec-8c69-4cd4-85fb-be54591c722a")
-	)
-	(segment
-		(start -316.575632 254.79967)
-		(end -316.575632 253.224672)
-		(width 0.75)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "113791d0-6950-4676-8ede-41dec32a7422")
-	)
-	(segment
-		(start -308.650634 253.92467)
-		(end -308.625634 253.949671)
-		(width 0.75)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "12aaeaf3-8530-432e-be19-e6c3e8228b4d")
-	)
-	(segment
-		(start -314.300632 259.624671)
-		(end -314.325634 259.59967)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "139f4524-cbdc-422a-8662-8b550d5412ab")
-	)
-	(segment
-		(start -309.725633 255.299668)
-		(end -309.725632 255.779869)
-		(width 0.127)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "15835c21-4e7e-48b6-a045-ae3d0c662f4c")
-	)
-	(segment
-		(start -316.575635 253.224674)
-		(end -316.575632 253.224672)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "246b7f4d-49a2-4152-a976-6dacb0e779e3")
-	)
-	(segment
-		(start -307.880834 256.424669)
-		(end -307.370832 256.424669)
-		(width 0.194)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "29765f23-32cd-452e-ba0b-40391f756738")
-	)
-	(segment
-		(start -308.825633 253.999668)
-		(end -308.825634 254.39967)
-		(width 0.127)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "2fefeaec-1126-4ae0-9990-744766f7d6bd")
-	)
-	(segment
-		(start -303.300633 259.099669)
-		(end -303.300634 258.39967)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "4190f41b-a2bf-4152-93f2-251bb79aa0e7")
-	)
-	(segment
-		(start -305.225634 260.32467)
-		(end -304.550633 260.32467)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "54fe6251-097c-4d7b-ba1b-06c03699b954")
-	)
-	(segment
-		(start -309.175633 253.92467)
-		(end -308.650634 253.92467)
-		(width 0.75)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "60a69eb3-3777-44d2-b560-f62dbc545a66")
-	)
-	(segment
-		(start -308.825634 254.39967)
-		(end -309.725633 255.299668)
-		(width 0.127)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "68aa2f12-79fb-4c7d-be78-7df9d0d61567")
-	)
-	(segment
-		(start -316.575636 254.02467)
-		(end -316.575635 253.224674)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "731ab7f6-84a5-48a9-9535-d1b6b68d8fa5")
-	)
-	(segment
-		(start -303.300634 258.39967)
-		(end -303.775631 257.92467)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "74874548-0a50-4126-9e83-24f2175aa155")
-	)
-	(segment
-		(start -304.550633 260.32467)
-		(end -304.550633 259.52467)
-		(width 0.75)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "7cf3ad99-147d-4109-8948-3613bad4ce73")
-	)
-	(segment
-		(start -307.370832 256.424669)
-		(end -307.225633 256.279469)
-		(width 0.194)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "988a9304-2635-40e6-86e7-b7a99db89d71")
-	)
-	(segment
-		(start -303.725633 259.52467)
-		(end -303.300633 259.099669)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "af8272f2-3811-4729-9ad8-66d60f499316")
-	)
-	(segment
-		(start -303.775631 257.92467)
-		(end -304.550633 257.924669)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "b45bf49a-2d32-43c2-9248-c423697d139f")
-	)
-	(segment
-		(start -316.575632 253.224672)
-		(end -315.175632 253.224671)
-		(width 0.75)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "cf30e223-4c62-440f-8196-827e255d40d5")
-	)
-	(segment
-		(start -304.550633 259.52467)
-		(end -303.725633 259.52467)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "d2fcebb4-e3b0-4929-9e38-a4802242c629")
-	)
-	(segment
-		(start -313.570433 259.624671)
-		(end -314.300632 259.624671)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+1V0ETH")
-		(uuid "dfcd4ed9-32cb-4037-90e6-83d2c5da4bf8")
-	)
-	(via
-		(at -307.225634 259.62467)
-		(size 0.4064)
-		(drill 0.2032)
-		(layers "F.Cu" "B.Cu")
-		(net "+1V0ETH")
-		(uuid "2fc16460-4ee6-49cc-ac9e-47215701bc78")
-	)
-	(via
-		(at -307.225633 256.279469)
-		(size 0.4064)
-		(drill 0.2032)
-		(layers "F.Cu" "B.Cu")
-		(net "+1V0ETH")
-		(uuid "529b0b93-2cc3-485a-8b8b-fec9b8796473")
-	)
-	(via
-		(at -316.575632 254.79967)
-		(size 0.4064)
-		(drill 0.2032)
-		(layers "F.Cu" "B.Cu")
-		(net "+1V0ETH")
-		(uuid "6fb3e790-8d17-490e-8fbd-ee3e119ca8ff")
-	)
-	(via
-		(at -314.325634 259.59967)
-		(size 0.4064)
-		(drill 0.2032)
-		(layers "F.Cu" "B.Cu")
-		(net "+1V0ETH")
-		(uuid "73e4af6b-0dd1-4a67-8a87-58529cb66967")
-	)
-	(via
-		(at -309.175633 253.92467)
-		(size 0.4064)
-		(drill 0.2032)
-		(layers "F.Cu" "B.Cu")
-		(net "+1V0ETH")
-		(uuid "7e18fb71-d090-4665-8c27-dffc09215456")
-	)
-	(via
-		(at -314.250634 257.224671)
-		(size 0.4064)
-		(drill 0.2032)
-		(layers "F.Cu" "B.Cu")
-		(net "+1V0ETH")
-		(uuid "851d99d0-41aa-41e0-87a5-96821f4853b7")
-	)
-	(via
-		(at -305.225634 260.32467)
-		(size 0.4064)
-		(drill 0.2032)
-		(layers "F.Cu" "B.Cu")
-		(net "+1V0ETH")
-		(uuid "9f17a3f3-e0eb-4cc1-aabf-c42318d09962")
-	)
-	(segment
-		(start -307.996289 253.924669)
-		(end -309.175633 253.92467)
-		(width 0.75)
-		(layer "B.Cu")
-		(net "+1V0ETH")
-		(uuid "0438e8e5-dc2f-428b-8e61-aefccc6018d4")
-	)
-	(segment
-		(start -314.275632 259.64967)
-		(end -314.325634 259.59967)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+1V0ETH")
-		(uuid "1e025255-5e59-4342-bd54-d5372b75d694")
-	)
-	(segment
-		(start -306.974032 256.02787)
-		(end -306.974032 254.946926)
-		(width 0.75)
-		(layer "B.Cu")
-		(net "+1V0ETH")
-		(uuid "3f892a33-7893-4c8d-8685-00e2642a8db1")
-	)
-	(segment
-		(start -314.275635 260.249671)
-		(end -314.275632 259.64967)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "+1V0ETH")
-		(uuid "52c8f4da-23f5-4b2c-bfbd-6ad170ab8120")
-	)
-	(segment
-		(start -316.050633 255.324668)
-		(end -316.575632 254.79967)
-		(width 0.75)
-		(layer "B.Cu")
-		(net "+1V0ETH")
-		(uuid "617db329-fa49-4e81-aefe-97b162f79532")
-	)
-	(segment
-		(start -314.250634 255.324669)
-		(end -312.850634 253.924669)
-		(width 0.75)
-		(layer "B.Cu")
-		(net "+1V0ETH")
-		(uuid "88ad404b-daf8-46e9-8abf-17163004f981")
-	)
-	(segment
-		(start -306.974032 254.946926)
-		(end -307.996289 253.924669)
-		(width 0.75)
-		(layer "B.Cu")
-		(net "+1V0ETH")
-		(uuid "a9bce849-fa82-4430-a3dc-437a4ec338ce")
-	)
-	(segment
-		(start -312.850634 253.924669)
-		(end -309.175633 253.92467)
-		(width 0.75)
-		(layer "B.Cu")
-		(net "+1V0ETH")
-		(uuid "b0df44fb-3794-45b9-b0de-f1fc59480721")
-	)
-	(segment
-		(start -314.975634 257.22467)
-		(end -314.250634 257.224671)
-		(width 0.75)
-		(layer "B.Cu")
-		(net "+1V0ETH")
-		(uuid "b232e518-8393-4364-98c5-620c0b49d642")
-	)
-	(segment
-		(start -314.250634 257.224671)
-		(end -314.250634 255.324669)
-		(width 0.75)
-		(layer "B.Cu")
-		(net "+1V0ETH")
-		(uuid "bb17a0f5-006f-4a73-8ec8-43eabddd77d8")
-	)
-	(segment
-		(start -307.225633 256.279469)
-		(end -306.974032 256.02787)
-		(width 0.75)
-		(layer "B.Cu")
-		(net "+1V0ETH")
-		(uuid "bd5f98a7-4d5a-4d8c-b057-0f4923a01794")
-	)
-	(segment
-		(start -314.975634 257.22467)
-		(end -314.375634 257.22467)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+1V0ETH")
-		(uuid "d79afeb6-c0f1-4d24-9a19-3d55ca817768")
-	)
-	(segment
-		(start -307.225634 259.62467)
-		(end -305.925631 259.62467)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "+1V0ETH")
-		(uuid "e3e228b8-e509-4290-b405-8c6fdaae5e9b")
-	)
-	(segment
-		(start -305.925631 259.62467)
-		(end -305.225634 260.32467)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "+1V0ETH")
-		(uuid "e46e26d0-1749-489f-8eba-4d60a7002e7d")
-	)
-	(segment
-		(start -314.250634 255.324669)
-		(end -316.050633 255.324668)
-		(width 0.75)
-		(layer "B.Cu")
-		(net "+1V0ETH")
-		(uuid "f3d9431b-a59d-4b6e-87dc-3872ed440f87")
-	)
-	(segment
 		(start -403.375 41.04)
 		(end -403.375 55.18)
 		(width 0.25)
@@ -395033,6 +394808,158 @@
 		(uuid "c622ab67-03ac-48a9-9d0f-8ddf4392d849")
 	)
 	(segment
+		(start -310.125634 255.77987)
+		(end -310.125634 255.124671)
+		(width 0.165)
+		(layer "F.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "42c256d7-23ca-46c2-9a0e-4b7b87cbe85a")
+	)
+	(segment
+		(start -313.570431 258.42467)
+		(end -314.300633 258.424669)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "47566012-2b62-4f78-a45a-fed9a8e84aa8")
+	)
+	(segment
+		(start -310.125634 255.124671)
+		(end -310.050631 255.04967)
+		(width 0.165)
+		(layer "F.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "b0d450f9-9508-4735-b4d0-5e171628c3ff")
+	)
+	(via
+		(at -310.050631 255.04967)
+		(size 0.4064)
+		(drill 0.2032)
+		(layers "F.Cu" "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "5edaffde-1de5-4a36-a314-2e91fc13b795")
+	)
+	(via
+		(at -314.300633 258.424669)
+		(size 0.4064)
+		(drill 0.2032)
+		(layers "F.Cu" "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "69cfa054-f84e-41c5-a72f-0e2f6e5e0c93")
+	)
+	(segment
+		(start -314.400634 258.424669)
+		(end -315.075633 259.099669)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "23db27e5-76c4-45fd-87cd-92a3abf7bf55")
+	)
+	(segment
+		(start -309.925633 256.64967)
+		(end -311.675634 258.39967)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "7c965da6-8ec8-4053-ade4-3c47c857c952")
+	)
+	(segment
+		(start -317.002234 261.023071)
+		(end -316.675634 261.34967)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "862d1562-2320-4f06-adfa-c9b2308f8e7b")
+	)
+	(segment
+		(start -315.875633 259.09967)
+		(end -315.927233 259.048071)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "943e3340-26ff-48c9-9b38-bb34e471982b")
+	)
+	(segment
+		(start -309.925633 255.17467)
+		(end -309.925633 256.64967)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "9725e1e0-acca-4bb1-a7c0-96ad509db2f9")
+	)
+	(segment
+		(start -315.927233 259.048071)
+		(end -316.649824 259.048071)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "9f1026dd-e74f-431a-9378-ec457e03a04b")
+	)
+	(segment
+		(start -310.050631 255.04967)
+		(end -309.925633 255.17467)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "b170b517-8ae2-4900-817d-9fbf56ec8236")
+	)
+	(segment
+		(start -316.649824 259.048071)
+		(end -317.002231 259.400478)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "db880847-2602-4a96-b0fb-64e034006688")
+	)
+	(segment
+		(start -317.002231 259.400478)
+		(end -317.002234 261.023071)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "e48033ff-daf5-4aa1-9498-c210e42ff403")
+	)
+	(segment
+		(start -311.675634 258.39967)
+		(end -314.275633 258.399671)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "e5372f89-89a3-447e-b03b-5bc25d2c52d3")
+	)
+	(segment
+		(start -314.275633 258.399671)
+		(end -314.300633 258.424669)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "e7e7e2b6-820e-4580-b790-599d9110c1a4")
+	)
+	(segment
+		(start -314.300633 258.424669)
+		(end -314.400634 258.424669)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "eed8b1de-6a34-48da-b48c-81cee4027e5a")
+	)
+	(segment
+		(start -315.075633 259.099669)
+		(end -315.875633 259.09967)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "fd3e18a4-4a41-406f-92ba-a75f63cdd5a0")
+	)
+	(segment
+		(start -316.675634 261.34967)
+		(end -316.200633 261.34967)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(C285-Pad1)")
+		(uuid "fe54b841-6ade-4959-beaf-07c34955b3e3")
+	)
+	(segment
 		(start -312.050633 262.92467)
 		(end -312.050634 262.595525)
 		(width 0.127)
@@ -395311,6 +395238,78 @@
 		(layer "F.Cu")
 		(net "ETH_MDIO")
 		(uuid "f90caa32-fd38-4722-a65b-0a6bcb79e8ff")
+	)
+	(segment
+		(start -311.725634 255.779869)
+		(end -311.725634 255.349671)
+		(width 0.224)
+		(layer "F.Cu")
+		(net "Net-(C275-Pad1)")
+		(uuid "40cbeabb-cf3b-48ec-922d-8cf8cb81de14")
+	)
+	(segment
+		(start -311.725634 255.349671)
+		(end -311.475633 255.09967)
+		(width 0.224)
+		(layer "F.Cu")
+		(net "Net-(C275-Pad1)")
+		(uuid "8684c310-707d-4db3-9391-551110e72fef")
+	)
+	(via
+		(at -311.475633 255.09967)
+		(size 0.4064)
+		(drill 0.2032)
+		(layers "F.Cu" "B.Cu")
+		(net "Net-(C275-Pad1)")
+		(uuid "775adb10-9057-4343-9252-eb8634d45325")
+	)
+	(segment
+		(start -311.825633 255.874671)
+		(end -311.825633 255.44967)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(C275-Pad1)")
+		(uuid "0465e0a5-6980-4160-966d-4c274fd19edf")
+	)
+	(segment
+		(start -310.700634 255.799671)
+		(end -312.550636 255.799671)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(C275-Pad1)")
+		(uuid "42bb77ed-adf7-4590-a8de-c47f1a22c9e9")
+	)
+	(segment
+		(start -312.550636 255.799671)
+		(end -312.625633 255.874668)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(C275-Pad1)")
+		(uuid "9336af0c-8674-4300-b692-d0b750c53289")
+	)
+	(segment
+		(start -310.700634 255.799671)
+		(end -310.775634 255.799671)
+		(width 0.75)
+		(layer "B.Cu")
+		(net "Net-(C275-Pad1)")
+		(uuid "a5fdc3b2-167d-4806-8f64-e8cb4f9f2c47")
+	)
+	(segment
+		(start -311.825633 255.44967)
+		(end -311.475633 255.09967)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(C275-Pad1)")
+		(uuid "aa20c2e6-e431-4ec7-9d63-634b60e17885")
+	)
+	(segment
+		(start -312.625633 255.874668)
+		(end -311.825633 255.87467)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "Net-(C275-Pad1)")
+		(uuid "b275a139-cef5-4a78-b5f2-f6e7795f13a3")
 	)
 	(segment
 		(start -447.821333 75.329978)
@@ -397737,11 +397736,11 @@
 		)
 		(polygon
 			(pts
-				(xy -396.849999 231.93) (xy -396.849999 230.325) (xy -392.174999 230.325) (xy -392.174999 231.92)
-				(xy -386.424999 231.92) (xy -386.424999 243.575) (xy -386.004999 243.575) (xy -386.004999 248.125)
-				(xy -386.924999 248.125) (xy -386.924999 250.050001) (xy -387.719999 250.050001) (xy -387.719999 251.495001)
-				(xy -390.769999 251.495001) (xy -390.769999 250.250001) (xy -394.169999 250.250001) (xy -394.169999 236.965)
-				(xy -396.849999 236.965)
+				(xy -391.799999 175.304999) (xy -391.799999 173.699999) (xy -387.124999 173.699999) (xy -387.124999 175.294999)
+				(xy -381.374999 175.294999) (xy -381.374999 186.949999) (xy -380.954999 186.949999) (xy -380.954999 191.499999)
+				(xy -381.874999 191.499999) (xy -381.874999 193.425) (xy -382.669999 193.425) (xy -382.669999 194.87)
+				(xy -385.719999 194.87) (xy -385.719999 193.625) (xy -389.119999 193.625) (xy -389.119999 180.339999)
+				(xy -391.799999 180.339999)
 			)
 		)
 	)
@@ -397806,10 +397805,10 @@
 		)
 		(polygon
 			(pts
-				(xy -453.4 231.98) (xy -453.399999 230.375) (xy -448.725 230.375) (xy -448.725 231.97) (xy -442.975 231.97)
-				(xy -442.975 243.625001) (xy -442.555 243.625001) (xy -442.555001 248.175) (xy -443.475 248.175)
-				(xy -443.475001 250.100001) (xy -444.27 250.1) (xy -444.27 251.545001) (xy -447.32 251.545001) (xy -447.32 250.300001)
-				(xy -450.72 250.300001) (xy -450.72 237.015) (xy -453.399999 237.015)
+				(xy -448.35 175.354999) (xy -448.349999 173.749999) (xy -443.675 173.749999) (xy -443.675 175.344999)
+				(xy -437.925 175.344999) (xy -437.925 187) (xy -437.505 187) (xy -437.505001 191.549999) (xy -438.425 191.549999)
+				(xy -438.425001 193.475) (xy -439.22 193.474999) (xy -439.22 194.92) (xy -442.27 194.92) (xy -442.27 193.675)
+				(xy -445.67 193.675) (xy -445.67 180.389999) (xy -448.349999 180.389999)
 			)
 		)
 	)
@@ -397840,10 +397839,10 @@
 		)
 		(polygon
 			(pts
-				(xy -481.4625 232.055001) (xy -481.4625 230.45) (xy -476.7875 230.45) (xy -476.7875 232.045) (xy -471.0375 232.045)
-				(xy -471.0375 243.7) (xy -470.6175 243.7) (xy -470.6175 248.25) (xy -471.5375 248.25) (xy -471.5375 250.175001)
-				(xy -472.3325 250.175001) (xy -472.332501 251.620001) (xy -475.3825 251.620001) (xy -475.3825 250.375001)
-				(xy -478.7825 250.375001) (xy -478.7825 237.09) (xy -481.4625 237.09)
+				(xy -478.5875 179.19) (xy -478.5875 177.584999) (xy -473.9125 177.584999) (xy -473.9125 179.179999)
+				(xy -468.1625 179.179999) (xy -468.1625 190.834999) (xy -467.7425 190.834999) (xy -467.7425 195.384999)
+				(xy -468.6625 195.384999) (xy -468.6625 197.31) (xy -469.4575 197.31) (xy -469.457501 198.755) (xy -472.5075 198.755)
+				(xy -472.5075 197.51) (xy -475.9075 197.51) (xy -475.9075 184.224999) (xy -478.5875 184.224999)
 			)
 		)
 	)
@@ -397906,11 +397905,11 @@
 		)
 		(polygon
 			(pts
-				(xy -424.999999 232.03) (xy -424.999999 230.425) (xy -420.324999 230.425) (xy -420.324999 232.02)
-				(xy -414.574999 232.02) (xy -414.575 243.675) (xy -414.154999 243.675) (xy -414.154999 248.225)
-				(xy -415.074999 248.225) (xy -415.074999 250.150001) (xy -415.869999 250.150001) (xy -415.869998 251.595001)
-				(xy -418.919999 251.595001) (xy -418.919999 250.350001) (xy -422.319999 250.350001) (xy -422.319999 237.065)
-				(xy -424.999999 237.065)
+				(xy -419.949999 175.404999) (xy -419.949999 173.799999) (xy -415.274999 173.799999) (xy -415.274999 175.394999)
+				(xy -409.524999 175.394999) (xy -409.525 187.049999) (xy -409.104999 187.049999) (xy -409.104999 191.599999)
+				(xy -410.024999 191.599999) (xy -410.024999 193.525) (xy -410.819999 193.525) (xy -410.819998 194.97)
+				(xy -413.869999 194.97) (xy -413.869999 193.725) (xy -417.269999 193.725) (xy -417.269999 180.439999)
+				(xy -419.949999 180.439999)
 			)
 		)
 	)
@@ -449490,13 +449489,6 @@
 			"bf629fe0-e4e3-43fd-bc02-588a6a4972d0" "c51e8726-63e4-407e-a28e-895d72991aeb"
 			"ccfc802c-9d3c-4363-8533-5c207a2ba957" "cd03b54b-52b6-473b-bd04-da62b2dd23d4"
 			"ce0c9fe8-8753-4e5b-9aec-30dac36c9954"
-		)
-	)
-	(group ""
-		(uuid "41079c7d-074c-4930-9df9-f802223af56f")
-		(members "25a6407c-086f-45df-8692-dddd2bc5cf25" "6acddd5e-82e0-41ef-9c46-b52a41f9ba50"
-			"81850355-12c5-4c12-8548-559103635be9" "d5936739-bb6c-4060-b824-bffbd16b2869"
-			"df7bede5-b67c-4799-80fb-91aaf4cd5bb1"
 		)
 	)
 	(group ""
